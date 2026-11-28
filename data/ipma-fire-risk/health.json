@@ -1,14 +1,14 @@
 {
  "source": "ipma-fire-risk",
  "title": "IPMA fire risk",
- "generated_utc": "2026-11-28T07:25:52Z",
+ "generated_utc": "2026-11-28T18:12:57Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-28T07:11:08Z",
+  "at": "2026-11-28T18:11:41Z",
   "ok": 3,
   "failed": 0,
   "requests": [
@@ -47,7 +47,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 93 runs kept"
+   "failed_in": "1 of 94 runs kept"
   },
   {
    "request": "rcm-d1",
@@ -56,7 +56,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 93 runs kept"
+   "failed_in": "1 of 94 runs kept"
   },
   {
    "request": "rcm-d2",
@@ -65,10 +65,48 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 93 runs kept"
+   "failed_in": "1 of 94 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-28T18:11:41Z",
+   "ok": 3,
+   "failed": 0,
+   "requests": 3,
+   "changed_requests": [
+    "rcm-d0",
+    "rcm-d1",
+    "rcm-d2"
+   ],
+   "requests_detail": [
+    {
+     "name": "rcm-d0",
+     "status": 200,
+     "bytes": 24302,
+     "sha256_prefix": "c75bff42094f2bd4",
+     "changed": true
+    },
+    {
+     "name": "rcm-d1",
+     "status": 200,
+     "bytes": 24302,
+     "sha256_prefix": "81a34de4a49522ea",
+     "changed": true
+    },
+    {
+     "name": "rcm-d2",
+     "status": 200,
+     "bytes": 24302,
+     "sha256_prefix": "c82c7cfa2127ca46",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-28T07:11:08Z",
    "ok": 3,
@@ -750,48 +788,14 @@
    "commit": "ab758f8",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/ab758f84f3411cfda4eaef6a3b98834533309ceb",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/a84bc21...ab758f8"
-  },
-  {
-   "at": "2026-11-19T06:15:12Z",
-   "ok": 3,
-   "failed": 0,
-   "requests": 3,
-   "changed_requests": [],
-   "requests_detail": [
-    {
-     "name": "rcm-d0",
-     "status": 200,
-     "bytes": 24302,
-     "sha256_prefix": "4807504b76b97547",
-     "changed": false
-    },
-    {
-     "name": "rcm-d1",
-     "status": 200,
-     "bytes": 24302,
-     "sha256_prefix": "6f6ec1c7c920acc2",
-     "changed": false
-    },
-    {
-     "name": "rcm-d2",
-     "status": 200,
-     "bytes": 24302,
-     "sha256_prefix": "57c6eaf330de55b5",
-     "changed": false
-    }
-   ],
-   "failed_requests": [],
-   "commit": "a84bc21",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/a84bc21013f5eae48c16853f9b5038905f597fcd",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/0796eae...a84bc21"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 192229,
-  "files_in_vault_working_copy": 19,
-  "bytes_in_vault_working_copy": 438695,
-  "dated_copies_in_vault": 15,
+  "bytes_in_git_data": 193331,
+  "files_in_vault_working_copy": 22,
+  "bytes_in_vault_working_copy": 511601,
+  "dated_copies_in_vault": 18,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-fire-risk/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-fire-risk/reads.json",
@@ -812,12 +816,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 12 of 93 reads over 10 days, about 1.1 times a day: twice a day is more than needed, once a day would lose little.",
-  "basis": "suggestion derived from 93 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 12,
-  "runs_kept": 93,
-  "days_covered": 10.5,
-  "changes_per_day": 1.1
+  "line": "The data changed on 13 of 94 reads over 11 days, about 1.2 times a day: twice a day is more than needed, once a day would lose little.",
+  "basis": "suggestion derived from 94 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 13,
+  "runs_kept": 94,
+  "days_covered": 10.9,
+  "changes_per_day": 1.2
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

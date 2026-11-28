@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-11-28T07:03:52Z",
+ "read_at": "2026-11-28T18:04:11Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-11-28T07:03:52Z",
+  "read_at": "2026-11-28T18:04:11Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,52 +18,66 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1795849432500,
+ "feed_time_ms": 1795889070504,
  "counts": {
-  "airline": 3,
+  "airline": 4,
   "other_aircraft": 0,
   "other_on_ground": 0,
   "by_airline": {
-   "IBB": 1,
-   "RYR": 2
+   "EZY": 1,
+   "RYR": 1,
+   "TAP": 1,
+   "TFL": 1
   },
   "by_altitude_band": {
-   "30,000 ft and above": 3
+   "30,000 ft and above": 3,
+   "5,000 to 15,000 ft": 1
   }
  },
  "airline": [
   {
-   "callsign": "IBB5WU",
-   "airline_icao": "IBB",
-   "type": "E295",
-   "alt_ft": 39000,
+   "callsign": "EZY92YP",
+   "airline_icao": "EZY",
+   "type": "A20N",
+   "alt_ft": 36975,
    "on_ground": false,
-   "ground_speed_kt": 413.8,
-   "track_deg": 223.34,
-   "lat": 37.07,
-   "lon": -8.75
+   "ground_speed_kt": 400.1,
+   "track_deg": 185.88,
+   "lat": 37.58,
+   "lon": -7.68
   },
   {
-   "callsign": "RYR35SF",
+   "callsign": "RYR7QB",
    "airline_icao": "RYR",
-   "type": "B738",
-   "alt_ft": 34000,
+   "type": "B38M",
+   "alt_ft": 38000,
    "on_ground": false,
-   "ground_speed_kt": 461.1,
-   "track_deg": 5.48,
-   "lat": 37.6,
-   "lon": -7.67
+   "ground_speed_kt": 472.7,
+   "track_deg": 355.15,
+   "lat": 36.86,
+   "lon": -8
   },
   {
-   "callsign": "RYR74FK",
-   "airline_icao": "RYR",
-   "type": "B738",
-   "alt_ft": 37975,
+   "callsign": "TAP1905",
+   "airline_icao": "TAP",
+   "type": "E190",
+   "alt_ft": 9950,
    "on_ground": false,
-   "ground_speed_kt": 458.1,
-   "track_deg": 5.51,
-   "lat": 36.4,
+   "ground_speed_kt": 299.9,
+   "track_deg": 136.62,
+   "lat": 37.25,
    "lon": -7.82
+  },
+  {
+   "callsign": "TFL80W",
+   "airline_icao": "TFL",
+   "type": "B38M",
+   "alt_ft": 36000,
+   "on_ground": false,
+   "ground_speed_kt": 494.3,
+   "track_deg": 14.77,
+   "lat": 36.69,
+   "lon": -8.09
   }
  ]
 }

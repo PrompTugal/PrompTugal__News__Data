@@ -1,14 +1,14 @@
 {
  "source": "ipma-sea",
  "title": "IPMA sea forecast",
- "generated_utc": "2026-11-28T07:25:53Z",
+ "generated_utc": "2026-11-28T18:12:57Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-28T07:11:21Z",
+  "at": "2026-11-28T18:11:53Z",
   "ok": 4,
   "failed": 0,
   "requests": [
@@ -41,7 +41,7 @@
     "url": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day2.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 3280,
+    "bytes": 3281,
     "changed": true
    }
   ]
@@ -55,7 +55,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 93 runs kept"
+   "failed_in": "1 of 94 runs kept"
   },
   {
    "request": "sea-day0",
@@ -64,7 +64,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 93 runs kept"
+   "failed_in": "1 of 94 runs kept"
   },
   {
    "request": "sea-day1",
@@ -73,7 +73,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 93 runs kept"
+   "failed_in": "1 of 94 runs kept"
   },
   {
    "request": "sea-day2",
@@ -82,10 +82,55 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 93 runs kept"
+   "failed_in": "1 of 94 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-28T18:11:53Z",
+   "ok": 4,
+   "failed": 0,
+   "requests": 4,
+   "changed_requests": [
+    "sea-day0",
+    "sea-day1",
+    "sea-day2"
+   ],
+   "requests_detail": [
+    {
+     "name": "sea-locations",
+     "status": 200,
+     "bytes": 2268,
+     "sha256_prefix": "fe0ffd2801bb8620",
+     "changed": false
+    },
+    {
+     "name": "sea-day0",
+     "status": 200,
+     "bytes": 3286,
+     "sha256_prefix": "84d418a5a4e067d3",
+     "changed": true
+    },
+    {
+     "name": "sea-day1",
+     "status": 200,
+     "bytes": 3284,
+     "sha256_prefix": "aea67c54e8f17bc1",
+     "changed": true
+    },
+    {
+     "name": "sea-day2",
+     "status": 200,
+     "bytes": 3281,
+     "sha256_prefix": "2cdce8428623b979",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-28T07:11:21Z",
    "ok": 4,
@@ -940,59 +985,14 @@
    "commit": "ab758f8",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/ab758f84f3411cfda4eaef6a3b98834533309ceb",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/a84bc21...ab758f8"
-  },
-  {
-   "at": "2026-11-19T06:15:25Z",
-   "ok": 4,
-   "failed": 0,
-   "requests": 4,
-   "changed_requests": [
-    "sea-day0",
-    "sea-day1",
-    "sea-day2"
-   ],
-   "requests_detail": [
-    {
-     "name": "sea-locations",
-     "status": 200,
-     "bytes": 2268,
-     "sha256_prefix": "fe0ffd2801bb8620",
-     "changed": false
-    },
-    {
-     "name": "sea-day0",
-     "status": 200,
-     "bytes": 3284,
-     "sha256_prefix": "fccce01cf80f8194",
-     "changed": true
-    },
-    {
-     "name": "sea-day1",
-     "status": 200,
-     "bytes": 3283,
-     "sha256_prefix": "6ef4fd1655a70db1",
-     "changed": true
-    },
-    {
-     "name": "sea-day2",
-     "status": 200,
-     "bytes": 3274,
-     "sha256_prefix": "f4571d7099806b6b",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "a84bc21",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/a84bc21013f5eae48c16853f9b5038905f597fcd",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/0796eae...a84bc21"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 151667,
-  "files_in_vault_working_copy": 20,
-  "bytes_in_vault_working_copy": 63003,
-  "dated_copies_in_vault": 15,
+  "bytes_in_git_data": 153090,
+  "files_in_vault_working_copy": 23,
+  "bytes_in_vault_working_copy": 72855,
+  "dated_copies_in_vault": 18,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-sea/reads.json",
@@ -1013,12 +1013,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 40 of 93 reads over 10 days, about 3.8 times a day: twice a day fits.",
-  "basis": "suggestion derived from 93 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 40,
-  "runs_kept": 93,
-  "days_covered": 10.5,
-  "changes_per_day": 3.8
+  "line": "The data changed on 41 of 94 reads over 11 days, about 3.7 times a day: twice a day fits.",
+  "basis": "suggestion derived from 94 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 41,
+  "runs_kept": 94,
+  "days_covered": 10.9,
+  "changes_per_day": 3.7
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",
