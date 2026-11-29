@@ -1,48 +1,48 @@
 {
  "source": "euvd",
  "title": "EU Vulnerability Database: latest, exploited and recently updated (ENISA EUVD)",
- "read_at": "2026-11-29T07:06:56Z",
+ "read_at": "2026-11-29T18:08:29Z",
  "provenance": {
   "source": "https://euvd.enisa.europa.eu/",
   "page": "https://euvd.enisa.europa.eu/apidoc",
-  "read_at": "2026-11-29T07:06:56Z",
+  "read_at": "2026-11-29T18:08:29Z",
   "by": "sources/euvd/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "EUVD's API page says no authentication is needed and sets limits of 100 records a request; the EUVD site's footer links ENISA's legal notice, 1.2: reproduction of material on ENISA's website is authorised if the source is acknowledged, unless stated otherwise. robots.txt of euvd.enisa.europa.eu: all agents, nothing disallowed; euvdservices.enisa.europa.eu (the API host) has no robots.txt (404). We name ENISA and the EUVD as the source. EUVD has no separate data licence page that we found: reuse rests on the ENISA legal notice (not reviewed by a person).",
   "api": "https://euvdservices.enisa.europa.eu/api",
-  "window_from": "2026-11-28T07:06:56Z",
-  "window_to": "2026-11-29T07:06:56Z",
+  "window_from": "2026-11-28T18:08:29Z",
+  "window_to": "2026-11-29T18:08:29Z",
   "interface": "EUVD published API (https://euvd.enisa.europa.eu/apidoc), no key",
   "robots": "https://euvd.enisa.europa.eu/robots.txt (User-agent *, empty Disallow); euvdservices.enisa.europa.eu/robots.txt answered 404 (no rules)"
  },
  "about": "Vulnerabilities in the EU Vulnerability Database (EUVD, run by ENISA) that were published or updated in the 24 hours before the read, plus EUVD's own latest and exploited lists: each with its EUVD identifier, CVE aliases, dates, CVSS base score and version, a severity band (ours, from the score by the standard CVSS ranges), vendor and product names, whether EUVD lists it as exploited, and a link to the EUVD page; and totals per day and severity (daily_totals, 14 days, complete true only for a whole UTC day). Values are EUVD's, kept as served; the totals are ours. Descriptions and references are not kept. Source: ENISA, EUVD (euvd.enisa.europa.eu); reproduction is authorised if the source is acknowledged. Times are read as UTC. Vulnerabilities in products, never a victim, host or address. A weak signal, not an audit.",
  "counts": {
-  "in_last_24h": 124,
-  "new_last_24h": 77,
-  "updated_not_new_last_24h": 39,
+  "in_last_24h": 126,
+  "new_last_24h": 110,
+  "updated_not_new_last_24h": 8,
   "exploited_in_last_24h": 0,
   "exploited_total_euvd": 1827,
-  "euvd_total_since_window_start": 244,
+  "euvd_total_since_window_start": 309,
   "records_read": 200,
   "pages_complete": true,
-  "oldest_update_reached": "2026-11-28T02:34:56Z",
+  "oldest_update_reached": "2026-11-28T03:50:33Z",
   "fields_dropped_em_dash": 0,
   "fields_dropped_wording": 0
  },
  "last_24h": {
-  "new": 77,
+  "new": 110,
   "new_by_severity": {
-   "CRITICAL": 7,
-   "HIGH": 7,
-   "MEDIUM": 63,
-   "LOW": 0,
+   "CRITICAL": 22,
+   "HIGH": 12,
+   "MEDIUM": 73,
+   "LOW": 3,
    "NONE": 0,
    "unscored": 0
   },
-  "updated": 39,
+  "updated": 8,
   "updated_by_severity": {
-   "CRITICAL": 6,
-   "HIGH": 22,
-   "MEDIUM": 11,
+   "CRITICAL": 2,
+   "HIGH": 3,
+   "MEDIUM": 3,
    "LOW": 0,
    "NONE": 0,
    "unscored": 0
@@ -219,69 +219,77 @@
    "counted_at": "2026-11-28T18:08:00Z"
   },
   "2026-11-28": {
-   "new": 47,
-   "modified": 38,
+   "new": 18,
+   "modified": 4,
    "by_severity": {
     "new": {
-     "CRITICAL": 4,
-     "HIGH": 3,
-     "MEDIUM": 40,
+     "CRITICAL": 3,
+     "HIGH": 0,
+     "MEDIUM": 15,
      "LOW": 0,
      "NONE": 0,
      "unscored": 0
     },
     "modified": {
-     "CRITICAL": 6,
-     "HIGH": 22,
-     "MEDIUM": 10,
+     "CRITICAL": 2,
+     "HIGH": 2,
+     "MEDIUM": 0,
      "LOW": 0,
      "NONE": 0,
      "unscored": 0
     }
    },
    "complete": false,
-   "counted_at": "2026-11-29T07:06:56Z"
+   "counted_at": "2026-11-29T18:08:29Z"
   },
   "2026-11-29": {
-   "new": 30,
-   "modified": 1,
+   "new": 92,
+   "modified": 4,
    "by_severity": {
     "new": {
-     "CRITICAL": 3,
-     "HIGH": 4,
-     "MEDIUM": 23,
-     "LOW": 0,
+     "CRITICAL": 19,
+     "HIGH": 12,
+     "MEDIUM": 58,
+     "LOW": 3,
      "NONE": 0,
      "unscored": 0
     },
     "modified": {
      "CRITICAL": 0,
-     "HIGH": 0,
-     "MEDIUM": 1,
+     "HIGH": 1,
+     "MEDIUM": 3,
      "LOW": 0,
      "NONE": 0,
      "unscored": 0
     }
    },
    "complete": false,
-   "counted_at": "2026-11-29T07:06:56Z"
+   "counted_at": "2026-11-29T18:08:29Z"
   }
  },
  "new_by_vendor": [
   {
-   "vendor": "itsourcecode",
-   "new": 5
-  },
-  {
    "vendor": "d-link",
-   "new": 4
+   "new": 15
   },
   {
-   "vendor": "openairinterface",
-   "new": 4
+   "vendor": "itsourcecode",
+   "new": 11
   },
   {
    "vendor": "tenda",
+   "new": 11
+  },
+  {
+   "vendor": "sourcecodester",
+   "new": 5
+  },
+  {
+   "vendor": "gkostka",
+   "new": 4
+  },
+  {
+   "vendor": "ronf",
    "new": 4
   },
   {
@@ -293,11 +301,23 @@
    "new": 3
   },
   {
-   "vendor": "ggml-org",
+   "vendor": "bbc",
    "new": 2
   },
   {
-   "vendor": "giuspen",
+   "vendor": "david-crty",
+   "new": 2
+  },
+  {
+   "vendor": "defaultfuction",
+   "new": 2
+  },
+  {
+   "vendor": "ffmpeg",
+   "new": 2
+  },
+  {
+   "vendor": "ggml-org",
    "new": 2
   },
   {
@@ -305,7 +325,15 @@
    "new": 2
   },
   {
+   "vendor": "mediaarea",
+   "new": 2
+  },
+  {
    "vendor": "metadist",
+   "new": 2
+  },
+  {
+   "vendor": "osgeo",
    "new": 2
   },
   {
@@ -314,6 +342,10 @@
   },
   {
    "vendor": "tencentcloud",
+   "new": 2
+  },
+  {
+   "vendor": "thingsboard",
    "new": 2
   },
   {
@@ -335,38 +367,6 @@
   {
    "vendor": "alexander-torosh",
    "new": 1
-  },
-  {
-   "vendor": "alexta69",
-   "new": 1
-  },
-  {
-   "vendor": "armur-ai",
-   "new": 1
-  },
-  {
-   "vendor": "assimp",
-   "new": 1
-  },
-  {
-   "vendor": "caronc",
-   "new": 1
-  },
-  {
-   "vendor": "cloud-cv",
-   "new": 1
-  },
-  {
-   "vendor": "crmperks",
-   "new": 1
-  },
-  {
-   "vendor": "davenardella",
-   "new": 1
-  },
-  {
-   "vendor": "dcatadmin",
-   "new": 1
   }
  ],
  "latest_list": [
@@ -382,6 +382,1686 @@
   "EUVD-2026-130376"
  ],
  "vulnerabilities": [
+  {
+   "id": "EUVD-2026-137802",
+   "aliases": [
+    "CVE-2026-138290"
+   ],
+   "published": "2026-11-29T17:15:12Z",
+   "updated": "2026-11-29T17:15:12Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DSL-2640B"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137802",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137801",
+   "aliases": [
+    "CVE-2026-138289"
+   ],
+   "published": "2026-11-29T17:00:18Z",
+   "updated": "2026-11-29T17:00:18Z",
+   "base_score": 9.4,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DSL-2640B"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137801",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137800",
+   "aliases": [
+    "CVE-2026-138288"
+   ],
+   "published": "2026-11-29T16:45:20Z",
+   "updated": "2026-11-29T16:45:20Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DSL-2640B"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137800",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137799",
+   "aliases": [
+    "CVE-2026-138287"
+   ],
+   "published": "2026-11-29T16:30:18Z",
+   "updated": "2026-11-29T16:30:18Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DSL-2640B"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137799",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137798",
+   "aliases": [
+    "CVE-2026-138286"
+   ],
+   "published": "2026-11-29T16:15:16Z",
+   "updated": "2026-11-29T16:15:16Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "ComputerUseAgent"
+   ],
+   "products": [
+    {
+     "vendor": "ComputerUseAgent",
+     "product": "AutoCua"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137798",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2015-9442",
+   "aliases": [
+    "CVE-2015-20131"
+   ],
+   "published": "2026-11-29T16:05:19Z",
+   "updated": "2026-11-29T16:05:19Z",
+   "base_score": 7.1,
+   "score_version": "4.0",
+   "severity": "HIGH",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DIR-820L"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2015-9442",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2017-19030",
+   "aliases": [
+    "CVE-2017-20292"
+   ],
+   "published": "2026-11-29T16:05:18Z",
+   "updated": "2026-11-29T16:05:18Z",
+   "base_score": 9.3,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "Cerio"
+   ],
+   "products": [
+    {
+     "vendor": "Cerio",
+     "product": "DT-300N"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2017-19030",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137797",
+   "aliases": [
+    "CVE-2026-138382"
+   ],
+   "published": "2026-11-29T16:05:17Z",
+   "updated": "2026-11-29T16:05:17Z",
+   "base_score": 7.3,
+   "score_version": "4.0",
+   "severity": "HIGH",
+   "vendors": [
+    "Open Asset Import Library",
+    "assimp"
+   ],
+   "products": [
+    {
+     "vendor": "Open Asset Import Library",
+     "product": "Assimp"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137797",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137796",
+   "aliases": [
+    "CVE-2026-138383"
+   ],
+   "published": "2026-11-29T16:05:16Z",
+   "updated": "2026-11-29T16:05:16Z",
+   "base_score": 2.3,
+   "score_version": "4.0",
+   "severity": "LOW",
+   "vendors": [
+    "Forceu"
+   ],
+   "products": [
+    {
+     "vendor": "Forceu",
+     "product": "Gokapi"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137796",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137795",
+   "aliases": [
+    "CVE-2026-138285"
+   ],
+   "published": "2026-11-29T16:00:19Z",
+   "updated": "2026-11-29T16:00:19Z",
+   "base_score": 8.7,
+   "score_version": "4.0",
+   "severity": "HIGH",
+   "vendors": [
+    "Tenda"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137795",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137794",
+   "aliases": [
+    "CVE-2026-138284"
+   ],
+   "published": "2026-11-29T15:45:14Z",
+   "updated": "2026-11-29T15:45:14Z",
+   "base_score": 8.7,
+   "score_version": "4.0",
+   "severity": "HIGH",
+   "vendors": [
+    "Tenda"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137794",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137793",
+   "aliases": [
+    "CVE-2026-138283"
+   ],
+   "published": "2026-11-29T15:30:18Z",
+   "updated": "2026-11-29T15:30:18Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "Tenda"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137793",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137792",
+   "aliases": [
+    "CVE-2026-138282"
+   ],
+   "published": "2026-11-29T15:15:22Z",
+   "updated": "2026-11-29T15:15:22Z",
+   "base_score": 8.7,
+   "score_version": "4.0",
+   "severity": "HIGH",
+   "vendors": [
+    "Tenda"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137792",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137791",
+   "aliases": [
+    "CVE-2026-138281"
+   ],
+   "published": "2026-11-29T15:00:19Z",
+   "updated": "2026-11-29T15:00:19Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "Tenda"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137791",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137790",
+   "aliases": [
+    "CVE-2026-138280"
+   ],
+   "published": "2026-11-29T14:45:17Z",
+   "updated": "2026-11-29T14:45:17Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "Tenda"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137790",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137789",
+   "aliases": [
+    "CVE-2026-138279"
+   ],
+   "published": "2026-11-29T14:30:15Z",
+   "updated": "2026-11-29T14:30:15Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DIR-X1860Z"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137789",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137788",
+   "aliases": [
+    "CVE-2026-138278"
+   ],
+   "published": "2026-11-29T14:15:20Z",
+   "updated": "2026-11-29T14:15:20Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DIR-X1860Z"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137788",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137787",
+   "aliases": [
+    "CVE-2026-138276"
+   ],
+   "published": "2026-11-29T14:00:53Z",
+   "updated": "2026-11-29T14:00:53Z",
+   "base_score": 5.1,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "thingsboard"
+   ],
+   "products": [
+    {
+     "vendor": "thingsboard",
+     "product": "ThingsBoard"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137787",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137786",
+   "aliases": [
+    "CVE-2026-138275"
+   ],
+   "published": "2026-11-29T13:45:13Z",
+   "updated": "2026-11-29T13:45:13Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "DefaultFuction",
+    "itsourcecode"
+   ],
+   "products": [
+    {
+     "vendor": "DefaultFuction",
+     "product": "Sales and Inventory Management System Project In PHP"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137786",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-135433",
+   "aliases": [
+    "CVE-2026-136912"
+   ],
+   "published": "2026-11-25T14:51:36Z",
+   "updated": "2026-11-29T13:34:05Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "strangerstudios"
+   ],
+   "products": [
+    {
+     "vendor": "strangerstudios",
+     "product": "Paid Memberships Pro – Content Restriction, User Registration, & Paid Subscripti"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-135433",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-107017",
+   "aliases": [
+    "CVE-2026-114066"
+   ],
+   "published": "2026-10-21T00:36:38Z",
+   "updated": "2026-11-29T13:34:04Z",
+   "base_score": 7.2,
+   "score_version": "4.0",
+   "severity": "HIGH",
+   "vendors": [
+    "triggerdotdev"
+   ],
+   "products": [
+    {
+     "vendor": "triggerdotdev",
+     "product": "trigger.dev"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-107017",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137785",
+   "aliases": [
+    "CVE-2026-138274"
+   ],
+   "published": "2026-11-29T13:30:19Z",
+   "updated": "2026-11-29T13:30:19Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "Tenda"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "W12"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137785",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2025-211377",
+   "aliases": [
+    "CVE-2025-71475"
+   ],
+   "published": "2026-11-29T13:24:30Z",
+   "updated": "2026-11-29T13:24:30Z",
+   "base_score": 6.8,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "FFMPEG"
+   ],
+   "products": [
+    {
+     "vendor": "FFMPEG",
+     "product": "FFmpeg"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-211377",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2025-211376",
+   "aliases": [
+    "CVE-2025-71476"
+   ],
+   "published": "2026-11-29T13:24:29Z",
+   "updated": "2026-11-29T13:24:29Z",
+   "base_score": 6.8,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "FFMPEG"
+   ],
+   "products": [
+    {
+     "vendor": "FFMPEG",
+     "product": "FFmpeg"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-211376",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137767",
+   "aliases": [
+    "CVE-2026-138368"
+   ],
+   "published": "2026-11-29T13:24:28Z",
+   "updated": "2026-11-29T13:24:28Z",
+   "base_score": 6.8,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "gkostka"
+   ],
+   "products": [
+    {
+     "vendor": "gkostka",
+     "product": "lwext4"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137767",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137768",
+   "aliases": [
+    "CVE-2026-138369"
+   ],
+   "published": "2026-11-29T13:24:27Z",
+   "updated": "2026-11-29T13:24:27Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "gkostka"
+   ],
+   "products": [
+    {
+     "vendor": "gkostka",
+     "product": "lwext4"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137768",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137769",
+   "aliases": [
+    "CVE-2026-138370"
+   ],
+   "published": "2026-11-29T13:24:26Z",
+   "updated": "2026-11-29T13:24:26Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "gkostka"
+   ],
+   "products": [
+    {
+     "vendor": "gkostka",
+     "product": "lwext4"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137769",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137770",
+   "aliases": [
+    "CVE-2026-138371"
+   ],
+   "published": "2026-11-29T13:24:25Z",
+   "updated": "2026-11-29T13:24:25Z",
+   "base_score": 6.8,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "gkostka"
+   ],
+   "products": [
+    {
+     "vendor": "gkostka",
+     "product": "lwext4"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137770",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137771",
+   "aliases": [
+    "CVE-2026-138372"
+   ],
+   "published": "2026-11-29T13:24:24Z",
+   "updated": "2026-11-29T13:24:24Z",
+   "base_score": 5.1,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "bPlugins"
+   ],
+   "products": [
+    {
+     "vendor": "bPlugins",
+     "product": "Embed Lottie Player"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137771",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137772",
+   "aliases": [
+    "CVE-2026-138373"
+   ],
+   "published": "2026-11-29T13:24:23Z",
+   "updated": "2026-11-29T13:24:23Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "Starlink"
+   ],
+   "products": [
+    {
+     "vendor": "Starlink",
+     "product": "AST"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137772",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137773",
+   "aliases": [
+    "CVE-2026-138374"
+   ],
+   "published": "2026-11-29T13:24:21Z",
+   "updated": "2026-11-29T13:24:21Z",
+   "base_score": 7.7,
+   "score_version": "4.0",
+   "severity": "HIGH",
+   "vendors": [
+    "ronf"
+   ],
+   "products": [
+    {
+     "vendor": "ronf",
+     "product": "asyncssh"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137773",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137774",
+   "aliases": [
+    "CVE-2026-138375"
+   ],
+   "published": "2026-11-29T13:24:20Z",
+   "updated": "2026-11-29T13:24:20Z",
+   "base_score": 2.3,
+   "score_version": "4.0",
+   "severity": "LOW",
+   "vendors": [
+    "ronf"
+   ],
+   "products": [
+    {
+     "vendor": "ronf",
+     "product": "asyncssh"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137774",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137775",
+   "aliases": [
+    "CVE-2026-138376"
+   ],
+   "published": "2026-11-29T13:24:19Z",
+   "updated": "2026-11-29T13:24:19Z",
+   "base_score": 7.4,
+   "score_version": "4.0",
+   "severity": "HIGH",
+   "vendors": [
+    "ronf"
+   ],
+   "products": [
+    {
+     "vendor": "ronf",
+     "product": "asyncssh"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137775",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137776",
+   "aliases": [
+    "CVE-2026-138377"
+   ],
+   "published": "2026-11-29T13:24:18Z",
+   "updated": "2026-11-29T13:24:18Z",
+   "base_score": 7.6,
+   "score_version": "4.0",
+   "severity": "HIGH",
+   "vendors": [
+    "ronf"
+   ],
+   "products": [
+    {
+     "vendor": "ronf",
+     "product": "asyncssh"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137776",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137777",
+   "aliases": [
+    "CVE-2026-138378"
+   ],
+   "published": "2026-11-29T13:24:17Z",
+   "updated": "2026-11-29T13:24:17Z",
+   "base_score": 9.1,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "zaguiini"
+   ],
+   "products": [
+    {
+     "vendor": "zaguiini",
+     "product": "react-native-pure-jwt"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137777",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137778",
+   "aliases": [
+    "CVE-2026-138379"
+   ],
+   "published": "2026-11-29T13:24:16Z",
+   "updated": "2026-11-29T13:24:16Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "flare-collection"
+   ],
+   "products": [
+    {
+     "vendor": "flare-collection",
+     "product": "flare-redact"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137778",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137779",
+   "aliases": [
+    "CVE-2026-138380"
+   ],
+   "published": "2026-11-29T13:24:15Z",
+   "updated": "2026-11-29T13:24:15Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "MediaArea"
+   ],
+   "products": [
+    {
+     "vendor": "MediaArea",
+     "product": "MediaInfoLib"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137779",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137780",
+   "aliases": [
+    "CVE-2026-138381"
+   ],
+   "published": "2026-11-29T13:24:14Z",
+   "updated": "2026-11-29T13:24:14Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "GNU"
+   ],
+   "products": [],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137780",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137781",
+   "aliases": [
+    "CVE-2026-138227"
+   ],
+   "published": "2026-11-29T13:15:19Z",
+   "updated": "2026-11-29T13:15:19Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "R95"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137781",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137782",
+   "aliases": [
+    "CVE-2026-138226"
+   ],
+   "published": "2026-11-29T13:00:20Z",
+   "updated": "2026-11-29T13:00:20Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "R95"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137782",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137783",
+   "aliases": [
+    "CVE-2026-138225"
+   ],
+   "published": "2026-11-29T12:45:16Z",
+   "updated": "2026-11-29T12:45:16Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "R95"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137783",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137784",
+   "aliases": [
+    "CVE-2026-138224"
+   ],
+   "published": "2026-11-29T12:30:22Z",
+   "updated": "2026-11-29T12:30:22Z",
+   "base_score": 5.1,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "David-Crty"
+   ],
+   "products": [
+    {
+     "vendor": "David-Crty",
+     "product": "Databasement"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137784",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137744",
+   "aliases": [
+    "CVE-2026-138223"
+   ],
+   "published": "2026-11-29T12:15:20Z",
+   "updated": "2026-11-29T12:15:20Z",
+   "base_score": 10,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "David-Crty"
+   ],
+   "products": [
+    {
+     "vendor": "David-Crty",
+     "product": "Databasement"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137744",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137743",
+   "aliases": [
+    "CVE-2026-138222"
+   ],
+   "published": "2026-11-29T12:00:18Z",
+   "updated": "2026-11-29T12:00:18Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "SourceCodester",
+    "itsourcecode"
+   ],
+   "products": [
+    {
+     "vendor": "SourceCodester",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137743",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137742",
+   "aliases": [
+    "CVE-2026-138221"
+   ],
+   "published": "2026-11-29T11:45:13Z",
+   "updated": "2026-11-29T11:45:13Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "SourceCodester",
+    "itsourcecode"
+   ],
+   "products": [
+    {
+     "vendor": "SourceCodester",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137742",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137741",
+   "aliases": [
+    "CVE-2026-138220"
+   ],
+   "published": "2026-11-29T11:30:16Z",
+   "updated": "2026-11-29T11:30:16Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "SourceCodester",
+    "itsourcecode"
+   ],
+   "products": [
+    {
+     "vendor": "SourceCodester",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137741",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137736",
+   "aliases": [
+    "CVE-2026-138219"
+   ],
+   "published": "2026-11-29T11:15:14Z",
+   "updated": "2026-11-29T11:15:14Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "SourceCodester",
+    "itsourcecode"
+   ],
+   "products": [
+    {
+     "vendor": "SourceCodester",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137736",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137735",
+   "aliases": [
+    "CVE-2026-138218"
+   ],
+   "published": "2026-11-29T11:00:20Z",
+   "updated": "2026-11-29T11:00:20Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "SourceCodester",
+    "itsourcecode"
+   ],
+   "products": [
+    {
+     "vendor": "SourceCodester",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137735",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137734",
+   "aliases": [
+    "CVE-2026-138217"
+   ],
+   "published": "2026-11-29T10:45:15Z",
+   "updated": "2026-11-29T10:45:15Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "itsourcecode"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Insurance Management System"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137734",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137733",
+   "aliases": [
+    "CVE-2026-138216"
+   ],
+   "published": "2026-11-29T10:30:21Z",
+   "updated": "2026-11-29T10:30:21Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "kyz",
+    "libmspack"
+   ],
+   "products": [
+    {
+     "vendor": "libmspack",
+     "product": "libmspack"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137733",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137728",
+   "aliases": [
+    "CVE-2026-138215"
+   ],
+   "published": "2026-11-29T10:15:20Z",
+   "updated": "2026-11-29T10:15:20Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "OSGeo"
+   ],
+   "products": [
+    {
+     "vendor": "OSGeo",
+     "product": "libgeotiff"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137728",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137727",
+   "aliases": [
+    "CVE-2026-138214"
+   ],
+   "published": "2026-11-29T10:00:29Z",
+   "updated": "2026-11-29T10:00:29Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "OSGeo"
+   ],
+   "products": [
+    {
+     "vendor": "OSGeo",
+     "product": "libgeotiff"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137727",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137726",
+   "aliases": [
+    "CVE-2026-138213"
+   ],
+   "published": "2026-11-29T09:45:17Z",
+   "updated": "2026-11-29T09:45:17Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "KhronosGroup"
+   ],
+   "products": [
+    {
+     "vendor": "KhronosGroup",
+     "product": "KTX-Software"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137726",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137725",
+   "aliases": [
+    "CVE-2026-138212"
+   ],
+   "published": "2026-11-29T09:30:27Z",
+   "updated": "2026-11-29T09:30:27Z",
+   "base_score": 2.4,
+   "score_version": "4.0",
+   "severity": "LOW",
+   "vendors": [],
+   "products": [],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137725",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137720",
+   "aliases": [
+    "CVE-2026-138211"
+   ],
+   "published": "2026-11-29T09:15:13Z",
+   "updated": "2026-11-29T09:15:13Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [],
+   "products": [],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137720",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-18518",
+   "aliases": [
+    "CVE-2026-5418"
+   ],
+   "published": "2026-04-02T18:30:14Z",
+   "updated": "2026-11-29T09:09:37Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "appsmithorg"
+   ],
+   "products": [
+    {
+     "vendor": "appsmithorg",
+     "product": "appsmith"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-18518",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137719",
+   "aliases": [
+    "CVE-2026-138210"
+   ],
+   "published": "2026-11-29T09:00:25Z",
+   "updated": "2026-11-29T09:00:25Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "BBC"
+   ],
+   "products": [
+    {
+     "vendor": "BBC",
+     "product": "bmx"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137719",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137718",
+   "aliases": [
+    "CVE-2026-138209"
+   ],
+   "published": "2026-11-29T08:45:15Z",
+   "updated": "2026-11-29T08:45:15Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "BBC"
+   ],
+   "products": [
+    {
+     "vendor": "BBC",
+     "product": "bmx"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137718",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137717",
+   "aliases": [
+    "CVE-2026-138208"
+   ],
+   "published": "2026-11-29T08:30:27Z",
+   "updated": "2026-11-29T08:30:27Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "MediaArea"
+   ],
+   "products": [
+    {
+     "vendor": "MediaArea",
+     "product": "MediaInfoLib"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137717",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137713",
+   "aliases": [
+    "CVE-2026-138207"
+   ],
+   "published": "2026-11-29T08:15:16Z",
+   "updated": "2026-11-29T08:15:16Z",
+   "base_score": 4.8,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "letta-ai"
+   ],
+   "products": [
+    {
+     "vendor": "letta-ai",
+     "product": "letta-code"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137713",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137712",
+   "aliases": [
+    "CVE-2026-138206"
+   ],
+   "published": "2026-11-29T08:00:22Z",
+   "updated": "2026-11-29T08:00:22Z",
+   "base_score": 4.8,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "Neovateai"
+   ],
+   "products": [
+    {
+     "vendor": "Neovateai",
+     "product": "neovate-code"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137712",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137711",
+   "aliases": [
+    "CVE-2026-138205"
+   ],
+   "published": "2026-11-29T07:30:25Z",
+   "updated": "2026-11-29T07:30:25Z",
+   "base_score": 4.8,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "shareAI-lab"
+   ],
+   "products": [
+    {
+     "vendor": "shareAI-lab",
+     "product": "Kode-CLI"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137711",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137707",
+   "aliases": [
+    "CVE-2026-138203"
+   ],
+   "published": "2026-11-29T07:15:13Z",
+   "updated": "2026-11-29T07:15:13Z",
+   "base_score": 5.3,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "itsourcecode"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Event Management System"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137707",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137706",
+   "aliases": [
+    "CVE-2026-138202"
+   ],
+   "published": "2026-11-29T07:00:20Z",
+   "updated": "2026-11-29T07:00:20Z",
+   "base_score": 6.9,
+   "score_version": "4.0",
+   "severity": "MEDIUM",
+   "vendors": [
+    "Marmotedu",
+    "Soffid"
+   ],
+   "products": [
+    {
+     "vendor": "Soffid",
+     "product": "IAM"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137706",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
+  {
+   "id": "EUVD-2026-137705",
+   "aliases": [
+    "CVE-2026-138201"
+   ],
+   "published": "2026-11-29T06:45:13Z",
+   "updated": "2026-11-29T06:45:13Z",
+   "base_score": 9.4,
+   "score_version": "4.0",
+   "severity": "CRITICAL",
+   "vendors": [
+    "D-Link"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DIR-629"
+    }
+   ],
+   "products_more": 0,
+   "exploited": false,
+   "exploited_since": null,
+   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137705",
+   "in_latest_list": false,
+   "in_exploited_list": false
+  },
   {
    "id": "EUVD-2026-137698",
    "aliases": [
@@ -1721,1621 +3401,6 @@
    "exploited": false,
    "exploited_since": null,
    "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137621",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137620",
-   "aliases": [
-    "CVE-2026-138077"
-   ],
-   "published": "2026-11-28T18:00:25Z",
-   "updated": "2026-11-28T18:00:25Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "uvwt"
-   ],
-   "products": [
-    {
-     "vendor": "uvwt",
-     "product": "agentdock"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137620",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137619",
-   "aliases": [
-    "CVE-2026-138076"
-   ],
-   "published": "2026-11-28T17:45:21Z",
-   "updated": "2026-11-28T17:45:21Z",
-   "base_score": 6.3,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "Gimanh"
-   ],
-   "products": [
-    {
-     "vendor": "Gimanh",
-     "product": "taskview-community"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137619",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137618",
-   "aliases": [
-    "CVE-2026-138299"
-   ],
-   "published": "2026-11-28T17:05:36Z",
-   "updated": "2026-11-28T17:05:36Z",
-   "base_score": 5.7,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "giuspen"
-   ],
-   "products": [
-    {
-     "vendor": "giuspen",
-     "product": "cherrytree"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137618",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137617",
-   "aliases": [
-    "CVE-2026-138300"
-   ],
-   "published": "2026-11-28T17:05:34Z",
-   "updated": "2026-11-28T17:05:34Z",
-   "base_score": 4.8,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "giuspen"
-   ],
-   "products": [
-    {
-     "vendor": "giuspen",
-     "product": "cherrytree"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137617",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137616",
-   "aliases": [
-    "CVE-2026-138301"
-   ],
-   "published": "2026-11-28T17:05:33Z",
-   "updated": "2026-11-28T17:05:33Z",
-   "base_score": 6.8,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "Open Asset Import Library",
-    "assimp"
-   ],
-   "products": [
-    {
-     "vendor": "Open Asset Import Library",
-     "product": "Assimp"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137616",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137615",
-   "aliases": [
-    "CVE-2026-138075"
-   ],
-   "published": "2026-11-28T17:00:24Z",
-   "updated": "2026-11-28T17:00:24Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "shopizer-ecommerce"
-   ],
-   "products": [
-    {
-     "vendor": "shopizer-ecommerce",
-     "product": "shopizer"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137615",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137614",
-   "aliases": [
-    "CVE-2026-138293"
-   ],
-   "published": "2026-11-28T16:51:56Z",
-   "updated": "2026-11-28T16:51:56Z",
-   "base_score": 8.3,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "eleith"
-   ],
-   "products": [
-    {
-     "vendor": "eleith",
-     "product": "emailjs"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137614",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137613",
-   "aliases": [
-    "CVE-2026-138294"
-   ],
-   "published": "2026-11-28T16:51:55Z",
-   "updated": "2026-11-28T16:51:55Z",
-   "base_score": 8.7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "GPAC"
-   ],
-   "products": [],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137613",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137612",
-   "aliases": [
-    "CVE-2026-138295"
-   ],
-   "published": "2026-11-28T16:51:53Z",
-   "updated": "2026-11-28T16:51:53Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "net-snmp"
-   ],
-   "products": [
-    {
-     "vendor": "net-snmp",
-     "product": "net-snmp"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137612",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-126980",
-   "aliases": [
-    "CVE-2026-125163"
-   ],
-   "published": "2026-11-17T11:11:17Z",
-   "updated": "2026-11-28T16:30:29Z",
-   "base_score": 6.3,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "TYPO3"
-   ],
-   "products": [
-    {
-     "vendor": "TYPO3",
-     "product": "TYPO3 CMS"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-126980",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137611",
-   "aliases": [
-    "CVE-2026-138074"
-   ],
-   "published": "2026-11-28T16:30:21Z",
-   "updated": "2026-11-28T16:30:21Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "go-dev-frame"
-   ],
-   "products": [
-    {
-     "vendor": "go-dev-frame",
-     "product": "sponge"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137611",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137604",
-   "aliases": [
-    "CVE-2026-138056"
-   ],
-   "published": "2026-11-28T16:00:13Z",
-   "updated": "2026-11-28T16:00:13Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "SonicJs-Org"
-   ],
-   "products": [
-    {
-     "vendor": "SonicJs-Org",
-     "product": "sonicjs"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137604",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-70665",
-   "aliases": [
-    "CVE-2026-85388"
-   ],
-   "published": "2026-09-03T18:54:22Z",
-   "updated": "2026-11-28T15:55:02Z",
-   "base_score": 8.6,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "Worklenz"
-   ],
-   "products": [
-    {
-     "vendor": "Worklenz",
-     "product": "worklenz"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-70665",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-44914",
-   "aliases": [
-    "CVE-2026-63305"
-   ],
-   "published": "2026-07-16T12:19:16Z",
-   "updated": "2026-11-28T15:55:00Z",
-   "base_score": 9.2,
-   "score_version": "4.0",
-   "severity": "CRITICAL",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-44914",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-44913",
-   "aliases": [
-    "CVE-2026-63304"
-   ],
-   "published": "2026-07-16T12:19:16Z",
-   "updated": "2026-11-28T15:54:59Z",
-   "base_score": 9.2,
-   "score_version": "4.0",
-   "severity": "CRITICAL",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-44913",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-135757",
-   "aliases": [
-    "CVE-2026-137089"
-   ],
-   "published": "2026-11-25T19:32:44Z",
-   "updated": "2026-11-28T15:54:57Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "shanewholloway"
-   ],
-   "products": [
-    {
-     "vendor": "shanewholloway",
-     "product": "merge-deep-composed"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-135757",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-135710",
-   "aliases": [
-    "CVE-2026-137058"
-   ],
-   "published": "2026-11-25T19:33:19Z",
-   "updated": "2026-11-28T15:54:56Z",
-   "base_score": 8.7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "harrisiirak"
-   ],
-   "products": [
-    {
-     "vendor": "harrisiirak",
-     "product": "cron-parser"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-135710",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-124025",
-   "aliases": [
-    "CVE-2026-126810"
-   ],
-   "published": "2026-11-11T20:53:11Z",
-   "updated": "2026-11-28T15:54:54Z",
-   "base_score": 5.1,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-124025",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-124024",
-   "aliases": [
-    "CVE-2026-126809"
-   ],
-   "published": "2026-11-11T20:53:10Z",
-   "updated": "2026-11-28T15:54:53Z",
-   "base_score": 6.1,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-124024",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-124021",
-   "aliases": [
-    "CVE-2026-126806"
-   ],
-   "published": "2026-11-11T20:53:08Z",
-   "updated": "2026-11-28T15:54:52Z",
-   "base_score": 9.3,
-   "score_version": "4.0",
-   "severity": "CRITICAL",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-124021",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-124020",
-   "aliases": [
-    "CVE-2026-126805"
-   ],
-   "published": "2026-11-11T20:53:08Z",
-   "updated": "2026-11-28T15:54:50Z",
-   "base_score": 8.6,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-124020",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-124019",
-   "aliases": [
-    "CVE-2026-126804"
-   ],
-   "published": "2026-11-11T20:53:07Z",
-   "updated": "2026-11-28T15:54:49Z",
-   "base_score": 7.2,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-124019",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-123070",
-   "aliases": [
-    "CVE-2026-126545"
-   ],
-   "published": "2026-11-11T00:58:56Z",
-   "updated": "2026-11-28T15:54:47Z",
-   "base_score": 5.3,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-123070",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-123069",
-   "aliases": [
-    "CVE-2026-126544"
-   ],
-   "published": "2026-11-11T00:58:55Z",
-   "updated": "2026-11-28T15:54:46Z",
-   "base_score": 5.3,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-123069",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-123068",
-   "aliases": [
-    "CVE-2026-126543"
-   ],
-   "published": "2026-11-11T00:58:54Z",
-   "updated": "2026-11-28T15:54:45Z",
-   "base_score": 8.7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-123068",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-123066",
-   "aliases": [
-    "CVE-2026-126541"
-   ],
-   "published": "2026-11-11T00:58:53Z",
-   "updated": "2026-11-28T15:54:43Z",
-   "base_score": 8.6,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "WWBN"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-123066",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-101256",
-   "aliases": [
-    "CVE-2026-110628"
-   ],
-   "published": "2026-10-14T14:17:03Z",
-   "updated": "2026-11-28T15:54:42Z",
-   "base_score": 9.2,
-   "score_version": "4.0",
-   "severity": "CRITICAL",
-   "vendors": [
-    "kanbn"
-   ],
-   "products": [
-    {
-     "vendor": "kanbn",
-     "product": "kan"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-101256",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137603",
-   "aliases": [
-    "CVE-2026-138055"
-   ],
-   "published": "2026-11-28T15:45:20Z",
-   "updated": "2026-11-28T15:45:20Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "Cloud-CV"
-   ],
-   "products": [
-    {
-     "vendor": "Cloud-CV",
-     "product": "EvalAI"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137603",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-135806",
-   "aliases": [
-    "CVE-2026-69697"
-   ],
-   "published": "2026-11-25T21:30:12Z",
-   "updated": "2026-11-28T15:39:57Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "Ladybird Web Solution",
-    "Ladybirdweb"
-   ],
-   "products": [
-    {
-     "vendor": "Ladybirdweb",
-     "product": "Faveo Helpdesk"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-135806",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137509",
-   "aliases": [
-    "CVE-2026-138048"
-   ],
-   "published": "2026-11-27T19:38:16Z",
-   "updated": "2026-11-28T15:39:56Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "binwiederhier",
-    "ntfy"
-   ],
-   "products": [
-    {
-     "vendor": "ntfy",
-     "product": "ntfy"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137509",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-136760",
-   "aliases": [
-    "CVE-2026-137553"
-   ],
-   "published": "2026-11-26T16:00:09Z",
-   "updated": "2026-11-28T15:39:55Z",
-   "base_score": 8.2,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "Elated-Themes",
-    "frappe"
-   ],
-   "products": [
-    {
-     "vendor": "Elated-Themes",
-     "product": "frappe"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-136760",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-134596",
-   "aliases": [
-    "CVE-2026-136453"
-   ],
-   "published": "2026-11-24T19:30:34Z",
-   "updated": "2026-11-28T15:39:54Z",
-   "base_score": 7.1,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "browser-use"
-   ],
-   "products": [
-    {
-     "vendor": "browser-use",
-     "product": "browser-use"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-134596",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-132505",
-   "aliases": [
-    "CVE-2026-134412"
-   ],
-   "published": "2026-11-21T16:33:29Z",
-   "updated": "2026-11-28T15:39:53Z",
-   "base_score": 5.3,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "frappe"
-   ],
-   "products": [
-    {
-     "vendor": "frappe",
-     "product": "ERPNext"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132505",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137485",
-   "aliases": [
-    "CVE-2026-134129"
-   ],
-   "published": "2026-11-27T18:30:21Z",
-   "updated": "2026-11-28T15:39:52Z",
-   "base_score": 8.7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "smalot"
-   ],
-   "products": [
-    {
-     "vendor": "smalot",
-     "product": "pdfparser"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137485",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-133519",
-   "aliases": [
-    "CVE-2026-101870"
-   ],
-   "published": "2026-11-23T22:28:55Z",
-   "updated": "2026-11-28T15:39:51Z",
-   "base_score": 8.7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "EUSurvey"
-   ],
-   "products": [
-    {
-     "vendor": "EUSurvey",
-     "product": "EUSURVEY"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133519",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-133525",
-   "aliases": [
-    "CVE-2026-101863"
-   ],
-   "published": "2026-11-23T22:14:52Z",
-   "updated": "2026-11-28T15:39:51Z",
-   "base_score": 8.7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "EUSurvey"
-   ],
-   "products": [
-    {
-     "vendor": "EUSurvey",
-     "product": "EUSURVEY"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133525",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137607",
-   "aliases": [
-    "CVE-2026-138261"
-   ],
-   "published": "2026-11-28T15:37:56Z",
-   "updated": "2026-11-28T15:37:56Z",
-   "base_score": 6.3,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "knadh"
-   ],
-   "products": [
-    {
-     "vendor": "knadh",
-     "product": "listmonk"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137607",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137606",
-   "aliases": [
-    "CVE-2026-138262"
-   ],
-   "published": "2026-11-28T15:37:55Z",
-   "updated": "2026-11-28T15:37:55Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "WinFSP"
-   ],
-   "products": [
-    {
-     "vendor": "WinFSP",
-     "product": "WinFSP"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137606",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-50327",
-   "aliases": [
-    "CVE-2026-67215"
-   ],
-   "published": "2026-07-29T13:32:02Z",
-   "updated": "2026-11-28T15:37:26Z",
-   "base_score": 8.7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "DaveGamble",
-    "cJSON project"
-   ],
-   "products": [
-    {
-     "vendor": "cJSON project",
-     "product": "cJSON"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-50327",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137605",
-   "aliases": [
-    "CVE-2026-138054"
-   ],
-   "published": "2026-11-28T15:30:22Z",
-   "updated": "2026-11-28T15:30:22Z",
-   "base_score": 5.3,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "itsourcecode"
-   ],
-   "products": [
-    {
-     "vendor": "itsourcecode",
-     "product": "Insurance Management System"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137605",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137597",
-   "aliases": [
-    "CVE-2026-138053"
-   ],
-   "published": "2026-11-28T14:15:19Z",
-   "updated": "2026-11-28T14:15:19Z",
-   "base_score": 5.3,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "itsourcecode"
-   ],
-   "products": [
-    {
-     "vendor": "itsourcecode",
-     "product": "Event Management System"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137597",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137596",
-   "aliases": [
-    "CVE-2026-138052"
-   ],
-   "published": "2026-11-28T13:45:16Z",
-   "updated": "2026-11-28T13:45:16Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "openairinterface"
-   ],
-   "products": [
-    {
-     "vendor": "openairinterface",
-     "product": "oai-cn5g-amf"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137596",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137595",
-   "aliases": [
-    "CVE-2026-138255"
-   ],
-   "published": "2026-11-28T13:45:10Z",
-   "updated": "2026-11-28T13:45:10Z",
-   "base_score": 5.1,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "elunez"
-   ],
-   "products": [
-    {
-     "vendor": "elunez",
-     "product": "eladmin"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137595",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137594",
-   "aliases": [
-    "CVE-2026-138256"
-   ],
-   "published": "2026-11-28T13:45:09Z",
-   "updated": "2026-11-28T13:45:09Z",
-   "base_score": 8.3,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "caronc"
-   ],
-   "products": [
-    {
-     "vendor": "caronc",
-     "product": "apprise"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137594",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-116215",
-   "aliases": [
-    "CVE-2026-61497"
-   ],
-   "published": "2026-11-03T20:21:53Z",
-   "updated": "2026-11-28T13:39:28Z",
-   "base_score": 5.2,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "hathach"
-   ],
-   "products": [
-    {
-     "vendor": "hathach",
-     "product": "TinyUSB"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-116215",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-116211",
-   "aliases": [
-    "CVE-2026-61495"
-   ],
-   "published": "2026-11-03T20:15:11Z",
-   "updated": "2026-11-28T13:39:27Z",
-   "base_score": 7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "hathach"
-   ],
-   "products": [
-    {
-     "vendor": "hathach",
-     "product": "TinyUSB"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-116211",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-128331",
-   "aliases": [
-    "CVE-2026-131849"
-   ],
-   "published": "2026-11-17T23:42:30Z",
-   "updated": "2026-11-28T13:39:27Z",
-   "base_score": 8.3,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "davenardella"
-   ],
-   "products": [
-    {
-     "vendor": "davenardella",
-     "product": "snap7"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128331",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-128332",
-   "aliases": [
-    "CVE-2026-131848"
-   ],
-   "published": "2026-11-17T23:42:30Z",
-   "updated": "2026-11-28T13:39:26Z",
-   "base_score": 8.3,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "davenardella"
-   ],
-   "products": [
-    {
-     "vendor": "davenardella",
-     "product": "snap7"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128332",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-42605",
-   "aliases": [
-    "CVE-2026-11404"
-   ],
-   "published": "2026-07-09T15:13:40Z",
-   "updated": "2026-11-28T13:39:25Z",
-   "base_score": 8.7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "Automattic",
-    "Cesanta"
-   ],
-   "products": [
-    {
-     "vendor": "Automattic",
-     "product": "Mongoose"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-42605",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-45380",
-   "aliases": [
-    "CVE-2026-11826"
-   ],
-   "published": "2026-07-18T13:35:35Z",
-   "updated": "2026-11-28T13:39:25Z",
-   "base_score": 8.7,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "OpenPLC_V3",
-    "openplcproject"
-   ],
-   "products": [
-    {
-     "vendor": "OpenPLC_V3",
-     "product": "OpenPLC_v3"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-45380",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-102471",
-   "aliases": [
-    "CVE-2026-111280"
-   ],
-   "published": "2026-10-15T21:43:24Z",
-   "updated": "2026-11-28T13:39:24Z",
-   "base_score": 8.3,
-   "score_version": "4.0",
-   "severity": "HIGH",
-   "vendors": [
-    "davenardella"
-   ],
-   "products": [
-    {
-     "vendor": "davenardella",
-     "product": "snap7"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-102471",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137593",
-   "aliases": [
-    "CVE-2026-138051"
-   ],
-   "published": "2026-11-28T13:30:19Z",
-   "updated": "2026-11-28T13:30:19Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "openairinterface"
-   ],
-   "products": [
-    {
-     "vendor": "openairinterface",
-     "product": "oai-cn5g-upf"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137593",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137589",
-   "aliases": [
-    "CVE-2026-138050"
-   ],
-   "published": "2026-11-28T13:15:22Z",
-   "updated": "2026-11-28T13:15:22Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "openairinterface"
-   ],
-   "products": [
-    {
-     "vendor": "openairinterface",
-     "product": "oai-cn5g-udr"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137589",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137588",
-   "aliases": [
-    "CVE-2026-138049"
-   ],
-   "published": "2026-11-28T13:00:22Z",
-   "updated": "2026-11-28T13:00:22Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "openairinterface"
-   ],
-   "products": [
-    {
-     "vendor": "openairinterface",
-     "product": "oai-cn5g-nrf"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137588",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137587",
-   "aliases": [
-    "CVE-2026-138047"
-   ],
-   "published": "2026-11-28T12:30:21Z",
-   "updated": "2026-11-28T12:30:21Z",
-   "base_score": 5.1,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "dcatadmin"
-   ],
-   "products": [],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137587",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137582",
-   "aliases": [
-    "CVE-2026-138039"
-   ],
-   "published": "2026-11-28T12:15:15Z",
-   "updated": "2026-11-28T12:15:15Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [],
-   "products": [],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137582",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137581",
-   "aliases": [
-    "CVE-2026-138038"
-   ],
-   "published": "2026-11-28T11:45:19Z",
-   "updated": "2026-11-28T11:45:19Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [],
-   "products": [],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137581",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137580",
-   "aliases": [
-    "CVE-2026-5771"
-   ],
-   "published": "2026-11-28T11:34:53Z",
-   "updated": "2026-11-28T11:34:53Z",
-   "base_score": 4.3,
-   "score_version": "3.1",
-   "severity": "MEDIUM",
-   "vendors": [
-    "timwhitlock"
-   ],
-   "products": [
-    {
-     "vendor": "timwhitlock",
-     "product": "Loco Translate"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137580",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137579",
-   "aliases": [
-    "CVE-2026-138037"
-   ],
-   "published": "2026-11-28T11:30:16Z",
-   "updated": "2026-11-28T11:30:16Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [],
-   "products": [],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137579",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137471",
-   "aliases": [
-    "CVE-2026-132876"
-   ],
-   "published": "2026-11-27T17:42:00Z",
-   "updated": "2026-11-28T11:13:15Z",
-   "base_score": 7.7,
-   "score_version": "3.1",
-   "severity": "HIGH",
-   "vendors": [
-    "Adobe"
-   ],
-   "products": [
-    {
-     "vendor": "Adobe",
-     "product": "Dreamweaver Desktop"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137471",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137577",
-   "aliases": [
-    "CVE-2026-138036"
-   ],
-   "published": "2026-11-28T09:45:18Z",
-   "updated": "2026-11-28T09:45:18Z",
-   "base_score": 6.9,
-   "score_version": "4.0",
-   "severity": "MEDIUM",
-   "vendors": [
-    "Free5Gc"
-   ],
-   "products": [
-    {
-     "vendor": "Free5Gc",
-     "product": "Free5GC"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137577",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-137575",
-   "aliases": [
-    "CVE-2026-138005"
-   ],
-   "published": "2026-11-28T09:15:17Z",
-   "updated": "2026-11-28T09:15:17Z",
-   "base_score": 10,
-   "score_version": "4.0",
-   "severity": "CRITICAL",
-   "vendors": [
-    "TRENDnet"
-   ],
-   "products": [
-    {
-     "vendor": "TRENDnet",
-     "product": "TEW-751DR"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137575",
-   "in_latest_list": false,
-   "in_exploited_list": false
-  },
-  {
-   "id": "EUVD-2026-112999",
-   "aliases": [
-    "CVE-2026-118082"
-   ],
-   "published": "2026-10-29T15:24:39Z",
-   "updated": "2026-11-28T08:36:17Z",
-   "base_score": 8.8,
-   "score_version": "3.1",
-   "severity": "HIGH",
-   "vendors": [
-    "Boss Media",
-    "BuddyBoss"
-   ],
-   "products": [
-    {
-     "vendor": "Boss Media",
-     "product": "Buddyboss Platform"
-    }
-   ],
-   "products_more": 0,
-   "exploited": false,
-   "exploited_since": null,
-   "url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-112999",
    "in_latest_list": false,
    "in_exploited_list": false
   },

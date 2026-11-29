@@ -1,45 +1,45 @@
 {
  "source": "nvd-cve",
  "title": "CVEs published or modified in the last 24 hours (NVD)",
- "read_at": "2026-11-29T07:10:52Z",
+ "read_at": "2026-11-29T18:12:26Z",
  "notice": "This product uses the NVD API but is not endorsed or certified by the NVD.",
  "provenance": {
   "source": "https://nvd.nist.gov/",
   "page": "https://nvd.nist.gov/developers/vulnerabilities",
-  "read_at": "2026-11-29T07:10:52Z",
+  "read_at": "2026-11-29T18:12:26Z",
   "by": "sources/nvd-cve/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "NVD API Terms of Use: the API is for building a service to \"search, display, analyze, retrieve, view and otherwise get\" NVD data; asked to display \"This product uses the NVD API but is not endorsed or certified by the NVD.\"; the NVD name may identify the source but not imply endorsement; if you modify the content you may not attribute it to the NVD (our totals are ours, our per-CVE values are kept as served); public rate limit 5 requests in a rolling 30 seconds without a key (we use none, seven seconds apart); no more than once every two hours (we read every 6 hours). Not reviewed by a person.",
   "api": "https://services.nvd.nist.gov/rest/json/cves/2.0",
   "window_from": "2026-11-28T00:00:00.000",
-  "window_to": "2026-11-29T07:10:52.000",
-  "last_24h_from": "2026-11-28T07:10:52.000",
+  "window_to": "2026-11-29T18:12:26.000",
+  "last_24h_from": "2026-11-28T18:12:26.000",
   "api_key": "none (public rate limit)"
  },
  "about": "CVEs that NVD published or modified in the 24 hours before the read: each with its CNA (the domain of NVD's sourceIdentifier, never the address), status, CVSS base severity and score, weakness types and the vendors and products (NVD's CPE configurations, else the CNA's own list in the same record, marked products_from); and totals per day and severity (daily, and daily_totals for 30 days, complete true only for a whole UTC day). Values are NVD's, kept as served; the totals are ours, counted from them. Descriptions and references are not kept. Vulnerabilities in products, never a victim, host or address. A weak signal, not an audit.",
  "counts": {
-  "cves_in_window": 102,
-  "cves_read_since_yesterday": 224,
-  "nvd_total_since_yesterday": 224,
-  "new_last_24h": 76,
-  "modified_not_new_last_24h": 26,
+  "cves_in_window": 118,
+  "cves_read_since_yesterday": 290,
+  "nvd_total_since_yesterday": 290,
+  "new_last_24h": 112,
+  "modified_not_new_last_24h": 6,
   "pages_complete": true,
   "fields_dropped_em_dash": 0
  },
  "last_24h": {
-  "new": 76,
+  "new": 112,
   "new_by_severity": {
-   "CRITICAL": 7,
-   "HIGH": 27,
-   "MEDIUM": 37,
-   "LOW": 4,
+   "CRITICAL": 20,
+   "HIGH": 33,
+   "MEDIUM": 53,
+   "LOW": 5,
    "NONE": 0,
    "unscored": 1
   },
-  "modified": 26,
+  "modified": 6,
   "modified_by_severity": {
    "CRITICAL": 2,
-   "HIGH": 17,
-   "MEDIUM": 6,
+   "HIGH": 2,
+   "MEDIUM": 1,
    "LOW": 1,
    "NONE": 0,
    "unscored": 0
@@ -70,20 +70,20 @@
   },
   {
    "day": "2026-11-29",
-   "new": 31,
+   "new": 94,
    "new_by_severity": {
-    "CRITICAL": 3,
-    "HIGH": 15,
-    "MEDIUM": 13,
-    "LOW": 0,
+    "CRITICAL": 17,
+    "HIGH": 27,
+    "MEDIUM": 46,
+    "LOW": 4,
     "NONE": 0,
     "unscored": 0
    },
-   "modified": 1,
+   "modified": 4,
    "modified_by_severity": {
     "CRITICAL": 0,
-    "HIGH": 0,
-    "MEDIUM": 0,
+    "HIGH": 2,
+    "MEDIUM": 1,
     "LOW": 1,
     "NONE": 0,
     "unscored": 0
@@ -261,68 +261,72 @@
    "counted_at": "2026-11-29T07:10:52Z"
   },
   "2026-11-29": {
-   "new": 31,
-   "modified": 1,
+   "new": 94,
+   "modified": 4,
    "by_severity": {
     "new": {
-     "CRITICAL": 3,
-     "HIGH": 15,
-     "MEDIUM": 13,
-     "LOW": 0,
+     "CRITICAL": 17,
+     "HIGH": 27,
+     "MEDIUM": 46,
+     "LOW": 4,
      "NONE": 0,
      "unscored": 0
     },
     "modified": {
      "CRITICAL": 0,
-     "HIGH": 0,
-     "MEDIUM": 0,
+     "HIGH": 2,
+     "MEDIUM": 1,
      "LOW": 1,
      "NONE": 0,
      "unscored": 0
     }
    },
    "complete": false,
-   "counted_at": "2026-11-29T07:10:52Z"
+   "counted_at": "2026-11-29T18:12:26Z"
   }
  },
  "new_by_cna": [
   {
    "cna": "vuldb.com",
-   "new": 60
+   "new": 86
   },
   {
    "cna": "vulncheck.com",
-   "new": 10
+   "new": 20
   },
   {
    "cna": "mitre.org",
-   "new": 3
-  },
-  {
-   "cna": "wordfence.com",
-   "new": 2
+   "new": 4
   },
   {
    "cna": "gitlab.com",
+   "new": 1
+  },
+  {
+   "cna": "wordfence.com",
    "new": 1
   }
  ],
  "new_by_vendor": [
   {
-   "vendor": "itsourcecode",
-   "new": 5
+   "vendor": "d-link",
+   "new": 14
   },
   {
-   "vendor": "openairinterface",
-   "new": 4
+   "vendor": "itsourcecode",
+   "new": 11
   },
   {
    "vendor": "tenda",
+   "new": 11
+  },
+  {
+   "vendor": "gkostka",
    "new": 4
   },
   {
-   "vendor": "d-link",
-   "new": 3
+   "vendor": "ronf",
+   "new": 4
   },
   {
    "vendor": "ssssssss-team",
@@ -333,15 +337,31 @@
    "new": 3
   },
   {
+   "vendor": "bbc",
+   "new": 2
+  },
+  {
+   "vendor": "david-crty",
+   "new": 2
+  },
+  {
+   "vendor": "ffmpeg",
+   "new": 2
+  },
+  {
    "vendor": "ggml-org",
    "new": 2
   },
   {
-   "vendor": "giuspen",
+   "vendor": "mediaarea",
    "new": 2
   },
   {
    "vendor": "metadist",
+   "new": 2
+  },
+  {
+   "vendor": "osgeo",
    "new": 2
   },
   {
@@ -350,6 +370,10 @@
   },
   {
    "vendor": "tencentcloud",
+   "new": 2
+  },
+  {
+   "vendor": "ysoft",
    "new": 2
   },
   {
@@ -377,44 +401,1692 @@
    "new": 1
   },
   {
-   "vendor": "caronc",
+   "vendor": "bplugins",
    "new": 1
   },
   {
-   "vendor": "cloud-cv",
-   "new": 1
-  },
-  {
-   "vendor": "crmperks",
-   "new": 1
-  },
-  {
-   "vendor": "davenardella",
-   "new": 1
-  },
-  {
-   "vendor": "dcatadmin",
-   "new": 1
-  },
-  {
-   "vendor": "defaultfuction",
-   "new": 1
-  },
-  {
-   "vendor": "eleith",
-   "new": 1
-  },
-  {
-   "vendor": "elunez",
+   "vendor": "cerio",
    "new": 1
   }
  ],
  "coverage": {
-  "cves_with_products": 94,
+  "cves_with_products": 111,
   "from_cpe": 2,
-  "from_cna": 92
+  "from_cna": 109
  },
  "cves": [
+  {
+   "id": "CVE-2026-138289",
+   "published": "2026-11-29T17:17:28.667",
+   "lastModified": "2026-11-29T17:17:28.810",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 9.9,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DSL-2640B"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138289"
+  },
+  {
+   "id": "CVE-2026-138288",
+   "published": "2026-11-29T17:17:28.480",
+   "lastModified": "2026-11-29T17:17:28.623",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DSL-2640B"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138288"
+  },
+  {
+   "id": "CVE-2026-138287",
+   "published": "2026-11-29T17:17:28.297",
+   "lastModified": "2026-11-29T17:17:28.437",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DSL-2640B"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287"
+  },
+  {
+   "id": "CVE-2026-138286",
+   "published": "2026-11-29T17:17:27.180",
+   "lastModified": "2026-11-29T17:17:28.247",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-287"
+   ],
+   "products": [
+    {
+     "vendor": "ComputerUseAgent",
+     "product": "AutoCua"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
+  },
+  {
+   "id": "CVE-2026-138383",
+   "published": "2026-11-29T16:17:55.357",
+   "lastModified": "2026-11-29T16:17:55.357",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 4.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-770"
+   ],
+   "products": [
+    {
+     "vendor": "Forceu",
+     "product": "Gokapi"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138383"
+  },
+  {
+   "id": "CVE-2026-138382",
+   "published": "2026-11-29T16:17:55.203",
+   "lastModified": "2026-11-29T16:17:55.203",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-416"
+   ],
+   "products": [
+    {
+     "vendor": "assimp",
+     "product": "assimp"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138382"
+  },
+  {
+   "id": "CVE-2026-138285",
+   "published": "2026-11-29T16:17:55.013",
+   "lastModified": "2026-11-29T16:17:55.153",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.5,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138285"
+  },
+  {
+   "id": "CVE-2026-138284",
+   "published": "2026-11-29T16:17:54.677",
+   "lastModified": "2026-11-29T16:17:54.973",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.5,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138284"
+  },
+  {
+   "id": "CVE-2026-138283",
+   "published": "2026-11-29T16:17:53.963",
+   "lastModified": "2026-11-29T16:17:54.337",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-345"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138283"
+  },
+  {
+   "id": "CVE-2026-138282",
+   "published": "2026-11-29T16:17:51.550",
+   "lastModified": "2026-11-29T16:17:53.907",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.5,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138282"
+  },
+  {
+   "id": "CVE-2017-20292",
+   "published": "2026-11-29T16:17:51.280",
+   "lastModified": "2026-11-29T16:17:51.280",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-1392"
+   ],
+   "products": [
+    {
+     "vendor": "Cerio",
+     "product": "DT-300N"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292"
+  },
+  {
+   "id": "CVE-2015-20131",
+   "published": "2026-11-29T16:17:50.200",
+   "lastModified": "2026-11-29T16:17:50.200",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.1,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-306"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DIR-820L"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-20131"
+  },
+  {
+   "id": "CVE-2026-138281",
+   "published": "2026-11-29T15:16:58.390",
+   "lastModified": "2026-11-29T15:16:58.537",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-287",
+    "CWE-306"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138281"
+  },
+  {
+   "id": "CVE-2026-138280",
+   "published": "2026-11-29T15:16:58.200",
+   "lastModified": "2026-11-29T15:16:58.343",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-287"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "FH1201"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138280"
+  },
+  {
+   "id": "CVE-2026-138279",
+   "published": "2026-11-29T15:16:58.010",
+   "lastModified": "2026-11-29T15:16:58.150",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DIR-X1860Z"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279"
+  },
+  {
+   "id": "CVE-2026-138278",
+   "published": "2026-11-29T15:16:56.913",
+   "lastModified": "2026-11-29T15:16:57.960",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DIR-X1860Z"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138278"
+  },
+  {
+   "id": "CVE-2026-138381",
+   "published": "2026-11-29T14:17:04.730",
+   "lastModified": "2026-11-29T14:17:04.730",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-416"
+   ],
+   "products": [
+    {
+     "vendor": "GNU",
+     "product": "LibreDWG"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138381"
+  },
+  {
+   "id": "CVE-2026-138380",
+   "published": "2026-11-29T14:17:04.577",
+   "lastModified": "2026-11-29T14:17:04.577",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-125"
+   ],
+   "products": [
+    {
+     "vendor": "MediaArea",
+     "product": "MediaInfoLib"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138380"
+  },
+  {
+   "id": "CVE-2026-138379",
+   "published": "2026-11-29T14:17:04.430",
+   "lastModified": "2026-11-29T14:17:04.430",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-212"
+   ],
+   "products": [
+    {
+     "vendor": "flare-collection",
+     "product": "flare-redact"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138379"
+  },
+  {
+   "id": "CVE-2026-138378",
+   "published": "2026-11-29T14:17:04.280",
+   "lastModified": "2026-11-29T14:17:04.280",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.4,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-347"
+   ],
+   "products": [
+    {
+     "vendor": "zaguiini",
+     "product": "react-native-pure-jwt"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138378"
+  },
+  {
+   "id": "CVE-2026-138377",
+   "published": "2026-11-29T14:17:04.123",
+   "lastModified": "2026-11-29T14:17:04.237",
+   "vulnStatus": "Awaiting Analysis",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.8,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-295"
+   ],
+   "products": [
+    {
+     "vendor": "ronf",
+     "product": "AsyncSSH"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138377"
+  },
+  {
+   "id": "CVE-2026-138376",
+   "published": "2026-11-29T14:17:03.960",
+   "lastModified": "2026-11-29T14:17:04.080",
+   "vulnStatus": "Awaiting Analysis",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.9,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-287"
+   ],
+   "products": [
+    {
+     "vendor": "ronf",
+     "product": "AsyncSSH"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138376"
+  },
+  {
+   "id": "CVE-2026-138375",
+   "published": "2026-11-29T14:17:03.787",
+   "lastModified": "2026-11-29T14:17:03.917",
+   "vulnStatus": "Awaiting Analysis",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 3.1,
+    "severity": "LOW",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-497"
+   ],
+   "products": [
+    {
+     "vendor": "ronf",
+     "product": "AsyncSSH"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138375"
+  },
+  {
+   "id": "CVE-2026-138374",
+   "published": "2026-11-29T14:17:03.563",
+   "lastModified": "2026-11-29T14:17:03.720",
+   "vulnStatus": "Awaiting Analysis",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.5,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-88"
+   ],
+   "products": [
+    {
+     "vendor": "ronf",
+     "product": "AsyncSSH"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138374"
+  },
+  {
+   "id": "CVE-2026-138373",
+   "published": "2026-11-29T14:17:03.400",
+   "lastModified": "2026-11-29T14:17:03.400",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-787"
+   ],
+   "products": [
+    {
+     "vendor": "Starlink",
+     "product": "AST"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138373"
+  },
+  {
+   "id": "CVE-2026-138372",
+   "published": "2026-11-29T14:17:03.250",
+   "lastModified": "2026-11-29T14:17:03.250",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-79"
+   ],
+   "products": [
+    {
+     "vendor": "bPlugins",
+     "product": "Embed Lottie Player"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138372"
+  },
+  {
+   "id": "CVE-2026-138371",
+   "published": "2026-11-29T14:17:03.103",
+   "lastModified": "2026-11-29T14:17:03.103",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-369"
+   ],
+   "products": [
+    {
+     "vendor": "gkostka",
+     "product": "lwext4"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138371"
+  },
+  {
+   "id": "CVE-2026-138370",
+   "published": "2026-11-29T14:17:02.963",
+   "lastModified": "2026-11-29T14:17:02.963",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-787"
+   ],
+   "products": [
+    {
+     "vendor": "gkostka",
+     "product": "lwext4"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138370"
+  },
+  {
+   "id": "CVE-2026-138369",
+   "published": "2026-11-29T14:17:02.817",
+   "lastModified": "2026-11-29T14:17:02.817",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-787"
+   ],
+   "products": [
+    {
+     "vendor": "gkostka",
+     "product": "lwext4"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138369"
+  },
+  {
+   "id": "CVE-2026-138368",
+   "published": "2026-11-29T14:17:02.660",
+   "lastModified": "2026-11-29T14:17:02.660",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-125"
+   ],
+   "products": [
+    {
+     "vendor": "gkostka",
+     "product": "lwext4"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138368"
+  },
+  {
+   "id": "CVE-2026-138276",
+   "published": "2026-11-29T14:17:02.460",
+   "lastModified": "2026-11-29T14:17:02.607",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 4.7,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-266",
+    "CWE-285"
+   ],
+   "products": [],
+   "products_more": 0,
+   "products_from": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138276"
+  },
+  {
+   "id": "CVE-2026-138275",
+   "published": "2026-11-29T14:17:02.270",
+   "lastModified": "2026-11-29T14:17:02.410",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-74",
+    "CWE-89"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Sales and Inventory Management System Project In PHP"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138275"
+  },
+  {
+   "id": "CVE-2026-138274",
+   "published": "2026-11-29T14:17:02.080",
+   "lastModified": "2026-11-29T14:17:02.223",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-287"
+   ],
+   "products": [
+    {
+     "vendor": "Tenda",
+     "product": "W12"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274"
+  },
+  {
+   "id": "CVE-2026-138227",
+   "published": "2026-11-29T14:17:01.897",
+   "lastModified": "2026-11-29T14:17:02.033",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "R95"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227"
+  },
+  {
+   "id": "CVE-2026-136912",
+   "published": "2026-11-25T15:17:49.080",
+   "lastModified": "2026-11-29T14:17:00.790",
+   "vulnStatus": "Received",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-200"
+   ],
+   "products": [
+    {
+     "vendor": "strangerstudios",
+     "product": "Paid Memberships Pro – Content Restriction, User Registration, & Paid Subscripti"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136912"
+  },
+  {
+   "id": "CVE-2026-114066",
+   "published": "2026-10-21T01:17:30.090",
+   "lastModified": "2026-11-29T14:16:59.613",
+   "vulnStatus": "Deferred",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 8.1,
+    "severity": "HIGH",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-639"
+   ],
+   "products": [
+    {
+     "vendor": "triggerdotdev",
+     "product": "trigger.dev"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114066"
+  },
+  {
+   "id": "CVE-2025-71476",
+   "published": "2026-11-29T14:16:59.453",
+   "lastModified": "2026-11-29T14:16:59.570",
+   "vulnStatus": "Awaiting Analysis",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-476"
+   ],
+   "products": [
+    {
+     "vendor": "FFmpeg",
+     "product": "FFmpeg"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71476"
+  },
+  {
+   "id": "CVE-2025-71475",
+   "published": "2026-11-29T14:16:58.277",
+   "lastModified": "2026-11-29T14:16:59.363",
+   "vulnStatus": "Awaiting Analysis",
+   "cna": "vulncheck.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-476"
+   ],
+   "products": [
+    {
+     "vendor": "FFmpeg",
+     "product": "FFmpeg"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71475"
+  },
+  {
+   "id": "CVE-2026-138226",
+   "published": "2026-11-29T13:17:06.057",
+   "lastModified": "2026-11-29T13:17:06.200",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "R95"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138226"
+  },
+  {
+   "id": "CVE-2026-138225",
+   "published": "2026-11-29T13:17:05.857",
+   "lastModified": "2026-11-29T13:17:06.007",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "R95"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138225"
+  },
+  {
+   "id": "CVE-2026-138224",
+   "published": "2026-11-29T13:17:05.667",
+   "lastModified": "2026-11-29T13:17:05.810",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 4.7,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-74",
+    "CWE-88"
+   ],
+   "products": [
+    {
+     "vendor": "David-Crty",
+     "product": "Databasement"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138224"
+  },
+  {
+   "id": "CVE-2026-138223",
+   "published": "2026-11-29T13:17:04.543",
+   "lastModified": "2026-11-29T13:17:05.610",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 10,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-1336",
+    "CWE-791"
+   ],
+   "products": [
+    {
+     "vendor": "David-Crty",
+     "product": "Databasement"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
+  },
+  {
+   "id": "CVE-2026-138222",
+   "published": "2026-11-29T12:17:07.767",
+   "lastModified": "2026-11-29T12:17:07.910",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-74",
+    "CWE-89"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138222"
+  },
+  {
+   "id": "CVE-2026-138221",
+   "published": "2026-11-29T12:17:07.577",
+   "lastModified": "2026-11-29T12:17:07.723",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-74",
+    "CWE-89"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138221"
+  },
+  {
+   "id": "CVE-2026-138220",
+   "published": "2026-11-29T12:17:07.393",
+   "lastModified": "2026-11-29T12:17:07.537",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-74",
+    "CWE-89"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138220"
+  },
+  {
+   "id": "CVE-2026-138219",
+   "published": "2026-11-29T12:17:06.263",
+   "lastModified": "2026-11-29T12:17:07.343",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.3,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-74",
+    "CWE-89"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138219"
+  },
+  {
+   "id": "CVE-2026-138218",
+   "published": "2026-11-29T11:16:59.473",
+   "lastModified": "2026-11-29T11:16:59.613",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.3,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-74",
+    "CWE-89"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Stock Management System"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138218"
+  },
+  {
+   "id": "CVE-2026-138217",
+   "published": "2026-11-29T11:16:59.283",
+   "lastModified": "2026-11-29T11:16:59.430",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-74",
+    "CWE-89"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Insurance Management System"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138217"
+  },
+  {
+   "id": "CVE-2026-138216",
+   "published": "2026-11-29T11:16:59.090",
+   "lastModified": "2026-11-29T11:16:59.237",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-125"
+   ],
+   "products": [
+    {
+     "vendor": "kyz",
+     "product": "libmspack"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138216"
+  },
+  {
+   "id": "CVE-2026-138215",
+   "published": "2026-11-29T11:16:57.380",
+   "lastModified": "2026-11-29T11:16:58.787",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-787"
+   ],
+   "products": [
+    {
+     "vendor": "OSGeo",
+     "product": "libgeotiff"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138215"
+  },
+  {
+   "id": "CVE-2026-5418",
+   "published": "2026-04-02T19:21:36.737",
+   "lastModified": "2026-11-29T10:16:59.227",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.3,
+    "severity": "HIGH",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-918"
+   ],
+   "products": [
+    {
+     "vendor": "appsmithorg",
+     "product": "appsmith"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5418"
+  },
+  {
+   "id": "CVE-2026-138214",
+   "published": "2026-11-29T10:16:58.997",
+   "lastModified": "2026-11-29T10:16:59.160",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-120"
+   ],
+   "products": [
+    {
+     "vendor": "OSGeo",
+     "product": "libgeotiff"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138214"
+  },
+  {
+   "id": "CVE-2026-138213",
+   "published": "2026-11-29T10:16:58.790",
+   "lastModified": "2026-11-29T10:16:58.950",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-125"
+   ],
+   "products": [
+    {
+     "vendor": "KhronosGroup",
+     "product": "KTX-Software"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138213"
+  },
+  {
+   "id": "CVE-2026-138212",
+   "published": "2026-11-29T10:16:58.573",
+   "lastModified": "2026-11-29T10:16:58.737",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 2.8,
+    "severity": "LOW",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-404",
+    "CWE-476"
+   ],
+   "products": [],
+   "products_more": 0,
+   "products_from": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138212"
+  },
+  {
+   "id": "CVE-2026-138211",
+   "published": "2026-11-29T10:16:58.357",
+   "lastModified": "2026-11-29T10:16:58.523",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-125"
+   ],
+   "products": [],
+   "products_more": 0,
+   "products_from": null,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138211"
+  },
+  {
+   "id": "CVE-2026-138210",
+   "published": "2026-11-29T09:16:56.737",
+   "lastModified": "2026-11-29T09:16:56.900",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-125"
+   ],
+   "products": [
+    {
+     "vendor": "BBC",
+     "product": "bmx"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138210"
+  },
+  {
+   "id": "CVE-2026-138209",
+   "published": "2026-11-29T09:16:56.517",
+   "lastModified": "2026-11-29T09:16:56.690",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 4.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-404",
+    "CWE-674"
+   ],
+   "products": [
+    {
+     "vendor": "BBC",
+     "product": "bmx"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138209"
+  },
+  {
+   "id": "CVE-2026-138208",
+   "published": "2026-11-29T09:16:56.293",
+   "lastModified": "2026-11-29T09:16:56.463",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-119",
+    "CWE-787"
+   ],
+   "products": [
+    {
+     "vendor": "MediaArea",
+     "product": "MediaInfoLib"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138208"
+  },
+  {
+   "id": "CVE-2026-138207",
+   "published": "2026-11-29T09:16:55.793",
+   "lastModified": "2026-11-29T09:16:56.223",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 3.3,
+    "severity": "LOW",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-705"
+   ],
+   "products": [
+    {
+     "vendor": "letta-ai",
+     "product": "letta-code"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138207"
+  },
+  {
+   "id": "CVE-2026-138206",
+   "published": "2026-11-29T08:17:01.877",
+   "lastModified": "2026-11-29T08:17:02.027",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 3.3,
+    "severity": "LOW",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-266",
+    "CWE-285"
+   ],
+   "products": [
+    {
+     "vendor": "Neovateai",
+     "product": "neovate-code"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138206"
+  },
+  {
+   "id": "CVE-2026-138205",
+   "published": "2026-11-29T08:17:01.673",
+   "lastModified": "2026-11-29T08:17:01.833",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-266",
+    "CWE-285"
+   ],
+   "products": [
+    {
+     "vendor": "shareAI-lab",
+     "product": "Kode-CLI"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138205"
+  },
+  {
+   "id": "CVE-2026-138203",
+   "published": "2026-11-29T08:17:00.550",
+   "lastModified": "2026-11-29T08:17:01.630",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 4.3,
+    "severity": "MEDIUM",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-79",
+    "CWE-94"
+   ],
+   "products": [
+    {
+     "vendor": "itsourcecode",
+     "product": "Event Management System"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138203"
+  },
+  {
+   "id": "CVE-2026-138346",
+   "published": "2026-11-29T07:18:00.653",
+   "lastModified": "2026-11-29T07:18:00.653",
+   "vulnStatus": "Received",
+   "cna": "mitre.org",
+   "cvss": {
+    "version": "3.1",
+    "score": 8.7,
+    "severity": "HIGH",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-639"
+   ],
+   "products": [
+    {
+     "vendor": "YSoft",
+     "product": "SAFEQ Cloud PC Client"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138346"
+  },
+  {
+   "id": "CVE-2026-138202",
+   "published": "2026-11-29T07:17:59.993",
+   "lastModified": "2026-11-29T07:18:00.513",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.3,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-320",
+    "CWE-321"
+   ],
+   "products": [
+    {
+     "vendor": "Marmotedu",
+     "product": "iam"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138202"
+  },
+  {
+   "id": "CVE-2026-138201",
+   "published": "2026-11-29T07:17:59.133",
+   "lastModified": "2026-11-29T07:17:59.850",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 9.9,
+    "severity": "CRITICAL",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DIR-629"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138201"
+  },
+  {
+   "id": "CVE-2026-138200",
+   "published": "2026-11-29T07:17:52.177",
+   "lastModified": "2026-11-29T07:17:58.887",
+   "vulnStatus": "Deferred",
+   "cna": "vuldb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.3,
+    "severity": "HIGH",
+    "scored_by": "nvd"
+   },
+   "cwes": [
+    "CWE-74",
+    "CWE-94"
+   ],
+   "products": [
+    {
+     "vendor": "D-Link",
+     "product": "DIR-629"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cna",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138200"
+  },
   {
    "id": "CVE-2026-138345",
    "published": "2026-11-29T06:17:52.567",
@@ -1725,1321 +3397,6 @@
    "products_more": 0,
    "products_from": "cna",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138076"
-  },
-  {
-   "id": "CVE-2026-138301",
-   "published": "2026-11-28T17:16:44.840",
-   "lastModified": "2026-11-28T17:16:44.840",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5.5,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-190"
-   ],
-   "products": [
-    {
-     "vendor": "assimp",
-     "product": "assimp"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138301"
-  },
-  {
-   "id": "CVE-2026-138300",
-   "published": "2026-11-28T17:16:44.697",
-   "lastModified": "2026-11-28T17:16:44.697",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 3.3,
-    "severity": "LOW",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-248"
-   ],
-   "products": [
-    {
-     "vendor": "giuspen",
-     "product": "cherrytree"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138300"
-  },
-  {
-   "id": "CVE-2026-138299",
-   "published": "2026-11-28T17:16:44.540",
-   "lastModified": "2026-11-28T17:16:44.540",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 4.7,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-184"
-   ],
-   "products": [
-    {
-     "vendor": "giuspen",
-     "product": "cherrytree"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138299"
-  },
-  {
-   "id": "CVE-2026-138295",
-   "published": "2026-11-28T17:16:44.373",
-   "lastModified": "2026-11-28T17:16:44.373",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 4.9,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-124"
-   ],
-   "products": [
-    {
-     "vendor": "net-snmp",
-     "product": "net-snmp"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138295"
-  },
-  {
-   "id": "CVE-2026-138294",
-   "published": "2026-11-28T17:16:44.200",
-   "lastModified": "2026-11-28T17:16:44.330",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.5,
-    "severity": "HIGH",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-22"
-   ],
-   "products": [
-    {
-     "vendor": "gpac",
-     "product": "gpac"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138294"
-  },
-  {
-   "id": "CVE-2026-138293",
-   "published": "2026-11-28T17:16:44.050",
-   "lastModified": "2026-11-28T17:16:44.050",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 6.5,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-20"
-   ],
-   "products": [
-    {
-     "vendor": "eleith",
-     "product": "emailjs"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138293"
-  },
-  {
-   "id": "CVE-2026-138075",
-   "published": "2026-11-28T17:16:43.857",
-   "lastModified": "2026-11-28T17:16:44.010",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.3,
-    "severity": "HIGH",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-320",
-    "CWE-321"
-   ],
-   "products": [
-    {
-     "vendor": "shopizer-ecommerce",
-     "product": "shopizer"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138075"
-  },
-  {
-   "id": "CVE-2026-138074",
-   "published": "2026-11-28T17:16:43.657",
-   "lastModified": "2026-11-28T17:16:43.813",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.3,
-    "severity": "HIGH",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-320",
-    "CWE-321"
-   ],
-   "products": [
-    {
-     "vendor": "go-dev-frame",
-     "product": "sponge"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138074"
-  },
-  {
-   "id": "CVE-2026-125163",
-   "published": "2026-11-17T11:17:25.473",
-   "lastModified": "2026-11-28T17:16:42.533",
-   "vulnStatus": "Deferred",
-   "cna": "f4fb688c-4412-4426-b4b8-421ecf27b14a",
-   "cvss": {
-    "version": "4.0",
-    "score": 6.3,
-    "severity": "MEDIUM",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-434"
-   ],
-   "products": [
-    {
-     "vendor": "TYPO3",
-     "product": "TYPO3 CMS"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125163"
-  },
-  {
-   "id": "CVE-2026-85388",
-   "published": "2026-09-03T19:17:30.403",
-   "lastModified": "2026-11-28T16:16:49.400",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.1,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-89"
-   ],
-   "products": [
-    {
-     "vendor": "Worklenz",
-     "product": "worklenz"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85388"
-  },
-  {
-   "id": "CVE-2026-63305",
-   "published": "2026-07-16T13:16:33.460",
-   "lastModified": "2026-11-28T16:16:48.837",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.1,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-78"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63305"
-  },
-  {
-   "id": "CVE-2026-63304",
-   "published": "2026-07-16T13:16:33.320",
-   "lastModified": "2026-11-28T16:16:48.420",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.1,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-78"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63304"
-  },
-  {
-   "id": "CVE-2026-138262",
-   "published": "2026-11-28T16:16:48.260",
-   "lastModified": "2026-11-28T16:16:48.260",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 6.1,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-787"
-   ],
-   "products": [
-    {
-     "vendor": "winfsp",
-     "product": "winfsp"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138262"
-  },
-  {
-   "id": "CVE-2026-138261",
-   "published": "2026-11-28T16:16:48.100",
-   "lastModified": "2026-11-28T16:16:48.217",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 3.7,
-    "severity": "LOW",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-863"
-   ],
-   "products": [
-    {
-     "vendor": "knadh",
-     "product": "listmonk"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138261"
-  },
-  {
-   "id": "CVE-2026-138056",
-   "published": "2026-11-28T16:16:47.910",
-   "lastModified": "2026-11-28T16:16:48.050",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.3,
-    "severity": "HIGH",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-320",
-    "CWE-321"
-   ],
-   "products": [
-    {
-     "vendor": "SonicJs-Org",
-     "product": "SonicJS"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138056"
-  },
-  {
-   "id": "CVE-2026-138055",
-   "published": "2026-11-28T16:16:47.713",
-   "lastModified": "2026-11-28T16:16:47.857",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.3,
-    "severity": "HIGH",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-320",
-    "CWE-321"
-   ],
-   "products": [
-    {
-     "vendor": "Cloud-CV",
-     "product": "EvalAI"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138055"
-  },
-  {
-   "id": "CVE-2026-138054",
-   "published": "2026-11-28T16:16:47.520",
-   "lastModified": "2026-11-28T16:16:47.667",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 6.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-74",
-    "CWE-89"
-   ],
-   "products": [
-    {
-     "vendor": "itsourcecode",
-     "product": "Insurance Management System"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138054"
-  },
-  {
-   "id": "CVE-2026-137089",
-   "published": "2026-11-25T20:18:46.077",
-   "lastModified": "2026-11-28T16:16:46.777",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.3,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-1321"
-   ],
-   "products": [
-    {
-     "vendor": "shanewholloway",
-     "product": "merge-deep-composed"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137089"
-  },
-  {
-   "id": "CVE-2026-137058",
-   "published": "2026-11-25T20:18:39.500",
-   "lastModified": "2026-11-28T16:16:45.963",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.5,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-770"
-   ],
-   "products": [
-    {
-     "vendor": "harrisiirak",
-     "product": "cron-parser"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137058"
-  },
-  {
-   "id": "CVE-2026-136453",
-   "published": "2026-11-24T20:18:53.670",
-   "lastModified": "2026-11-28T16:16:45.640",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 6.5,
-    "severity": "MEDIUM",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-187"
-   ],
-   "products": [
-    {
-     "vendor": "browser-use",
-     "product": "browser-use"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136453"
-  },
-  {
-   "id": "CVE-2026-134412",
-   "published": "2026-11-21T17:17:05.357",
-   "lastModified": "2026-11-28T16:16:44.883",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5,
-    "severity": "MEDIUM",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-862"
-   ],
-   "products": [
-    {
-     "vendor": "frappe",
-     "product": "erpnext"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134412"
-  },
-  {
-   "id": "CVE-2026-126810",
-   "published": "2026-11-11T21:16:45.330",
-   "lastModified": "2026-11-28T16:16:44.230",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5.4,
-    "severity": "MEDIUM",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-79"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126810"
-  },
-  {
-   "id": "CVE-2026-126809",
-   "published": "2026-11-11T21:16:45.133",
-   "lastModified": "2026-11-28T16:16:43.653",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.1,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-862"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126809"
-  },
-  {
-   "id": "CVE-2026-126806",
-   "published": "2026-11-11T21:16:44.583",
-   "lastModified": "2026-11-28T16:16:43.067",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.7,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-79"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126806"
-  },
-  {
-   "id": "CVE-2026-126805",
-   "published": "2026-11-11T21:16:44.373",
-   "lastModified": "2026-11-28T16:16:42.490",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.2,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-863"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126805"
-  },
-  {
-   "id": "CVE-2026-126804",
-   "published": "2026-11-11T21:16:44.173",
-   "lastModified": "2026-11-28T16:16:41.890",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.1,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-22"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126804"
-  },
-  {
-   "id": "CVE-2026-126545",
-   "published": "2026-11-11T01:17:16.120",
-   "lastModified": "2026-11-28T16:16:41.273",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 4.3,
-    "severity": "MEDIUM",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-862"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126545"
-  },
-  {
-   "id": "CVE-2026-126544",
-   "published": "2026-11-11T01:17:15.903",
-   "lastModified": "2026-11-28T16:16:40.710",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 4.3,
-    "severity": "MEDIUM",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-1024"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126544"
-  },
-  {
-   "id": "CVE-2026-126543",
-   "published": "2026-11-11T01:17:15.727",
-   "lastModified": "2026-11-28T16:16:40.150",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.5,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-345"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126543"
-  },
-  {
-   "id": "CVE-2026-126541",
-   "published": "2026-11-11T01:17:15.357",
-   "lastModified": "2026-11-28T16:16:39.570",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.1,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-639"
-   ],
-   "products": [
-    {
-     "vendor": "WWBN",
-     "product": "AVideo"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126541"
-  },
-  {
-   "id": "CVE-2026-110628",
-   "published": "2026-10-14T15:17:15.540",
-   "lastModified": "2026-11-28T16:16:38.973",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.6,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-918"
-   ],
-   "products": [
-    {
-     "vendor": "kanbn",
-     "product": "kan"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110628"
-  },
-  {
-   "id": "CVE-2026-101870",
-   "published": "2026-11-23T23:17:02.070",
-   "lastModified": "2026-11-28T16:16:38.380",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.5,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-639"
-   ],
-   "products": [
-    {
-     "vendor": "EUSurvey",
-     "product": "EUSURVEY"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101870"
-  },
-  {
-   "id": "CVE-2026-101863",
-   "published": "2026-11-23T23:17:01.233",
-   "lastModified": "2026-11-28T16:16:36.833",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.8,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-862"
-   ],
-   "products": [
-    {
-     "vendor": "EUSurvey",
-     "product": "EUSURVEY"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101863"
-  },
-  {
-   "id": "CVE-2026-138053",
-   "published": "2026-11-28T15:16:32.827",
-   "lastModified": "2026-11-28T15:16:33.907",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 6.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-74",
-    "CWE-89"
-   ],
-   "products": [
-    {
-     "vendor": "itsourcecode",
-     "product": "Event Management System"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138053"
-  },
-  {
-   "id": "CVE-2026-138256",
-   "published": "2026-11-28T14:17:51.017",
-   "lastModified": "2026-11-28T14:17:51.017",
-   "vulnStatus": "Received",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 6.5,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-295"
-   ],
-   "products": [
-    {
-     "vendor": "caronc",
-     "product": "apprise"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138256"
-  },
-  {
-   "id": "CVE-2026-138255",
-   "published": "2026-11-28T14:17:50.843",
-   "lastModified": "2026-11-28T14:17:50.963",
-   "vulnStatus": "Deferred",
-   "cna": "vulncheck.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 2.7,
-    "severity": "LOW",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-863"
-   ],
-   "products": [
-    {
-     "vendor": "elunez",
-     "product": "eladmin"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138255"
-  },
-  {
-   "id": "CVE-2026-138052",
-   "published": "2026-11-28T14:17:50.653",
-   "lastModified": "2026-11-28T14:17:50.800",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-404"
-   ],
-   "products": [
-    {
-     "vendor": "OpenAirInterface",
-     "product": "oai-cn5g-amf"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138052"
-  },
-  {
-   "id": "CVE-2026-138051",
-   "published": "2026-11-28T14:17:50.460",
-   "lastModified": "2026-11-28T14:17:50.603",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-119",
-    "CWE-122"
-   ],
-   "products": [
-    {
-     "vendor": "OpenAirInterface",
-     "product": "oai-cn5g-upf"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138051"
-  },
-  {
-   "id": "CVE-2026-138050",
-   "published": "2026-11-28T14:17:49.773",
-   "lastModified": "2026-11-28T14:17:50.407",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.3,
-    "severity": "HIGH",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-74",
-    "CWE-89"
-   ],
-   "products": [
-    {
-     "vendor": "OpenAirInterface",
-     "product": "oai-cn5g-udr"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138050"
-  },
-  {
-   "id": "CVE-2026-138049",
-   "published": "2026-11-28T13:17:03.717",
-   "lastModified": "2026-11-28T13:17:04.057",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-404",
-    "CWE-476"
-   ],
-   "products": [
-    {
-     "vendor": "OpenAirInterface",
-     "product": "oai-cn5g-nrf"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138049"
-  },
-  {
-   "id": "CVE-2026-138047",
-   "published": "2026-11-28T13:17:03.517",
-   "lastModified": "2026-11-28T13:17:03.657",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 4.7,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-74",
-    "CWE-89"
-   ],
-   "products": [
-    {
-     "vendor": "dcatadmin",
-     "product": "Dcat-Admin"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138047"
-  },
-  {
-   "id": "CVE-2026-138039",
-   "published": "2026-11-28T13:17:02.300",
-   "lastModified": "2026-11-28T13:17:03.463",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-404"
-   ],
-   "products": [],
-   "products_more": 0,
-   "products_from": null,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138039"
-  },
-  {
-   "id": "CVE-2026-5771",
-   "published": "2026-11-28T12:17:42.027",
-   "lastModified": "2026-11-28T12:17:42.177",
-   "vulnStatus": "Deferred",
-   "cna": "wordfence.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 4.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-22"
-   ],
-   "products": [
-    {
-     "vendor": "timwhitlock",
-     "product": "Loco Translate"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5771"
-  },
-  {
-   "id": "CVE-2026-138038",
-   "published": "2026-11-28T12:17:41.817",
-   "lastModified": "2026-11-28T12:17:41.963",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-617"
-   ],
-   "products": [],
-   "products_more": 0,
-   "products_from": null,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138038"
-  },
-  {
-   "id": "CVE-2026-138037",
-   "published": "2026-11-28T12:17:41.370",
-   "lastModified": "2026-11-28T12:17:41.733",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-617"
-   ],
-   "products": [],
-   "products_more": 0,
-   "products_from": null,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138037"
-  },
-  {
-   "id": "CVE-2026-132876",
-   "published": "2026-11-27T18:16:46.217",
-   "lastModified": "2026-11-28T12:17:39.830",
-   "vulnStatus": "Received",
-   "cna": "adobe.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 7.7,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [],
-   "products": [
-    {
-     "vendor": "Adobe",
-     "product": "Dreamweaver Desktop"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132876"
-  },
-  {
-   "id": "CVE-2026-138036",
-   "published": "2026-11-28T10:17:00.503",
-   "lastModified": "2026-11-28T10:17:00.697",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 5.3,
-    "severity": "MEDIUM",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-459"
-   ],
-   "products": [],
-   "products_more": 0,
-   "products_from": null,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138036"
-  },
-  {
-   "id": "CVE-2026-138005",
-   "published": "2026-11-28T10:17:00.010",
-   "lastModified": "2026-11-28T10:17:00.417",
-   "vulnStatus": "Deferred",
-   "cna": "vuldb.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 10,
-    "severity": "CRITICAL",
-    "scored_by": "nvd"
-   },
-   "cwes": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "products": [
-    {
-     "vendor": "TRENDnet",
-     "product": "TEW-751DR"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005"
-  },
-  {
-   "id": "CVE-2026-118082",
-   "published": "2026-10-29T16:18:03.193",
-   "lastModified": "2026-11-28T09:16:31.743",
-   "vulnStatus": "Deferred",
-   "cna": "patchstack.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.8,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-266"
-   ],
-   "products": [
-    {
-     "vendor": "BuddyBoss",
-     "product": "Buddyboss Platform"
-    }
-   ],
-   "products_more": 0,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118082"
-  },
-  {
-   "id": "CVE-2024-3727",
-   "published": "2024-05-14T15:42:07.060",
-   "lastModified": "2026-11-28T07:16:43.540",
-   "vulnStatus": "Deferred",
-   "cna": "redhat.com",
-   "cvss": {
-    "version": "3.1",
-    "score": 8.3,
-    "severity": "HIGH",
-    "scored_by": "cna"
-   },
-   "cwes": [
-    "CWE-354"
-   ],
-   "products": [
-    {
-     "vendor": "Red Hat",
-     "product": "Multicluster Engine for Kubernetes"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "OADP-1.3-RHEL-9"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "OpenShift Developer Tools and Services"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "OpenShift Serverless"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "OpenShift Source-to-Image (S2I)"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Advanced Cluster Management for Kubernetes 2"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Advanced Cluster Security 3"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Advanced Cluster Security 4.4"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Advanced Cluster Security 4.5"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Ansible Automation Platform 1.2"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Ansible Automation Platform 2"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Enterprise Linux 10"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Enterprise Linux 7"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Enterprise Linux 8"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Enterprise Linux 9"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat Migration Toolkit for Containers 1.8"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat OpenShift Container Platform 3.11"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat OpenShift Container Platform 4"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat OpenShift Container Platform 4.13"
-    },
-    {
-     "vendor": "Red Hat",
-     "product": "Red Hat OpenShift Container Platform 4.14"
-    }
-   ],
-   "products_more": 11,
-   "products_from": "cna",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3727"
   }
  ]
 }

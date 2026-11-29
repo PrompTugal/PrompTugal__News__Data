@@ -1,14 +1,14 @@
 {
  "source": "events-pt",
  "title": "Events in Portugal, by place",
- "generated_utc": "2026-11-29T07:11:52Z",
+ "generated_utc": "2026-11-29T18:13:10Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T07:08:07Z",
+  "at": "2026-11-29T18:09:40Z",
   "ok": 17,
   "failed": 0,
   "requests": [
@@ -26,7 +26,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 187817,
-    "changed": true
+    "changed": false
    },
    {
     "name": "agendalx-events-p2",
@@ -34,7 +34,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 106046,
-    "changed": true
+    "changed": false
    },
    {
     "name": "agendalx-events-p3",
@@ -42,7 +42,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 137231,
-    "changed": true
+    "changed": false
    },
    {
     "name": "agendalx-events-p4",
@@ -50,7 +50,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 88295,
-    "changed": true
+    "changed": false
    },
    {
     "name": "agendalx-events-p5",
@@ -58,7 +58,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 78445,
-    "changed": true
+    "changed": false
    },
    {
     "name": "agendalx-events-p6",
@@ -66,7 +66,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 76421,
-    "changed": true
+    "changed": false
    },
    {
     "name": "agendalx-events-p7",
@@ -74,7 +74,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 63749,
-    "changed": true
+    "changed": false
    },
    {
     "name": "agendalx-events-p8",
@@ -82,7 +82,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 60188,
-    "changed": true
+    "changed": false
    },
    {
     "name": "agendalx-events-p9",
@@ -90,7 +90,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 60904,
-    "changed": true
+    "changed": false
    },
    {
     "name": "agendalx-events-p10",
@@ -98,7 +98,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 22131,
-    "changed": true
+    "changed": false
    },
    {
     "name": "lagos-robots",
@@ -146,7 +146,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 170256,
-    "changed": true
+    "changed": false
    }
   ]
  },
@@ -159,10 +159,145 @@
     403
    ],
    "plain": "refused (forbidden)",
-   "failed_in": "48 of 61 runs kept"
+   "failed_in": "48 of 62 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-29T18:09:40Z",
+   "ok": 17,
+   "failed": 0,
+   "requests": 17,
+   "changed_requests": [
+    "lagos-eventos",
+    "figuras-agenda"
+   ],
+   "requests_detail": [
+    {
+     "name": "agendalx-robots",
+     "status": 200,
+     "bytes": 2676,
+     "sha256_prefix": "3073d1e371afb327",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p1",
+     "status": 200,
+     "bytes": 187817,
+     "sha256_prefix": "ac292ac42d427141",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p2",
+     "status": 200,
+     "bytes": 106046,
+     "sha256_prefix": "570f44b4cfc38c35",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p3",
+     "status": 200,
+     "bytes": 137231,
+     "sha256_prefix": "454eaadad5089563",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p4",
+     "status": 200,
+     "bytes": 88295,
+     "sha256_prefix": "dcebe1b0904cc8ae",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p5",
+     "status": 200,
+     "bytes": 78445,
+     "sha256_prefix": "3b214b5cc567605d",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p6",
+     "status": 200,
+     "bytes": 76421,
+     "sha256_prefix": "f6c742b5fce7e96a",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p7",
+     "status": 200,
+     "bytes": 63749,
+     "sha256_prefix": "4478a5663c0fb985",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p8",
+     "status": 200,
+     "bytes": 60188,
+     "sha256_prefix": "8a348062c9967837",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p9",
+     "status": 200,
+     "bytes": 60904,
+     "sha256_prefix": "70d4ccd83316873c",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p10",
+     "status": 200,
+     "bytes": 22131,
+     "sha256_prefix": "00e5d04fc926c101",
+     "changed": false
+    },
+    {
+     "name": "lagos-robots",
+     "status": 200,
+     "bytes": 285,
+     "sha256_prefix": "848b423d72457bb6",
+     "changed": false
+    },
+    {
+     "name": "lagos-eventos",
+     "status": 200,
+     "bytes": 182779,
+     "sha256_prefix": "e59ada0e6a3c3a6f",
+     "changed": true
+    },
+    {
+     "name": "figuras-robots",
+     "status": 200,
+     "bytes": 93,
+     "sha256_prefix": "7b51845953bb488e",
+     "changed": false
+    },
+    {
+     "name": "figuras-agenda",
+     "status": 200,
+     "bytes": 419572,
+     "sha256_prefix": "a03b8f0e217b0edd",
+     "changed": true
+    },
+    {
+     "name": "tavira-robots",
+     "status": 404,
+     "bytes": 236,
+     "sha256_prefix": "9448f8a1159c9b14",
+     "changed": false
+    },
+    {
+     "name": "tavira-events-p1",
+     "status": 200,
+     "bytes": 170256,
+     "sha256_prefix": "b0cec2365906d1c1",
+     "changed": false
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-29T07:08:07Z",
    "ok": 17,
@@ -305,9 +440,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "edccbbd",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/edccbbd31d6de35d2df89780ded80c33e9bcab13",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/f0cc269...edccbbd"
   },
   {
    "at": "2026-11-28T18:09:21Z",
@@ -2446,88 +2581,14 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T22:37:35Z",
-   "ok": 6,
-   "failed": 2,
-   "requests": 8,
-   "changed_requests": [
-    "agendalx-events-p1",
-    "figuras-agenda"
-   ],
-   "requests_detail": [
-    {
-     "name": "agendalx-robots",
-     "status": 200,
-     "bytes": 2676,
-     "sha256_prefix": "3073d1e371afb327",
-     "changed": false
-    },
-    {
-     "name": "agendalx-events-p1",
-     "status": 403,
-     "bytes": 5666,
-     "sha256_prefix": "575aa3d3309bb130",
-     "changed": true
-    },
-    {
-     "name": "lagos-robots",
-     "status": 200,
-     "bytes": 285,
-     "sha256_prefix": "848b423d72457bb6",
-     "changed": false
-    },
-    {
-     "name": "lagos-eventos",
-     "status": 200,
-     "bytes": 232932,
-     "sha256_prefix": "3feab7af179dc934",
-     "changed": false
-    },
-    {
-     "name": "figuras-robots",
-     "status": 200,
-     "bytes": 93,
-     "sha256_prefix": "7b51845953bb488e",
-     "changed": false
-    },
-    {
-     "name": "figuras-agenda",
-     "status": 200,
-     "bytes": 412216,
-     "sha256_prefix": "23dee616f470e61d",
-     "changed": true
-    },
-    {
-     "name": "tavira-robots",
-     "status": 404,
-     "bytes": 236,
-     "sha256_prefix": "9448f8a1159c9b14",
-     "changed": false
-    },
-    {
-     "name": "tavira-events-p1",
-     "status": 200,
-     "bytes": 147059,
-     "sha256_prefix": "d8ed8fda37bb56d9",
-     "changed": false
-    }
-   ],
-   "failed_requests": [
-    "agendalx-events-p1"
-   ],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 1083551,
-  "files_in_vault_working_copy": 82,
-  "bytes_in_vault_working_copy": 10768576,
-  "dated_copies_in_vault": 64,
+  "bytes_in_git_data": 1089611,
+  "files_in_vault_working_copy": 84,
+  "bytes_in_vault_working_copy": 11370938,
+  "dated_copies_in_vault": 66,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/events-pt/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/events-pt/reads.json",
@@ -2548,12 +2609,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 60 of 61 reads over 11 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 61 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 60,
-  "runs_kept": 61,
-  "days_covered": 10.7,
-  "changes_per_day": 5.6
+  "line": "The data changed on 61 of 62 reads over 11 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 62 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 61,
+  "runs_kept": 62,
+  "days_covered": 11.2,
+  "changes_per_day": 5.5
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

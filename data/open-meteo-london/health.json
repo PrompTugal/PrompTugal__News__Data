@@ -1,14 +1,14 @@
 {
  "source": "open-meteo-london",
  "title": "London forecast (Open-Meteo)",
- "generated_utc": "2026-11-29T07:11:52Z",
+ "generated_utc": "2026-11-29T18:13:11Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T07:11:07Z",
+  "at": "2026-11-29T18:12:32Z",
   "ok": 0,
   "failed": 1,
   "requests": [
@@ -30,11 +30,35 @@
     429
    ],
    "plain": "refused (rate limited)",
-   "failed_in": "8 of 22 runs kept"
+   "failed_in": "9 of 23 runs kept"
   }
  ],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-11-29T18:12:32Z",
+   "ok": 0,
+   "failed": 1,
+   "requests": 1,
+   "changed_requests": [
+    "forecast"
+   ],
+   "requests_detail": [
+    {
+     "name": "forecast",
+     "status": 429,
+     "bytes": 86,
+     "sha256_prefix": "6e865e9281880042",
+     "changed": true
+    }
+   ],
+   "failed_requests": [
+    "forecast"
+   ],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-29T07:11:07Z",
    "ok": 0,
@@ -55,9 +79,9 @@
    "failed_requests": [
     "forecast"
    ],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "edccbbd",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/edccbbd31d6de35d2df89780ded80c33e9bcab13",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/f0cc269...edccbbd"
   },
   {
    "at": "2026-11-28T18:12:18Z",
@@ -466,33 +490,11 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T22:57:24Z",
-   "ok": 1,
-   "failed": 0,
-   "requests": 1,
-   "changed_requests": [
-    "forecast"
-   ],
-   "requests_detail": [
-    {
-     "name": "forecast",
-     "status": 200,
-     "bytes": 4212,
-     "sha256_prefix": "0045eca086aa4537",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 56110,
+  "bytes_in_git_data": 56842,
   "files_in_vault_working_copy": 4,
   "bytes_in_vault_working_copy": 13487,
   "dated_copies_in_vault": 2,
@@ -529,11 +531,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 20 of 22 reads over 10 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 22 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 20,
-  "runs_kept": 22,
-  "days_covered": 10.4,
+  "line": "The data changed on 21 of 23 reads over 11 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 23 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 21,
+  "runs_kept": 23,
+  "days_covered": 10.8,
   "changes_per_day": 1.9
  },
  "schedule_times": {

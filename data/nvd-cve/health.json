@@ -1,23 +1,23 @@
 {
  "source": "nvd-cve",
  "title": "CVEs published or modified in the last 24 hours (NVD)",
- "generated_utc": "2026-11-29T07:11:52Z",
+ "generated_utc": "2026-11-29T18:13:11Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T07:10:52Z",
+  "at": "2026-11-29T18:12:26Z",
   "ok": 1,
   "failed": 0,
   "requests": [
    {
     "name": "modified-0",
-    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=2026-11-28T00:00:00.000&lastModEndDate=2026-11-29T07:10:52.000&resultsPerPage=2000&startIndex=0",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=2026-11-28T00:00:00.000&lastModEndDate=2026-11-29T18:12:26.000&resultsPerPage=2000&startIndex=0",
     "status": 200,
     "meaning": "read",
-    "bytes": 980132,
+    "bytes": 1245239,
     "changed": true
    }
   ]
@@ -25,6 +25,28 @@
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-11-29T18:12:26Z",
+   "ok": 1,
+   "failed": 0,
+   "requests": 1,
+   "changed_requests": [
+    "modified-0"
+   ],
+   "requests_detail": [
+    {
+     "name": "modified-0",
+     "status": 200,
+     "bytes": 1245239,
+     "sha256_prefix": "6985cd77b332c98a",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-29T07:10:52Z",
    "ok": 1,
@@ -43,9 +65,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "edccbbd",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/edccbbd31d6de35d2df89780ded80c33e9bcab13",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/f0cc269...edccbbd"
   },
   {
    "at": "2026-11-28T18:12:12Z",
@@ -537,44 +559,14 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T22:29:15Z",
-   "ok": 2,
-   "failed": 0,
-   "requests": 2,
-   "changed_requests": [
-    "modified-0",
-    "published-0"
-   ],
-   "requests_detail": [
-    {
-     "name": "modified-0",
-     "status": 200,
-     "bytes": 6510045,
-     "sha256_prefix": "2ec2a84b40a2c5d7",
-     "changed": true
-    },
-    {
-     "name": "published-0",
-     "status": 200,
-     "bytes": 5012476,
-     "sha256_prefix": "2962ca366024236d",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 100066,
-  "files_in_vault_working_copy": 11,
-  "bytes_in_vault_working_copy": 46859661,
-  "dated_copies_in_vault": 8,
+  "bytes_in_git_data": 107074,
+  "files_in_vault_working_copy": 12,
+  "bytes_in_vault_working_copy": 48370008,
+  "dated_copies_in_vault": 9,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/nvd-cve/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/nvd-cve/reads.json",
@@ -585,7 +577,7 @@
   "note": "collect/lib.mjs says vaults/ is meant to stay out of git, but 0 files of this source are tracked in git today (earlier commits); the sgit vault holds the full history. Dinis has not yet ruled on the vaults/ question."
  },
  "held": {
-  "items": 102,
+  "items": 118,
   "noun": "CVEs",
   "earliest": "2023-10-30",
   "latest": "2026-11-29",
@@ -596,31 +588,11 @@
     "count": 1
    },
    {
-    "date": "2024-05-14",
+    "date": "2026-04-02",
     "count": 1
    },
    {
-    "date": "2026-07-16",
-    "count": 2
-   },
-   {
-    "date": "2026-09-03",
-    "count": 1
-   },
-   {
-    "date": "2026-10-14",
-    "count": 1
-   },
-   {
-    "date": "2026-10-29",
-    "count": 1
-   },
-   {
-    "date": "2026-11-11",
-    "count": 9
-   },
-   {
-    "date": "2026-11-17",
+    "date": "2026-10-21",
     "count": 1
    },
    {
@@ -628,43 +600,31 @@
     "count": 1
    },
    {
-    "date": "2026-11-21",
+    "date": "2026-11-24",
     "count": 1
    },
    {
-    "date": "2026-11-23",
-    "count": 2
-   },
-   {
-    "date": "2026-11-24",
-    "count": 2
-   },
-   {
     "date": "2026-11-25",
-    "count": 2
-   },
-   {
-    "date": "2026-11-27",
     "count": 1
    },
    {
     "date": "2026-11-28",
-    "count": 45
+    "count": 18
    },
    {
     "date": "2026-11-29",
-    "count": 31
+    "count": 94
    }
   ],
   "from": "data/nvd-cve/latest.json list \"cves\"",
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 23 of 24 reads over 10 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 24 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 23,
-  "runs_kept": 24,
-  "days_covered": 10.4,
+  "line": "The data changed on 24 of 25 reads over 11 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 25 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 24,
+  "runs_kept": 25,
+  "days_covered": 10.9,
   "changes_per_day": 2.2
  },
  "schedule_times": {

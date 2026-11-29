@@ -1,14 +1,14 @@
 {
  "source": "ipma-sea",
  "title": "IPMA sea forecast",
- "generated_utc": "2026-11-29T07:11:52Z",
+ "generated_utc": "2026-11-29T18:13:10Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T07:10:34Z",
+  "at": "2026-11-29T18:12:07Z",
   "ok": 4,
   "failed": 0,
   "requests": [
@@ -25,7 +25,7 @@
     "url": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day0.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 3284,
+    "bytes": 3285,
     "changed": true
    },
    {
@@ -33,7 +33,7 @@
     "url": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day1.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 3281,
+    "bytes": 3280,
     "changed": true
    },
    {
@@ -41,7 +41,7 @@
     "url": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day2.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 3281,
+    "bytes": 3282,
     "changed": true
    }
   ]
@@ -55,7 +55,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 95 runs kept"
+   "failed_in": "1 of 96 runs kept"
   },
   {
    "request": "sea-day0",
@@ -64,7 +64,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 95 runs kept"
+   "failed_in": "1 of 96 runs kept"
   },
   {
    "request": "sea-day1",
@@ -73,7 +73,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 95 runs kept"
+   "failed_in": "1 of 96 runs kept"
   },
   {
    "request": "sea-day2",
@@ -82,10 +82,55 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 95 runs kept"
+   "failed_in": "1 of 96 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-29T18:12:07Z",
+   "ok": 4,
+   "failed": 0,
+   "requests": 4,
+   "changed_requests": [
+    "sea-day0",
+    "sea-day1",
+    "sea-day2"
+   ],
+   "requests_detail": [
+    {
+     "name": "sea-locations",
+     "status": 200,
+     "bytes": 2268,
+     "sha256_prefix": "fe0ffd2801bb8620",
+     "changed": false
+    },
+    {
+     "name": "sea-day0",
+     "status": 200,
+     "bytes": 3285,
+     "sha256_prefix": "1d533c00121a80ab",
+     "changed": true
+    },
+    {
+     "name": "sea-day1",
+     "status": 200,
+     "bytes": 3280,
+     "sha256_prefix": "a88b63e722db810c",
+     "changed": true
+    },
+    {
+     "name": "sea-day2",
+     "status": 200,
+     "bytes": 3282,
+     "sha256_prefix": "0401a79c9f100f1b",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-29T07:10:34Z",
    "ok": 4,
@@ -127,9 +172,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "edccbbd",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/edccbbd31d6de35d2df89780ded80c33e9bcab13",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/f0cc269...edccbbd"
   },
   {
    "at": "2026-11-28T18:11:53Z",
@@ -940,59 +985,14 @@
    "commit": "2f43933",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/2f43933ff73bbd1a4c67e0c938172e9914634f41",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/d3644c1...2f43933"
-  },
-  {
-   "at": "2026-11-19T08:07:41Z",
-   "ok": 4,
-   "failed": 0,
-   "requests": 4,
-   "changed_requests": [
-    "sea-day0",
-    "sea-day1",
-    "sea-day2"
-   ],
-   "requests_detail": [
-    {
-     "name": "sea-locations",
-     "status": 200,
-     "bytes": 2268,
-     "sha256_prefix": "fe0ffd2801bb8620",
-     "changed": false
-    },
-    {
-     "name": "sea-day0",
-     "status": 200,
-     "bytes": 3284,
-     "sha256_prefix": "310b0c3c5115b25f",
-     "changed": true
-    },
-    {
-     "name": "sea-day1",
-     "status": 200,
-     "bytes": 3283,
-     "sha256_prefix": "a5e3168c3b8bd4f1",
-     "changed": true
-    },
-    {
-     "name": "sea-day2",
-     "status": 200,
-     "bytes": 3274,
-     "sha256_prefix": "19c4b2016a4ed84c",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "d3644c1",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/d3644c1db2231a9dcffc4b8c42f17831ce0d9b8c",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/ab758f8...d3644c1"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 154122,
-  "files_in_vault_working_copy": 26,
-  "bytes_in_vault_working_copy": 82696,
-  "dated_copies_in_vault": 21,
+  "bytes_in_git_data": 155337,
+  "files_in_vault_working_copy": 29,
+  "bytes_in_vault_working_copy": 92544,
+  "dated_copies_in_vault": 24,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-sea/reads.json",
@@ -1013,12 +1013,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 42 of 95 reads over 11 days, about 3.7 times a day: twice a day fits.",
-  "basis": "suggestion derived from 95 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 42,
-  "runs_kept": 95,
-  "days_covered": 11.5,
-  "changes_per_day": 3.7
+  "line": "The data changed on 43 of 96 reads over 12 days, about 3.6 times a day: twice a day fits.",
+  "basis": "suggestion derived from 96 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 43,
+  "runs_kept": 96,
+  "days_covered": 11.9,
+  "changes_per_day": 3.6
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",
