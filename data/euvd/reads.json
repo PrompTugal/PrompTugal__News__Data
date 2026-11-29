@@ -3,6 +3,78 @@
  "source": "euvd",
  "runs": [
   {
+   "at": "2026-11-29T07:06:56Z",
+   "finished": "2026-11-29T07:08:07Z",
+   "ok": 7,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "robots-euvd",
+     "url": "https://euvd.enisa.europa.eu/robots.txt",
+     "at": "2026-11-29T07:07:05Z",
+     "status": 200,
+     "bytes": 67,
+     "sha256_prefix": "90d24bc3bf698ac1",
+     "changed": false
+    },
+    {
+     "name": "robots-services",
+     "url": "https://euvdservices.enisa.europa.eu/robots.txt",
+     "at": "2026-11-29T07:07:15Z",
+     "status": 404,
+     "bytes": 196,
+     "sha256_prefix": "80c3fe2ae1062abf",
+     "changed": false,
+     "no_rules": true
+    },
+    {
+     "name": "latest",
+     "url": "https://euvdservices.enisa.europa.eu/api/lastvulnerabilities",
+     "at": "2026-11-29T07:07:25Z",
+     "status": 200,
+     "bytes": 4493,
+     "sha256_prefix": "cafacaf1ae688451",
+     "changed": true
+    },
+    {
+     "name": "exploited",
+     "url": "https://euvdservices.enisa.europa.eu/api/exploitedvulnerabilities",
+     "at": "2026-11-29T07:07:35Z",
+     "status": 200,
+     "bytes": 3986,
+     "sha256_prefix": "88ccf50d74beeefe",
+     "changed": true
+    },
+    {
+     "name": "exploited-total",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?exploited=true&size=1&page=0",
+     "at": "2026-11-29T07:07:45Z",
+     "status": 200,
+     "bytes": 1270,
+     "sha256_prefix": "3c994219d688457d",
+     "changed": true
+    },
+    {
+     "name": "updated-0",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-28&toUpdatedDate=2026-11-29&size=100&page=0",
+     "at": "2026-11-29T07:07:55Z",
+     "status": 200,
+     "bytes": 196905,
+     "sha256_prefix": "7870804b48535a76",
+     "changed": true
+    },
+    {
+     "name": "updated-1",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-28&toUpdatedDate=2026-11-29&size=100&page=1",
+     "at": "2026-11-29T07:08:06Z",
+     "status": 200,
+     "bytes": 163976,
+     "sha256_prefix": "acf25365b09f032a",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-11-28T18:08:00Z",
    "finished": "2026-11-28T18:09:21Z",
    "ok": 8,

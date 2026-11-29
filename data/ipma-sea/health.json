@@ -1,14 +1,14 @@
 {
  "source": "ipma-sea",
  "title": "IPMA sea forecast",
- "generated_utc": "2026-11-28T18:12:57Z",
+ "generated_utc": "2026-11-29T07:11:52Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-28T18:11:53Z",
+  "at": "2026-11-29T07:10:34Z",
   "ok": 4,
   "failed": 0,
   "requests": [
@@ -25,7 +25,7 @@
     "url": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day0.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 3286,
+    "bytes": 3284,
     "changed": true
    },
    {
@@ -33,7 +33,7 @@
     "url": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day1.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 3284,
+    "bytes": 3281,
     "changed": true
    },
    {
@@ -55,7 +55,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 94 runs kept"
+   "failed_in": "1 of 95 runs kept"
   },
   {
    "request": "sea-day0",
@@ -64,7 +64,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 94 runs kept"
+   "failed_in": "1 of 95 runs kept"
   },
   {
    "request": "sea-day1",
@@ -73,7 +73,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 94 runs kept"
+   "failed_in": "1 of 95 runs kept"
   },
   {
    "request": "sea-day2",
@@ -82,10 +82,55 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 94 runs kept"
+   "failed_in": "1 of 95 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-29T07:10:34Z",
+   "ok": 4,
+   "failed": 0,
+   "requests": 4,
+   "changed_requests": [
+    "sea-day0",
+    "sea-day1",
+    "sea-day2"
+   ],
+   "requests_detail": [
+    {
+     "name": "sea-locations",
+     "status": 200,
+     "bytes": 2268,
+     "sha256_prefix": "fe0ffd2801bb8620",
+     "changed": false
+    },
+    {
+     "name": "sea-day0",
+     "status": 200,
+     "bytes": 3284,
+     "sha256_prefix": "4f6be97ca7816f66",
+     "changed": true
+    },
+    {
+     "name": "sea-day1",
+     "status": 200,
+     "bytes": 3281,
+     "sha256_prefix": "e601876b237d6da4",
+     "changed": true
+    },
+    {
+     "name": "sea-day2",
+     "status": 200,
+     "bytes": 3281,
+     "sha256_prefix": "3832918981434e51",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-28T18:11:53Z",
    "ok": 4,
@@ -127,9 +172,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "f0cc269",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/f0cc2699405b004ae1b6e7cc5179ac8336817f25",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23d7b70...f0cc269"
   },
   {
    "at": "2026-11-28T07:11:21Z",
@@ -940,59 +985,14 @@
    "commit": "d3644c1",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/d3644c1db2231a9dcffc4b8c42f17831ce0d9b8c",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/ab758f8...d3644c1"
-  },
-  {
-   "at": "2026-11-19T07:07:29Z",
-   "ok": 4,
-   "failed": 0,
-   "requests": 4,
-   "changed_requests": [
-    "sea-day0",
-    "sea-day1",
-    "sea-day2"
-   ],
-   "requests_detail": [
-    {
-     "name": "sea-locations",
-     "status": 200,
-     "bytes": 2268,
-     "sha256_prefix": "fe0ffd2801bb8620",
-     "changed": false
-    },
-    {
-     "name": "sea-day0",
-     "status": 200,
-     "bytes": 3284,
-     "sha256_prefix": "c8e10f2e7ae24d02",
-     "changed": true
-    },
-    {
-     "name": "sea-day1",
-     "status": 200,
-     "bytes": 3283,
-     "sha256_prefix": "3575a42a162b60eb",
-     "changed": true
-    },
-    {
-     "name": "sea-day2",
-     "status": 200,
-     "bytes": 3274,
-     "sha256_prefix": "c16dc966e7eb1634",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "ab758f8",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/ab758f84f3411cfda4eaef6a3b98834533309ceb",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/a84bc21...ab758f8"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 153090,
-  "files_in_vault_working_copy": 23,
-  "bytes_in_vault_working_copy": 72855,
-  "dated_copies_in_vault": 18,
+  "bytes_in_git_data": 154122,
+  "files_in_vault_working_copy": 26,
+  "bytes_in_vault_working_copy": 82696,
+  "dated_copies_in_vault": 21,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-sea/reads.json",
@@ -1013,11 +1013,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 41 of 94 reads over 11 days, about 3.7 times a day: twice a day fits.",
-  "basis": "suggestion derived from 94 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 41,
-  "runs_kept": 94,
-  "days_covered": 10.9,
+  "line": "The data changed on 42 of 95 reads over 11 days, about 3.7 times a day: twice a day fits.",
+  "basis": "suggestion derived from 95 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 42,
+  "runs_kept": 95,
+  "days_covered": 11.5,
   "changes_per_day": 3.7
  },
  "schedule_times": {

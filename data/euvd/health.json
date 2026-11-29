@@ -1,15 +1,15 @@
 {
  "source": "euvd",
  "title": "EU Vulnerability Database: latest, exploited and recently updated (ENISA EUVD)",
- "generated_utc": "2026-11-28T18:12:57Z",
+ "generated_utc": "2026-11-29T07:11:51Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-28T18:08:00Z",
-  "ok": 8,
+  "at": "2026-11-29T07:06:56Z",
+  "ok": 7,
   "failed": 0,
   "requests": [
    {
@@ -33,8 +33,8 @@
     "url": "https://euvdservices.enisa.europa.eu/api/lastvulnerabilities",
     "status": 200,
     "meaning": "read",
-    "bytes": 4491,
-    "changed": false
+    "bytes": 4493,
+    "changed": true
    },
    {
     "name": "exploited",
@@ -42,7 +42,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 3986,
-    "changed": false
+    "changed": true
    },
    {
     "name": "exploited-total",
@@ -50,30 +50,22 @@
     "status": 200,
     "meaning": "read",
     "bytes": 1270,
-    "changed": false
+    "changed": true
    },
    {
     "name": "updated-0",
-    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-27&toUpdatedDate=2026-11-28&size=100&page=0",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-28&toUpdatedDate=2026-11-29&size=100&page=0",
     "status": 200,
     "meaning": "read",
-    "bytes": 161282,
+    "bytes": 196905,
     "changed": true
    },
    {
     "name": "updated-1",
-    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-27&toUpdatedDate=2026-11-28&size=100&page=1",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-28&toUpdatedDate=2026-11-29&size=100&page=1",
     "status": 200,
     "meaning": "read",
-    "bytes": 154036,
-    "changed": true
-   },
-   {
-    "name": "updated-2",
-    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-27&toUpdatedDate=2026-11-28&size=100&page=2",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 168093,
+    "bytes": 163976,
     "changed": true
    }
   ]
@@ -81,6 +73,74 @@
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-11-29T07:06:56Z",
+   "ok": 7,
+   "failed": 0,
+   "requests": 7,
+   "changed_requests": [
+    "latest",
+    "exploited",
+    "exploited-total",
+    "updated-0",
+    "updated-1"
+   ],
+   "requests_detail": [
+    {
+     "name": "robots-euvd",
+     "status": 200,
+     "bytes": 67,
+     "sha256_prefix": "90d24bc3bf698ac1",
+     "changed": false
+    },
+    {
+     "name": "robots-services",
+     "status": 404,
+     "bytes": 196,
+     "sha256_prefix": "80c3fe2ae1062abf",
+     "changed": false
+    },
+    {
+     "name": "latest",
+     "status": 200,
+     "bytes": 4493,
+     "sha256_prefix": "cafacaf1ae688451",
+     "changed": true
+    },
+    {
+     "name": "exploited",
+     "status": 200,
+     "bytes": 3986,
+     "sha256_prefix": "88ccf50d74beeefe",
+     "changed": true
+    },
+    {
+     "name": "exploited-total",
+     "status": 200,
+     "bytes": 1270,
+     "sha256_prefix": "3c994219d688457d",
+     "changed": true
+    },
+    {
+     "name": "updated-0",
+     "status": 200,
+     "bytes": 196905,
+     "sha256_prefix": "7870804b48535a76",
+     "changed": true
+    },
+    {
+     "name": "updated-1",
+     "status": 200,
+     "bytes": 163976,
+     "sha256_prefix": "acf25365b09f032a",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-28T18:08:00Z",
    "ok": 8,
@@ -150,9 +210,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "f0cc269",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/f0cc2699405b004ae1b6e7cc5179ac8336817f25",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23d7b70...f0cc269"
   },
   {
    "at": "2026-11-28T07:06:48Z",
@@ -2543,10 +2603,10 @@
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 290272,
-  "files_in_vault_working_copy": 84,
-  "bytes_in_vault_working_copy": 13130112,
-  "dated_copies_in_vault": 66,
+  "bytes_in_git_data": 229217,
+  "files_in_vault_working_copy": 89,
+  "bytes_in_vault_working_copy": 13545921,
+  "dated_copies_in_vault": 71,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/euvd/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/euvd/reads.json",
@@ -2557,30 +2617,14 @@
   "note": "collect/lib.mjs says vaults/ is meant to stay out of git, but 0 files of this source are tracked in git today (earlier commits); the sgit vault holds the full history. Dinis has not yet ruled on the vaults/ question."
  },
  "held": {
-  "items": 228,
+  "items": 124,
   "noun": "vulnerabilities",
-  "earliest": "2024-05-09",
-  "latest": "2026-11-28",
+  "earliest": "2023-10-30",
+  "latest": "2026-11-29",
   "date_field": "published",
   "per_day": [
    {
-    "date": "2024-05-09",
-    "count": 1
-   },
-   {
-    "date": "2024-10-01",
-    "count": 1
-   },
-   {
-    "date": "2025-03-27",
-    "count": 2
-   },
-   {
-    "date": "2025-09-26",
-    "count": 1
-   },
-   {
-    "date": "2026-01-08",
+    "date": "2023-10-30",
     "count": 1
    },
    {
@@ -2612,28 +2656,16 @@
     "count": 1
    },
    {
-    "date": "2026-09-18",
-    "count": 1
-   },
-   {
     "date": "2026-10-14",
     "count": 1
    },
    {
     "date": "2026-10-15",
-    "count": 3
-   },
-   {
-    "date": "2026-10-22",
     "count": 1
    },
    {
     "date": "2026-10-29",
     "count": 1
-   },
-   {
-    "date": "2026-11-02",
-    "count": 2
    },
    {
     "date": "2026-11-03",
@@ -2644,44 +2676,32 @@
     "count": 9
    },
    {
-    "date": "2026-11-16",
-    "count": 1
-   },
-   {
     "date": "2026-11-17",
     "count": 3
    },
    {
     "date": "2026-11-18",
-    "count": 2
+    "count": 1
    },
    {
     "date": "2026-11-19",
-    "count": 3
-   },
-   {
-    "date": "2026-11-20",
-    "count": 3
+    "count": 4
    },
    {
     "date": "2026-11-21",
     "count": 1
    },
    {
-    "date": "2026-11-22",
-    "count": 18
-   },
-   {
     "date": "2026-11-23",
-    "count": 40
+    "count": 3
    },
    {
     "date": "2026-11-24",
-    "count": 35
+    "count": 1
    },
    {
     "date": "2026-11-25",
-    "count": 5
+    "count": 4
    },
    {
     "date": "2026-11-26",
@@ -2689,23 +2709,27 @@
    },
    {
     "date": "2026-11-27",
-    "count": 27
+    "count": 5
    },
    {
     "date": "2026-11-28",
-    "count": 54
+    "count": 47
+   },
+   {
+    "date": "2026-11-29",
+    "count": 30
    }
   ],
   "from": "data/euvd/latest.json list \"vulnerabilities\"",
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 10 of 12 reads over 10 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 12 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 10,
-  "runs_kept": 12,
-  "days_covered": 9.8,
-  "changes_per_day": 1.0
+  "line": "The data changed on 11 of 13 reads over 10 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 13 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 11,
+  "runs_kept": 13,
+  "days_covered": 10.3,
+  "changes_per_day": 1.1
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

@@ -1,14 +1,14 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "generated_utc": "2026-11-28T18:12:57Z",
+ "generated_utc": "2026-11-29T07:11:52Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-28T18:12:06Z",
+  "at": "2026-11-29T07:10:46Z",
   "ok": 1,
   "failed": 0,
   "requests": [
@@ -31,10 +31,32 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 94 runs kept"
+   "failed_in": "1 of 95 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-29T07:10:46Z",
+   "ok": 1,
+   "failed": 0,
+   "requests": 1,
+   "changed_requests": [
+    "warnings"
+   ],
+   "requests_detail": [
+    {
+     "name": "warnings",
+     "status": 200,
+     "bytes": 34525,
+     "sha256_prefix": "0d9becac052034a1",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-28T18:12:06Z",
    "ok": 1,
@@ -53,9 +75,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "f0cc269",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/f0cc2699405b004ae1b6e7cc5179ac8336817f25",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23d7b70...f0cc269"
   },
   {
    "at": "2026-11-28T07:11:33Z",
@@ -438,36 +460,14 @@
    "commit": "d3644c1",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/d3644c1db2231a9dcffc4b8c42f17831ce0d9b8c",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/ab758f8...d3644c1"
-  },
-  {
-   "at": "2026-11-19T07:07:42Z",
-   "ok": 1,
-   "failed": 0,
-   "requests": 1,
-   "changed_requests": [
-    "warnings"
-   ],
-   "requests_detail": [
-    {
-     "name": "warnings",
-     "status": 200,
-     "bytes": 38982,
-     "sha256_prefix": "350506fa43cc8dca",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "ab758f8",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/ab758f84f3411cfda4eaef6a3b98834533309ceb",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/a84bc21...ab758f8"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 52234,
-  "files_in_vault_working_copy": 8,
-  "bytes_in_vault_working_copy": 242274,
-  "dated_copies_in_vault": 6,
+  "bytes_in_git_data": 52458,
+  "files_in_vault_working_copy": 9,
+  "bytes_in_vault_working_copy": 276799,
+  "dated_copies_in_vault": 7,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-warnings/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-warnings/reads.json",
@@ -488,11 +488,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 21 of 94 reads over 11 days, about 1.9 times a day: twice a day fits.",
-  "basis": "suggestion derived from 94 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 21,
-  "runs_kept": 94,
-  "days_covered": 10.9,
+  "line": "The data changed on 22 of 95 reads over 11 days, about 1.9 times a day: twice a day fits.",
+  "basis": "suggestion derived from 95 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 22,
+  "runs_kept": 95,
+  "days_covered": 11.5,
   "changes_per_day": 1.9
  },
  "schedule_times": {

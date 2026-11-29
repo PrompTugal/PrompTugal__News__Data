@@ -1,11 +1,11 @@
 {
  "source": "tfl-status",
  "title": "London line status (TfL)",
- "read_at": "2026-11-28T07:12:27Z",
+ "read_at": "2026-11-29T07:11:40Z",
  "provenance": {
   "source": "https://api.tfl.gov.uk/",
   "page": "https://api-portal.tfl.gov.uk/",
-  "read_at": "2026-11-28T07:12:27Z",
+  "read_at": "2026-11-29T07:11:40Z",
   "by": "sources/tfl-status/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "TfL's Transport Data Service terms (based on the Open Government Licence v2.0 with TfL amendments): free to copy, publish, distribute, transmit and adapt the information and to exploit it commercially and non-commercially; credit \"Powered by TfL Open Data\"; at most 500 calls a minute per feed; no implied endorsement.",
   "api": "https://api.tfl.gov.uk/Line/Mode/tube,overground,elizabeth-line,dlr,tram/Status"
@@ -20,8 +20,8 @@
  "attribution": "Powered by TfL Open Data",
  "counts": {
   "lines": 20,
-  "good_service": 11,
-  "not_good": 9,
+  "good_service": 10,
+  "not_good": 10,
   "fields_dropped_wording": 0
  },
  "lines": [
@@ -141,6 +141,13 @@
      "reason": "WINDRUSH LINE: Saturday 28 and Sunday 29 November, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon.",
      "from": "2026-11-28T04:30:00Z",
      "to": "2026-11-30T01:29:00Z"
+    },
+    {
+     "severity": 5,
+     "status": "Part Closure",
+     "reason": "WINDRUSH LINE: Sunday 29 November, until 0800, no service between Sydenham and West Croydon. Customers should use local buses or trams via any reasonable route. First Trains: New Cross Gate to West Croydon 0747; West Croydon to New Cross Gate 0818. In addition, SOUTHERN trains between London Bridge and Caterham will not call at Norwood Junction at this time.",
+     "from": "2026-11-29T04:30:00Z",
+     "to": "2026-11-29T08:00:00Z"
     }
    ]
   },
@@ -192,11 +199,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 9,
-     "status": "Minor Delays",
-     "reason": "Circle Line: No service between Hammersmith and Tower Hill, and between Edgware Road and High Street Kensington due to planned engineering work. MINOR DELAYS on the rest of the line due to train cancellations.",
-     "from": "2026-11-28T06:55:25Z",
-     "to": "2026-11-29T01:29:00Z"
+     "severity": 5,
+     "status": "Part Closure",
+     "reason": "Circle Line : Saturday 28 and Sunday 29 November - No service between Hammersmith and Tower Hill, Edgware Road and High Street Kensington due to planned engineering work.",
+     "from": "2026-11-28T08:07:00Z",
+     "to": "2026-11-30T01:29:00Z"
     }
    ]
   },
@@ -234,11 +241,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 9,
+     "status": "Minor Delays",
+     "reason": "Jubilee Line: Minor delays due to train cancellations.",
+     "from": "2026-11-29T05:58:10Z",
+     "to": "2026-11-30T01:29:00Z"
     }
    ]
   },
@@ -262,11 +269,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 9,
-     "status": "Minor Delays",
-     "reason": "Northern Line: Minor delays due to a points failure at Kennington.",
-     "from": "2026-11-28T05:35:03Z",
-     "to": "2026-11-29T01:29:00Z"
+     "severity": 6,
+     "status": "Severe Delays",
+     "reason": "Northern Line: Severe delays due to a points failure at Kennington. Tickets are being accepted on London Buses via any reasonable route.",
+     "from": "2026-11-29T07:09:02Z",
+     "to": "2026-11-30T01:29:00Z"
     }
    ]
   },
@@ -307,8 +314,8 @@
      "severity": 4,
      "status": "Planned Closure",
      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
-     "from": "2026-11-28T04:15:00Z",
-     "to": "2026-11-28T23:59:00Z"
+     "from": "2026-11-29T04:15:00Z",
+     "to": "2026-11-29T23:59:00Z"
     }
    ]
   }
