@@ -1,15 +1,15 @@
 {
  "source": "base-gov-pt",
  "title": "Public contracts (Portal BASE)",
- "generated_utc": "2026-11-29T18:13:10Z",
+ "generated_utc": "2026-11-30T07:11:53Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T18:04:19Z",
-  "ok": 2,
+  "at": "2026-11-30T07:04:05Z",
+  "ok": 1,
   "failed": 0,
   "requests": [
    {
@@ -17,22 +17,36 @@
     "url": "https://dados.gov.pt/api/1/datasets/66d72d488ca4b7cb2de28712/",
     "status": 200,
     "meaning": "read",
-    "bytes": 45511,
+    "bytes": 45558,
     "changed": true
-   },
-   {
-    "name": "contratos2026.zip",
-    "url": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100608-43775856/contratos2026.zip",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 72697555,
-    "changed": "first read"
    }
   ]
  },
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-11-30T07:04:05Z",
+   "ok": 1,
+   "failed": 0,
+   "requests": 1,
+   "changed_requests": [
+    "dataset"
+   ],
+   "requests_detail": [
+    {
+     "name": "dataset",
+     "status": 200,
+     "bytes": 45558,
+     "sha256_prefix": "a0d9975db6ef1502",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-29T18:04:19Z",
    "ok": 2,
@@ -58,9 +72,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "29f45b2",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/29f45b2a9aa1f56949c57f684ab421cd4bd8d5af",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/edccbbd...29f45b2"
   },
   {
    "at": "2026-11-29T07:04:00Z",
@@ -460,31 +474,11 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T22:42:28Z",
-   "ok": 1,
-   "failed": 0,
-   "requests": 1,
-   "changed_requests": [],
-   "requests_detail": [
-    {
-     "name": "dataset",
-     "status": 200,
-     "bytes": 45931,
-     "sha256_prefix": "6a6d81050d48e0bf",
-     "changed": false
-    }
-   ],
-   "failed_requests": [],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 2032128,
+  "bytes_in_git_data": 1988898,
   "files_in_vault_working_copy": 0,
   "bytes_in_vault_working_copy": 0,
   "dated_copies_in_vault": 0,
@@ -498,7 +492,7 @@
   "note": "collect/lib.mjs says vaults/ is meant to stay out of git, but 0 files of this source are tracked in git today (earlier commits); the sgit vault holds the full history. Dinis has not yet ruled on the vaults/ question."
  },
  "held": {
-  "items": 1642,
+  "items": 1605,
   "noun": "public contracts",
   "earliest": null,
   "latest": null,
@@ -508,11 +502,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 29 of 44 reads over 11 days, about 2.6 times a day: twice a day fits.",
-  "basis": "suggestion derived from 44 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 29,
-  "runs_kept": 44,
-  "days_covered": 11.1,
+  "line": "The data changed on 30 of 45 reads over 12 days, about 2.6 times a day: twice a day fits.",
+  "basis": "suggestion derived from 45 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 30,
+  "runs_kept": 45,
+  "days_covered": 11.6,
   "changes_per_day": 2.6
  },
  "schedule_times": {

@@ -1,68 +1,40 @@
 {
  "source": "contracts-finder",
  "title": "London public contracts (Contracts Finder)",
- "read_at": "2026-11-29T18:05:52Z",
+ "read_at": "2026-11-30T07:04:17Z",
  "place": "london",
  "provenance": {
   "source": "https://www.contractsfinder.service.gov.uk/",
   "page": "https://www.contractsfinder.service.gov.uk/Search",
-  "read_at": "2026-11-29T18:05:52Z",
+  "read_at": "2026-11-30T07:04:17Z",
   "by": "sources/contracts-finder/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "Open Government Licence v3.0, Crown copyright (Crown Commercial Service); credit every value with: \"Contains public sector information licensed under the Open Government Licence v3.0.\" Every OCDS package carries the licence. robots.txt has no rules (page not found). The published search needs no token. Natural persons are not kept (suppliers can be sole traders). Not reviewed by a person.",
   "api": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search",
-  "window_from": "2026-11-28T18:05:52Z",
-  "window_to": "2026-11-29T18:05:52Z",
+  "window_from": "2026-11-29T07:04:17Z",
+  "window_to": "2026-11-30T07:04:17Z",
   "interface": "Contracts Finder published OCDS search (no key)",
   "robots": "https://www.contractsfinder.service.gov.uk/robots.txt answered page not found (no rules), 19 Nov 2026"
  },
  "license": {
   "name": "Open Government Licence v3.0",
   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-  "url_stated_by_source": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
   "holder": "Crown copyright (Crown Commercial Service)",
   "commercial_use": "allowed",
   "attribution": "Contains public sector information licensed under the Open Government Licence v3.0."
  },
  "about": "Procurement notices that London public bodies published on Contracts Finder in the 24 hours before the read: each with its notice page, stage, title, buyer (as published: mostly public bodies, sometimes an agent publishing for one), the buyer's postcode district, value, award value and deadline, as published. London means the buyer's locality says London or its postcode area lies wholly inside Greater London (E, EC, N, NW, SE, SW, W, WC); bodies in the outer areas that straddle the boundary are not counted. When the locality says London it counts even if the postcode lies outside London: some national bodies publish a non-geographic postcode (HMRC uses SS99, Southend) with a London address. Suppliers and contacts are not kept. Source: Contracts Finder (Crown Commercial Service); OGL v3.0. A weak signal, not an audit.",
  "counts": {
-  "notices_in_window": 5,
-  "london_notices": 1,
+  "notices_in_window": 0,
+  "london_notices": 0,
   "windows_read": 6,
   "windows_full": 0,
-  "complete": true,
-  "buyers": 1,
+  "complete": false,
+  "empty_read": true,
+  "buyers": 0,
   "fields_dropped_wording": 0,
-  "value_gbp_listed": 300000
+  "value_gbp_listed": 0
  },
- "top_buyers": [
-  {
-   "buyer": "DfTc - Department for Transport",
-   "notices": 1
-  }
- ],
- "notices": [
-  {
-   "ocid": "ocds-b5fd17-91a9765b-148b-4ed7-a56e-981ae649c932",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/b4df177b-2e99-4848-b1ae-b03bf5011863",
-   "published": "2026-11-29T16:17:39Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Provision of BI System Support",
-   "buyer": "DfTc - Department for Transport",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SW1P",
-   "status": "complete",
-   "value": {
-    "amount": 300000,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 117480,
-    "currency": "GBP"
-   },
-   "deadline": "2026-09-30T23:59:00+01:00",
-   "procurement_method": "selective"
-  }
- ]
+ "read_note": "Every window answered with no notices at all. A whole day with no notices anywhere in the UK is unlikely, so this most likely means the source answered empty, not that London published nothing. Treat it as a gap, not as a count of zero.",
+ "top_buyers": [],
+ "notices": []
 }

@@ -1,24 +1,24 @@
 {
  "source": "cams",
  "title": "Public live cameras: where they are and whether they are up",
- "generated_utc": "2026-11-29T18:13:10Z",
+ "generated_utc": "2026-11-30T07:11:53Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T18:04:48Z",
-  "ok": 1,
-  "failed": 1,
+  "at": "2026-11-30T07:04:06Z",
+  "ok": 2,
+  "failed": 0,
   "requests": [
    {
     "name": "page-lisboa-tejo-live-cacilhas",
     "url": "https://www.portodelisboa.pt/tejo-live",
-    "status": "error",
-    "meaning": "could not connect or timed out",
-    "bytes": 0,
-    "changed": null
+    "status": 200,
+    "meaning": "read",
+    "bytes": 181617,
+    "changed": "first read"
    },
    {
     "name": "page-portimao-praia-da-rocha-ondas",
@@ -30,7 +30,8 @@
    }
   ]
  },
- "problems": [
+ "problems": [],
+ "earlier_failures": [
   {
    "request": "page-lisboa-tejo-live-cacilhas",
    "url": "https://www.portodelisboa.pt/tejo-live",
@@ -38,11 +39,37 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 55 runs kept"
+   "failed_in": "1 of 56 runs kept"
   }
  ],
- "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-11-30T07:04:06Z",
+   "ok": 2,
+   "failed": 0,
+   "requests": 2,
+   "changed_requests": [],
+   "requests_detail": [
+    {
+     "name": "page-lisboa-tejo-live-cacilhas",
+     "status": 200,
+     "bytes": 181617,
+     "sha256_prefix": "269ecb721ab6e2fb",
+     "changed": "first read"
+    },
+    {
+     "name": "page-portimao-praia-da-rocha-ondas",
+     "status": 200,
+     "bytes": 2745,
+     "sha256_prefix": "3710253342d218f4",
+     "changed": false
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-29T18:04:48Z",
    "ok": 1,
@@ -68,9 +95,9 @@
    "failed_requests": [
     "page-lisboa-tejo-live-cacilhas"
    ],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "29f45b2",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/29f45b2a9aa1f56949c57f684ab421cd4bd8d5af",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/edccbbd...29f45b2"
   },
   {
    "at": "2026-11-29T07:04:03Z",
@@ -593,40 +620,11 @@
    "commit": "379aae6",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/379aae67e159f2afe46678e771171e631f923e70",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/6179c7e...379aae6"
-  },
-  {
-   "at": "2026-11-19T11:04:47Z",
-   "ok": 2,
-   "failed": 0,
-   "requests": 2,
-   "changed_requests": [
-    "page-lisboa-tejo-live-cacilhas"
-   ],
-   "requests_detail": [
-    {
-     "name": "page-lisboa-tejo-live-cacilhas",
-     "status": 200,
-     "bytes": 181620,
-     "sha256_prefix": "41b8a9cc6b4a4e6c",
-     "changed": true
-    },
-    {
-     "name": "page-portimao-praia-da-rocha-ondas",
-     "status": 200,
-     "bytes": 2745,
-     "sha256_prefix": "3710253342d218f4",
-     "changed": false
-    }
-   ],
-   "failed_requests": [],
-   "commit": "6179c7e",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/6179c7e3c43fc3591e1601011d223221e5597d92",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/1460f87...6179c7e"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 113879,
+  "bytes_in_git_data": 114915,
   "files_in_vault_working_copy": 0,
   "bytes_in_vault_working_copy": 0,
   "dated_copies_in_vault": 0,
@@ -642,12 +640,12 @@
  "held": {
   "items": 24,
   "noun": "cameras",
-  "earliest": "2026-11-29",
-  "latest": "2026-11-29",
+  "earliest": "2026-11-30",
+  "latest": "2026-11-30",
   "date_field": "checked_at",
   "per_day": [
    {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "count": 24
    }
   ],
@@ -655,12 +653,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 53 of 56 reads over 11 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 56 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "line": "The data changed on 53 of 57 reads over 12 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 57 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
   "runs_with_change": 53,
-  "runs_kept": 56,
-  "days_covered": 11.0,
-  "changes_per_day": 4.8
+  "runs_kept": 57,
+  "days_covered": 11.5,
+  "changes_per_day": 4.6
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

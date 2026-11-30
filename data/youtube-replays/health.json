@@ -1,14 +1,14 @@
 {
  "source": "youtube-replays",
  "title": "Web Summit 2026 replays on YouTube",
- "generated_utc": "2026-11-29T18:13:11Z",
+ "generated_utc": "2026-11-30T07:11:54Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T18:13:02Z",
+  "at": "2026-11-30T07:11:39Z",
   "ok": 0,
   "failed": 1,
   "requests": [
@@ -30,13 +30,13 @@
     403
    ],
    "plain": "refused (forbidden)",
-   "failed_in": "12 of 18 runs kept"
+   "failed_in": "13 of 19 runs kept"
   }
  ],
  "earlier_failures": [],
  "runs": [
   {
-   "at": "2026-11-29T18:13:02Z",
+   "at": "2026-11-30T07:11:39Z",
    "ok": 0,
    "failed": 1,
    "requests": 1,
@@ -56,6 +56,28 @@
    "commit": null,
    "commit_url": null,
    "compare_with_previous_run_url": null
+  },
+  {
+   "at": "2026-11-29T18:13:02Z",
+   "ok": 0,
+   "failed": 1,
+   "requests": 1,
+   "changed_requests": [],
+   "requests_detail": [
+    {
+     "name": "channel",
+     "status": 403,
+     "bytes": 694,
+     "sha256_prefix": "c69c9afb916f71ea",
+     "changed": false
+    }
+   ],
+   "failed_requests": [
+    "channel"
+   ],
+   "commit": "29f45b2",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/29f45b2a9aa1f56949c57f684ab421cd4bd8d5af",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/edccbbd...29f45b2"
   },
   {
    "at": "2026-11-29T07:11:43Z",
@@ -521,7 +543,7 @@
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 31408,
+  "bytes_in_git_data": 32386,
   "files_in_vault_working_copy": 0,
   "bytes_in_vault_working_copy": 0,
   "dated_copies_in_vault": 0,
@@ -562,12 +584,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 7 of 18 reads over 11 days, about 0.7 times a day: twice a day is more than needed, once a day would lose little.",
-  "basis": "suggestion derived from 18 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "line": "The data changed on 7 of 19 reads over 11 days, about 0.6 times a day: twice a day is more than needed, once a day would lose little.",
+  "basis": "suggestion derived from 19 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
   "runs_with_change": 7,
-  "runs_kept": 18,
-  "days_covered": 10.7,
-  "changes_per_day": 0.7
+  "runs_kept": 19,
+  "days_covered": 11.3,
+  "changes_per_day": 0.6
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

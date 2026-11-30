@@ -1,14 +1,14 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "generated_utc": "2026-11-29T18:13:10Z",
+ "generated_utc": "2026-11-30T07:11:53Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T18:12:20Z",
+  "at": "2026-11-30T07:10:43Z",
   "ok": 1,
   "failed": 0,
   "requests": [
@@ -17,7 +17,7 @@
     "url": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 34525,
+    "bytes": 34969,
     "changed": true
    }
   ]
@@ -31,10 +31,32 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 96 runs kept"
+   "failed_in": "1 of 97 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-30T07:10:43Z",
+   "ok": 1,
+   "failed": 0,
+   "requests": 1,
+   "changed_requests": [
+    "warnings"
+   ],
+   "requests_detail": [
+    {
+     "name": "warnings",
+     "status": 200,
+     "bytes": 34969,
+     "sha256_prefix": "26868f17181fa368",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-29T18:12:20Z",
    "ok": 1,
@@ -53,9 +75,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "29f45b2",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/29f45b2a9aa1f56949c57f684ab421cd4bd8d5af",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/edccbbd...29f45b2"
   },
   {
    "at": "2026-11-29T07:10:46Z",
@@ -440,36 +462,14 @@
    "commit": "1460f87",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/1460f87e59532acd781b90ca10f34d7f5f1f6e79",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/2f43933...1460f87"
-  },
-  {
-   "at": "2026-11-19T09:11:28Z",
-   "ok": 1,
-   "failed": 0,
-   "requests": 1,
-   "changed_requests": [
-    "warnings"
-   ],
-   "requests_detail": [
-    {
-     "name": "warnings",
-     "status": 200,
-     "bytes": 38982,
-     "sha256_prefix": "ca86befb9925195b",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "2f43933",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/2f43933ff73bbd1a4c67e0c938172e9914634f41",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/d3644c1...2f43933"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 52843,
-  "files_in_vault_working_copy": 10,
-  "bytes_in_vault_working_copy": 311324,
-  "dated_copies_in_vault": 8,
+  "bytes_in_git_data": 53774,
+  "files_in_vault_working_copy": 11,
+  "bytes_in_vault_working_copy": 346737,
+  "dated_copies_in_vault": 9,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-warnings/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-warnings/reads.json",
@@ -490,11 +490,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 23 of 96 reads over 12 days, about 1.9 times a day: twice a day fits.",
-  "basis": "suggestion derived from 96 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 23,
-  "runs_kept": 96,
-  "days_covered": 11.9,
+  "line": "The data changed on 24 of 97 reads over 12 days, about 1.9 times a day: twice a day fits.",
+  "basis": "suggestion derived from 97 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 24,
+  "runs_kept": 97,
+  "days_covered": 12.5,
   "changes_per_day": 1.9
  },
  "schedule_times": {

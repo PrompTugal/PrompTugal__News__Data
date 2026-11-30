@@ -1,14 +1,14 @@
 {
  "source": "ipma-observations",
  "title": "IPMA station observations",
- "generated_utc": "2026-11-29T18:13:10Z",
+ "generated_utc": "2026-11-30T07:11:53Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T18:12:02Z",
+  "at": "2026-11-30T07:10:25Z",
   "ok": 2,
   "failed": 0,
   "requests": [
@@ -25,7 +25,7 @@
     "url": "https://api.ipma.pt/open-data/observation/meteorology/stations/observations.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 1057715,
+    "bytes": 1063773,
     "changed": true
    }
   ]
@@ -39,7 +39,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 96 runs kept"
+   "failed_in": "1 of 97 runs kept"
   },
   {
    "request": "observations",
@@ -48,10 +48,39 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 96 runs kept"
+   "failed_in": "1 of 97 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-30T07:10:25Z",
+   "ok": 2,
+   "failed": 0,
+   "requests": 2,
+   "changed_requests": [
+    "observations"
+   ],
+   "requests_detail": [
+    {
+     "name": "stations",
+     "status": 200,
+     "bytes": 49864,
+     "sha256_prefix": "2d539b3686cc2c49",
+     "changed": false
+    },
+    {
+     "name": "observations",
+     "status": 200,
+     "bytes": 1063773,
+     "sha256_prefix": "fb4f03ea1e6fec73",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-29T18:12:02Z",
    "ok": 2,
@@ -77,9 +106,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "29f45b2",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/29f45b2a9aa1f56949c57f684ab421cd4bd8d5af",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/edccbbd...29f45b2"
   },
   {
    "at": "2026-11-29T07:10:28Z",
@@ -606,43 +635,14 @@
    "commit": "1460f87",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/1460f87e59532acd781b90ca10f34d7f5f1f6e79",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/2f43933...1460f87"
-  },
-  {
-   "at": "2026-11-19T09:11:11Z",
-   "ok": 2,
-   "failed": 0,
-   "requests": 2,
-   "changed_requests": [
-    "observations"
-   ],
-   "requests_detail": [
-    {
-     "name": "stations",
-     "status": 200,
-     "bytes": 49864,
-     "sha256_prefix": "2d539b3686cc2c49",
-     "changed": false
-    },
-    {
-     "name": "observations",
-     "status": 200,
-     "bytes": 959132,
-     "sha256_prefix": "a6daf4509b050781",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "2f43933",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/2f43933ff73bbd1a4c67e0c938172e9914634f41",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/d3644c1...2f43933"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 632017,
-  "files_in_vault_working_copy": 14,
-  "bytes_in_vault_working_copy": 9742525,
-  "dated_copies_in_vault": 11,
+  "bytes_in_git_data": 570188,
+  "files_in_vault_working_copy": 15,
+  "bytes_in_vault_working_copy": 10812356,
+  "dated_copies_in_vault": 12,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-observations/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-observations/reads.json",
@@ -663,12 +663,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 43 of 96 reads over 12 days, about 3.6 times a day: twice a day fits.",
-  "basis": "suggestion derived from 96 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 43,
-  "runs_kept": 96,
-  "days_covered": 11.9,
-  "changes_per_day": 3.6
+  "line": "The data changed on 44 of 97 reads over 12 days, about 3.5 times a day: twice a day fits.",
+  "basis": "suggestion derived from 97 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 44,
+  "runs_kept": 97,
+  "days_covered": 12.5,
+  "changes_per_day": 3.5
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

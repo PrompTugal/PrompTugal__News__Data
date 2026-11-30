@@ -1,14 +1,14 @@
 {
  "source": "ipma-uv",
  "title": "IPMA UV index",
- "generated_utc": "2026-11-29T18:13:10Z",
+ "generated_utc": "2026-11-30T07:11:53Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-29T18:12:17Z",
+  "at": "2026-11-30T07:10:40Z",
   "ok": 2,
   "failed": 0,
   "requests": [
@@ -25,7 +25,7 @@
     "url": "https://api.ipma.pt/open-data/forecast/meteorology/uv/uv.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 20100,
+    "bytes": 16080,
     "changed": true
    }
   ]
@@ -39,7 +39,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 96 runs kept"
+   "failed_in": "1 of 97 runs kept"
   },
   {
    "request": "uv",
@@ -48,10 +48,39 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 96 runs kept"
+   "failed_in": "1 of 97 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-30T07:10:40Z",
+   "ok": 2,
+   "failed": 0,
+   "requests": 2,
+   "changed_requests": [
+    "uv"
+   ],
+   "requests_detail": [
+    {
+     "name": "distrits-islands",
+     "status": 200,
+     "bytes": 10071,
+     "sha256_prefix": "fe67afbdef8527b7",
+     "changed": false
+    },
+    {
+     "name": "uv",
+     "status": 200,
+     "bytes": 16080,
+     "sha256_prefix": "1603ca6c04fa3785",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-29T18:12:17Z",
    "ok": 2,
@@ -77,9 +106,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "29f45b2",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/29f45b2a9aa1f56949c57f684ab421cd4bd8d5af",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/edccbbd...29f45b2"
   },
   {
    "at": "2026-11-29T07:10:43Z",
@@ -588,41 +617,14 @@
    "commit": "1460f87",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/1460f87e59532acd781b90ca10f34d7f5f1f6e79",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/2f43933...1460f87"
-  },
-  {
-   "at": "2026-11-19T09:11:26Z",
-   "ok": 2,
-   "failed": 0,
-   "requests": 2,
-   "changed_requests": [],
-   "requests_detail": [
-    {
-     "name": "distrits-islands",
-     "status": 200,
-     "bytes": 10071,
-     "sha256_prefix": "fe67afbdef8527b7",
-     "changed": false
-    },
-    {
-     "name": "uv",
-     "status": 200,
-     "bytes": 16080,
-     "sha256_prefix": "294068aa9c31ff21",
-     "changed": false
-    }
-   ],
-   "failed_requests": [],
-   "commit": "2f43933",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/2f43933ff73bbd1a4c67e0c938172e9914634f41",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/d3644c1...2f43933"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 100643,
-  "files_in_vault_working_copy": 11,
-  "bytes_in_vault_working_copy": 175800,
-  "dated_copies_in_vault": 8,
+  "bytes_in_git_data": 97408,
+  "files_in_vault_working_copy": 12,
+  "bytes_in_vault_working_copy": 187860,
+  "dated_copies_in_vault": 9,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-uv/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-uv/reads.json",
@@ -643,11 +645,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 15 of 96 reads over 12 days, about 1.3 times a day: twice a day is more than needed, once a day would lose little.",
-  "basis": "suggestion derived from 96 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 15,
-  "runs_kept": 96,
-  "days_covered": 11.9,
+  "line": "The data changed on 16 of 97 reads over 12 days, about 1.3 times a day: twice a day is more than needed, once a day would lose little.",
+  "basis": "suggestion derived from 97 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 16,
+  "runs_kept": 97,
+  "days_covered": 12.5,
   "changes_per_day": 1.3
  },
  "schedule_times": {
