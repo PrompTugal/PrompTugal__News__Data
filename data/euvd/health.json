@@ -1,15 +1,15 @@
 {
  "source": "euvd",
  "title": "EU Vulnerability Database: latest, exploited and recently updated (ENISA EUVD)",
- "generated_utc": "2026-12-01T07:13:36Z",
+ "generated_utc": "2026-12-01T07:23:02Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-30T07:06:53Z",
-  "ok": 7,
+  "at": "2026-12-01T07:14:12Z",
+  "ok": 35,
   "failed": 0,
   "requests": [
    {
@@ -33,15 +33,15 @@
     "url": "https://euvdservices.enisa.europa.eu/api/lastvulnerabilities",
     "status": 200,
     "meaning": "read",
-    "bytes": 4493,
-    "changed": false
+    "bytes": 5914,
+    "changed": true
    },
    {
     "name": "exploited",
     "url": "https://euvdservices.enisa.europa.eu/api/exploitedvulnerabilities",
     "status": 200,
     "meaning": "read",
-    "bytes": 3987,
+    "bytes": 6081,
     "changed": true
    },
    {
@@ -49,30 +49,518 @@
     "url": "https://euvdservices.enisa.europa.eu/api/search?exploited=true&size=1&page=0",
     "status": 200,
     "meaning": "read",
-    "bytes": 1270,
-    "changed": false
+    "bytes": 2421,
+    "changed": true
    },
    {
     "name": "updated-0",
-    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-29&toUpdatedDate=2026-11-30&size=100&page=0",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=0",
     "status": 200,
     "meaning": "read",
-    "bytes": 176014,
+    "bytes": 457068,
     "changed": true
    },
    {
     "name": "updated-1",
-    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-29&toUpdatedDate=2026-11-30&size=100&page=1",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=1",
     "status": 200,
     "meaning": "read",
-    "bytes": 198718,
+    "bytes": 446666,
     "changed": true
+   },
+   {
+    "name": "updated-2",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=2",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 162402,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-3",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=3",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 246665,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-4",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=4",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 177876,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-5",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=5",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 184662,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-6",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=6",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 183714,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-7",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=7",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 140774,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-8",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=8",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 146529,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-9",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=9",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 262226,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-10",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=10",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 287714,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-11",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=11",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 286662,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-12",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=12",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 247837,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-13",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=13",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 177577,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-14",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=14",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 185451,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-15",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=15",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 211569,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-16",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=16",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 310884,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-17",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=17",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 215186,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-18",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=18",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 162968,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-19",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=19",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 248488,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-20",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=20",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 299798,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-21",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=21",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 300151,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-22",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=22",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 299786,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-23",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=23",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 287546,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-24",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=24",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 301847,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-25",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=25",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 237580,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-26",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=26",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 218190,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-27",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=27",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 281755,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-28",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=28",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 208266,
+    "changed": "first read"
+   },
+   {
+    "name": "updated-29",
+    "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-11-30&toUpdatedDate=2026-12-01&size=100&page=29",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 362703,
+    "changed": "first read"
    }
   ]
  },
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T07:14:12Z",
+   "ok": 35,
+   "failed": 0,
+   "requests": 35,
+   "changed_requests": [
+    "latest",
+    "exploited",
+    "exploited-total",
+    "updated-0",
+    "updated-1"
+   ],
+   "requests_detail": [
+    {
+     "name": "robots-euvd",
+     "status": 200,
+     "bytes": 67,
+     "sha256_prefix": "90d24bc3bf698ac1",
+     "changed": false
+    },
+    {
+     "name": "robots-services",
+     "status": 404,
+     "bytes": 196,
+     "sha256_prefix": "80c3fe2ae1062abf",
+     "changed": false
+    },
+    {
+     "name": "latest",
+     "status": 200,
+     "bytes": 5914,
+     "sha256_prefix": "72a184a2c128ee68",
+     "changed": true
+    },
+    {
+     "name": "exploited",
+     "status": 200,
+     "bytes": 6081,
+     "sha256_prefix": "9ff40a393dec1cf7",
+     "changed": true
+    },
+    {
+     "name": "exploited-total",
+     "status": 200,
+     "bytes": 2421,
+     "sha256_prefix": "7e761d1982b765ee",
+     "changed": true
+    },
+    {
+     "name": "updated-0",
+     "status": 200,
+     "bytes": 457068,
+     "sha256_prefix": "ea1cc1276d762161",
+     "changed": true
+    },
+    {
+     "name": "updated-1",
+     "status": 200,
+     "bytes": 446666,
+     "sha256_prefix": "6eeb16e645ce9fbd",
+     "changed": true
+    },
+    {
+     "name": "updated-2",
+     "status": 200,
+     "bytes": 162402,
+     "sha256_prefix": "8ecfcde1472876ba",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-3",
+     "status": 200,
+     "bytes": 246665,
+     "sha256_prefix": "c44c1b49cabb55c8",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-4",
+     "status": 200,
+     "bytes": 177876,
+     "sha256_prefix": "ea2bbf08ccee4422",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-5",
+     "status": 200,
+     "bytes": 184662,
+     "sha256_prefix": "6eec61b2e9985e5b",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-6",
+     "status": 200,
+     "bytes": 183714,
+     "sha256_prefix": "61cb092bf5df56f5",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-7",
+     "status": 200,
+     "bytes": 140774,
+     "sha256_prefix": "7d1c4e60a1ddff10",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-8",
+     "status": 200,
+     "bytes": 146529,
+     "sha256_prefix": "627e9542744af322",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-9",
+     "status": 200,
+     "bytes": 262226,
+     "sha256_prefix": "48be616063bae1a2",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-10",
+     "status": 200,
+     "bytes": 287714,
+     "sha256_prefix": "5916ff0e1f5341c2",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-11",
+     "status": 200,
+     "bytes": 286662,
+     "sha256_prefix": "7d0a56c44aad1b36",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-12",
+     "status": 200,
+     "bytes": 247837,
+     "sha256_prefix": "a3e7b61135b297f2",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-13",
+     "status": 200,
+     "bytes": 177577,
+     "sha256_prefix": "5890c36f7f004d2e",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-14",
+     "status": 200,
+     "bytes": 185451,
+     "sha256_prefix": "656cd862280da1ca",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-15",
+     "status": 200,
+     "bytes": 211569,
+     "sha256_prefix": "9c99be9c7312e798",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-16",
+     "status": 200,
+     "bytes": 310884,
+     "sha256_prefix": "54b2466041f801ec",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-17",
+     "status": 200,
+     "bytes": 215186,
+     "sha256_prefix": "5a63453cd50bc497",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-18",
+     "status": 200,
+     "bytes": 162968,
+     "sha256_prefix": "4b2816c66ba16af9",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-19",
+     "status": 200,
+     "bytes": 248488,
+     "sha256_prefix": "e3ce3ff25c98c338",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-20",
+     "status": 200,
+     "bytes": 299798,
+     "sha256_prefix": "98f48f528864118f",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-21",
+     "status": 200,
+     "bytes": 300151,
+     "sha256_prefix": "c3dc2216ea2027b4",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-22",
+     "status": 200,
+     "bytes": 299786,
+     "sha256_prefix": "3028c8dfd8985891",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-23",
+     "status": 200,
+     "bytes": 287546,
+     "sha256_prefix": "feaf2c18557fd0c7",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-24",
+     "status": 200,
+     "bytes": 301847,
+     "sha256_prefix": "12ee73e44a2b7179",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-25",
+     "status": 200,
+     "bytes": 237580,
+     "sha256_prefix": "60d43cca7d388e31",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-26",
+     "status": 200,
+     "bytes": 218190,
+     "sha256_prefix": "7929352960794361",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-27",
+     "status": 200,
+     "bytes": 281755,
+     "sha256_prefix": "d2cd783d69abe024",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-28",
+     "status": 200,
+     "bytes": 208266,
+     "sha256_prefix": "a35f00fa1bdd85c9",
+     "changed": "first read"
+    },
+    {
+     "name": "updated-29",
+     "status": 200,
+     "bytes": 362703,
+     "sha256_prefix": "225fa8aac11b8be5",
+     "changed": "first read"
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-30T07:06:53Z",
    "ok": 7,
@@ -2734,10 +3222,10 @@
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 263894,
-  "files_in_vault_working_copy": 94,
-  "bytes_in_vault_working_copy": 14323168,
-  "dated_copies_in_vault": 76,
+  "bytes_in_git_data": 2871846,
+  "files_in_vault_working_copy": 144,
+  "bytes_in_vault_working_copy": 27161351,
+  "dated_copies_in_vault": 109,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/euvd/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/euvd/reads.json",
@@ -2748,14 +3236,118 @@
   "note": "collect/lib.mjs says vaults/ is meant to stay out of git, but 0 files of this source are tracked in git today (earlier commits); the sgit vault holds the full history. Dinis has not yet ruled on the vaults/ question."
  },
  "held": {
-  "items": 173,
+  "items": 3005,
   "noun": "vulnerabilities",
-  "earliest": "2026-04-02",
-  "latest": "2026-11-30",
+  "earliest": "2009-12-04",
+  "latest": "2026-12-01",
   "date_field": "published",
   "per_day": [
    {
-    "date": "2026-04-02",
+    "date": "2026-05-18",
+    "count": 4
+   },
+   {
+    "date": "2026-05-19",
+    "count": 1
+   },
+   {
+    "date": "2026-05-20",
+    "count": 4
+   },
+   {
+    "date": "2026-05-22",
+    "count": 13
+   },
+   {
+    "date": "2026-06-01",
+    "count": 3
+   },
+   {
+    "date": "2026-06-02",
+    "count": 1
+   },
+   {
+    "date": "2026-06-09",
+    "count": 1
+   },
+   {
+    "date": "2026-06-29",
+    "count": 1
+   },
+   {
+    "date": "2026-07-13",
+    "count": 1
+   },
+   {
+    "date": "2026-07-15",
+    "count": 1
+   },
+   {
+    "date": "2026-07-17",
+    "count": 1
+   },
+   {
+    "date": "2026-07-21",
+    "count": 1
+   },
+   {
+    "date": "2026-07-30",
+    "count": 2
+   },
+   {
+    "date": "2026-08-05",
+    "count": 1
+   },
+   {
+    "date": "2026-08-11",
+    "count": 1
+   },
+   {
+    "date": "2026-08-13",
+    "count": 1
+   },
+   {
+    "date": "2026-08-21",
+    "count": 1
+   },
+   {
+    "date": "2026-08-24",
+    "count": 1
+   },
+   {
+    "date": "2026-08-25",
+    "count": 2
+   },
+   {
+    "date": "2026-09-02",
+    "count": 3
+   },
+   {
+    "date": "2026-09-03",
+    "count": 1
+   },
+   {
+    "date": "2026-09-08",
+    "count": 1
+   },
+   {
+    "date": "2026-09-09",
+    "count": 1
+   },
+   {
+    "date": "2026-09-14",
+    "count": 1
+   },
+   {
+    "date": "2026-09-15",
+    "count": 2
+   },
+   {
+    "date": "2026-09-21",
+    "count": 1
+   },
+   {
+    "date": "2026-09-22",
     "count": 1
    },
    {
@@ -2767,60 +3359,140 @@
     "count": 1
    },
    {
-    "date": "2026-09-30",
+    "date": "2026-09-29",
     "count": 1
    },
    {
     "date": "2026-10-01",
+    "count": 3
+   },
+   {
+    "date": "2026-10-02",
+    "count": 1
+   },
+   {
+    "date": "2026-10-05",
+    "count": 1
+   },
+   {
+    "date": "2026-10-06",
+    "count": 1
+   },
+   {
+    "date": "2026-10-14",
+    "count": 9
+   },
+   {
+    "date": "2026-10-15",
     "count": 1
    },
    {
     "date": "2026-10-21",
-    "count": 2
+    "count": 4
    },
    {
-    "date": "2026-10-29",
+    "date": "2026-10-30",
+    "count": 3
+   },
+   {
+    "date": "2026-10-31",
+    "count": 1
+   },
+   {
+    "date": "2026-11-03",
+    "count": 1
+   },
+   {
+    "date": "2026-11-05",
+    "count": 1
+   },
+   {
+    "date": "2026-11-06",
+    "count": 1
+   },
+   {
+    "date": "2026-11-09",
+    "count": 14
+   },
+   {
+    "date": "2026-11-10",
+    "count": 1095
+   },
+   {
+    "date": "2026-11-11",
+    "count": 1
+   },
+   {
+    "date": "2026-11-13",
+    "count": 1
+   },
+   {
+    "date": "2026-11-16",
+    "count": 3
+   },
+   {
+    "date": "2026-11-17",
     "count": 1
    },
    {
     "date": "2026-11-18",
-    "count": 1
+    "count": 4
    },
    {
     "date": "2026-11-19",
-    "count": 3
-   },
-   {
-    "date": "2026-11-25",
-    "count": 2
-   },
-   {
-    "date": "2026-11-26",
     "count": 1
    },
    {
+    "date": "2026-11-20",
+    "count": 1
+   },
+   {
+    "date": "2026-11-23",
+    "count": 19
+   },
+   {
+    "date": "2026-11-24",
+    "count": 90
+   },
+   {
+    "date": "2026-11-25",
+    "count": 116
+   },
+   {
+    "date": "2026-11-26",
+    "count": 100
+   },
+   {
     "date": "2026-11-27",
-    "count": 2
+    "count": 87
+   },
+   {
+    "date": "2026-11-28",
+    "count": 49
    },
    {
     "date": "2026-11-29",
-    "count": 126
+    "count": 88
    },
    {
     "date": "2026-11-30",
-    "count": 30
+    "count": 566
+   },
+   {
+    "date": "2026-12-01",
+    "count": 67
    }
   ],
   "from": "data/euvd/latest.json list \"vulnerabilities\"",
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 13 of 15 reads over 11 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 15 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 13,
-  "runs_kept": 15,
-  "days_covered": 11.3,
-  "changes_per_day": 1.2
+  "line": "The data changed on 14 of 16 reads over 12 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 16 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 14,
+  "runs_kept": 16,
+  "days_covered": 12.3,
+  "changes_per_day": 1.1
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

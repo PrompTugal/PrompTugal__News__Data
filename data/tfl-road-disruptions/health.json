@@ -1,14 +1,14 @@
 {
  "source": "tfl-road-disruptions",
  "title": "London road disruptions (TfL)",
- "generated_utc": "2026-12-01T07:13:37Z",
+ "generated_utc": "2026-12-01T07:23:02Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "daily",
   "really": "once a day (07:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-30T07:11:34Z",
+  "at": "2026-12-01T07:22:46Z",
   "ok": 1,
   "failed": 0,
   "requests": [
@@ -17,7 +17,7 @@
     "url": "https://api.tfl.gov.uk/Road/all/Disruption",
     "status": 200,
     "meaning": "read",
-    "bytes": 205910,
+    "bytes": 204907,
     "changed": true
    }
   ]
@@ -25,6 +25,28 @@
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T07:22:46Z",
+   "ok": 1,
+   "failed": 0,
+   "requests": 1,
+   "changed_requests": [
+    "disruptions"
+   ],
+   "requests_detail": [
+    {
+     "name": "disruptions",
+     "status": 200,
+     "bytes": 204907,
+     "sha256_prefix": "79e1f7c7403cb628",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-30T07:11:34Z",
    "ok": 1,
@@ -158,10 +180,10 @@
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 67447,
-  "files_in_vault_working_copy": 7,
-  "bytes_in_vault_working_copy": 1358860,
-  "dated_copies_in_vault": 5,
+  "bytes_in_git_data": 76299,
+  "files_in_vault_working_copy": 8,
+  "bytes_in_vault_working_copy": 1562764,
+  "dated_copies_in_vault": 6,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/tfl-road-disruptions/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/tfl-road-disruptions/reads.json",
@@ -172,19 +194,19 @@
   "note": "collect/lib.mjs says vaults/ is meant to stay out of git, but 0 files of this source are tracked in git today (earlier commits); the sgit vault holds the full history. Dinis has not yet ruled on the vaults/ question."
  },
  "held": {
-  "items": 85,
+  "items": 99,
   "noun": "road disruptions",
-  "earliest": "2026-11-29",
-  "latest": "2026-11-30",
+  "earliest": "2026-11-30",
+  "latest": "2026-12-01",
   "date_field": "updated",
   "per_day": [
    {
-    "date": "2026-11-29",
-    "count": 59
+    "date": "2026-11-30",
+    "count": 9
    },
    {
-    "date": "2026-11-30",
-    "count": 26
+    "date": "2026-12-01",
+    "count": 90
    }
   ],
   "from": "data/tfl-road-disruptions/latest.json list \"disruptions\"",

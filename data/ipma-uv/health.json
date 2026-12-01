@@ -1,14 +1,14 @@
 {
  "source": "ipma-uv",
  "title": "IPMA UV index",
- "generated_utc": "2026-12-01T07:13:37Z",
+ "generated_utc": "2026-12-01T07:23:02Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-30T07:10:40Z",
+  "at": "2026-12-01T07:21:45Z",
   "ok": 2,
   "failed": 0,
   "requests": [
@@ -39,7 +39,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 97 runs kept"
+   "failed_in": "1 of 98 runs kept"
   },
   {
    "request": "uv",
@@ -48,10 +48,39 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 97 runs kept"
+   "failed_in": "1 of 98 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-01T07:21:45Z",
+   "ok": 2,
+   "failed": 0,
+   "requests": 2,
+   "changed_requests": [
+    "uv"
+   ],
+   "requests_detail": [
+    {
+     "name": "distrits-islands",
+     "status": 200,
+     "bytes": 10071,
+     "sha256_prefix": "fe67afbdef8527b7",
+     "changed": false
+    },
+    {
+     "name": "uv",
+     "status": 200,
+     "bytes": 16080,
+     "sha256_prefix": "2545884c15b5119d",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-30T07:10:40Z",
    "ok": 2,
@@ -590,41 +619,14 @@
    "commit": "6179c7e",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/6179c7e3c43fc3591e1601011d223221e5597d92",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/1460f87...6179c7e"
-  },
-  {
-   "at": "2026-11-19T10:09:25Z",
-   "ok": 2,
-   "failed": 0,
-   "requests": 2,
-   "changed_requests": [],
-   "requests_detail": [
-    {
-     "name": "distrits-islands",
-     "status": 200,
-     "bytes": 10071,
-     "sha256_prefix": "fe67afbdef8527b7",
-     "changed": false
-    },
-    {
-     "name": "uv",
-     "status": 200,
-     "bytes": 16080,
-     "sha256_prefix": "294068aa9c31ff21",
-     "changed": false
-    }
-   ],
-   "failed_requests": [],
-   "commit": "1460f87",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/1460f87e59532acd781b90ca10f34d7f5f1f6e79",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/2f43933...1460f87"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 97598,
-  "files_in_vault_working_copy": 12,
-  "bytes_in_vault_working_copy": 187860,
-  "dated_copies_in_vault": 9,
+  "bytes_in_git_data": 98208,
+  "files_in_vault_working_copy": 13,
+  "bytes_in_vault_working_copy": 203940,
+  "dated_copies_in_vault": 10,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-uv/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-uv/reads.json",
@@ -645,11 +647,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 16 of 97 reads over 12 days, about 1.3 times a day: twice a day is more than needed, once a day would lose little.",
-  "basis": "suggestion derived from 97 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 16,
-  "runs_kept": 97,
-  "days_covered": 12.5,
+  "line": "The data changed on 17 of 98 reads over 13 days, about 1.3 times a day: twice a day is more than needed, once a day would lose little.",
+  "basis": "suggestion derived from 98 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 17,
+  "runs_kept": 98,
+  "days_covered": 13.5,
   "changes_per_day": 1.3
  },
  "schedule_times": {

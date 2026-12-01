@@ -1,14 +1,14 @@
 {
  "source": "tfl-status",
  "title": "London line status (TfL)",
- "generated_utc": "2026-12-01T07:13:37Z",
+ "generated_utc": "2026-12-01T07:23:02Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "daily",
   "really": "once a day (07:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-30T07:11:37Z",
+  "at": "2026-12-01T07:22:48Z",
   "ok": 1,
   "failed": 0,
   "requests": [
@@ -17,7 +17,7 @@
     "url": "https://api.tfl.gov.uk/Line/Mode/tube,overground,elizabeth-line,dlr,tram/Status",
     "status": 200,
     "meaning": "read",
-    "bytes": 17243,
+    "bytes": 18120,
     "changed": true
    }
   ]
@@ -25,6 +25,28 @@
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T07:22:48Z",
+   "ok": 1,
+   "failed": 0,
+   "requests": 1,
+   "changed_requests": [
+    "status"
+   ],
+   "requests_detail": [
+    {
+     "name": "status",
+     "status": 200,
+     "bytes": 18120,
+     "sha256_prefix": "2ff47049f0b3a08b",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-30T07:11:37Z",
    "ok": 1,
@@ -158,10 +180,10 @@
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 14869,
-  "files_in_vault_working_copy": 7,
-  "bytes_in_vault_working_copy": 144739,
-  "dated_copies_in_vault": 5,
+  "bytes_in_git_data": 15533,
+  "files_in_vault_working_copy": 8,
+  "bytes_in_vault_working_copy": 163736,
+  "dated_copies_in_vault": 6,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/tfl-status/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/tfl-status/reads.json",

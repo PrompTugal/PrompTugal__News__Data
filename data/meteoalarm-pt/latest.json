@@ -1,11 +1,11 @@
 {
  "source": "meteoalarm-pt",
  "title": "MeteoAlarm CAP feed for Portugal",
- "read_at": "2026-11-30T07:10:45Z",
+ "read_at": "2026-12-01T07:21:50Z",
  "provenance": {
   "source": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-portugal",
   "page": "https://www.meteoalarm.org/en/live/region/PT",
-  "read_at": "2026-11-30T07:10:45Z",
+  "read_at": "2026-12-01T07:21:50Z",
   "by": "sources/meteoalarm-pt/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "MeteoAlarm: re-users must name the national service (IPMA), keep the time of issue, link www.meteoalarm.org and publish MeteoAlarm's disclaimer. latest.json carries all four."
  },
@@ -15,28 +15,19 @@
   "meteoalarm": "https://www.meteoalarm.org/",
   "disclaimer": "Time delays between this website and the www.meteoalarm.org website are possible. For the most up-to-date awareness information as published by the participating National Meteorological and Hydrological Services, please refer to www.meteoalarm.org."
  },
- "sha256_prefix": "f0c231ec4a9b6492",
- "bytes": 3430,
+ "sha256_prefix": "89af95ae44570396",
+ "bytes": 6900,
  "counts": {
-  "messages": 2,
-  "not_expired": 2
+  "messages": 4,
+  "not_expired": 4
  },
  "changes": {
-  "since": "2026-11-29T18:12:22Z",
+  "since": "2026-11-30T07:10:45Z",
   "appeared": [
-   "2.49.0.0.620.0.PT.261129191435.AZ-10-673",
-   "2.49.0.0.620.0.PT.261129191435.AZ-10-674"
+   "2.49.0.0.620.0.PT.261201000117.PO-04-75",
+   "2.49.0.0.620.0.PT.261201000117.PO-04-76"
   ],
-  "left": [
-   "2.49.0.0.620.0.PT.261124072303.PO-07-4645",
-   "2.49.0.0.620.0.PT.261124072303.PO-07-4646",
-   "2.49.0.0.620.0.PT.261124072303.PO-07-4647",
-   "2.49.0.0.620.0.PT.261124072303.PO-07-4648",
-   "2.49.0.0.620.0.PT.261124072303.PO-07-4649",
-   "2.49.0.0.620.0.PT.261124072303.PO-07-4650",
-   "2.49.0.0.620.0.PT.261124111858.PO-02-836",
-   "2.49.0.0.620.0.PT.261124111858.PO-02-837"
-  ]
+  "left": []
  },
  "messages": [
   {
@@ -78,6 +69,56 @@
    "text": "Precipitation sometimes HEAVY.",
    "sender": "Instituto Português do Mar e da Atmosfera",
    "h": "c77c9441358fae32"
+  },
+  {
+   "id": "2.49.0.0.620.0.PT.261201000117.PO-04-75",
+   "sent_utc": "2026-12-01T00:01:17Z",
+   "msg_type": "Update",
+   "replaces": [
+    {
+     "id": "2.49.0.0.620.0.PT.261130194139.PO-04-73",
+     "sent_utc": "2026-11-30T19:41:39Z"
+    }
+   ],
+   "area": "Bragança",
+   "emma": "PT008",
+   "level": "yellow",
+   "hazard": "Fog",
+   "event": "Yellow Fog Warning",
+   "event_national": "Aviso Amarelo Nevoeiro",
+   "onset_utc": "2026-12-01T00:02:00Z",
+   "expires_utc": "2026-12-04T00:00:00Z",
+   "severity": "Moderate",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "text": "Persistence greater than 48 hours.",
+   "sender": "Instituto Português do Mar e da Atmosfera",
+   "h": "5b838240b7fab1d3"
+  },
+  {
+   "id": "2.49.0.0.620.0.PT.261201000117.PO-04-76",
+   "sent_utc": "2026-12-01T00:01:17Z",
+   "msg_type": "Update",
+   "replaces": [
+    {
+     "id": "2.49.0.0.620.0.PT.261130194139.PO-04-74",
+     "sent_utc": "2026-11-30T19:41:39Z"
+    }
+   ],
+   "area": "Guarda",
+   "emma": "PT012",
+   "level": "yellow",
+   "hazard": "Fog",
+   "event": "Yellow Fog Warning",
+   "event_national": "Aviso Amarelo Nevoeiro",
+   "onset_utc": "2026-12-01T00:02:00Z",
+   "expires_utc": "2026-12-04T00:00:00Z",
+   "severity": "Moderate",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "text": "Persistence greater than 48 hours.",
+   "sender": "Instituto Português do Mar e da Atmosfera",
+   "h": "66c380a2d8d0f67c"
   }
  ]
 }
