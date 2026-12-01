@@ -10,6 +10,7 @@
 const DAY = 86400000, WINDOW_DAYS = 60
 import path from 'node:path'
 import { ROOT, readJson } from '../../collect/lib.mjs'
+const HOLD_AGENDALX = true   // set to false only when cl-6.rights rules yes
 const AGENDALX = 'https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50'
 const LAGOS = 'https://www.cm-lagos.pt/municipio/eventos'
 const FIGURAS = 'https://teatrodasfiguras.pt/agenda'
@@ -40,6 +41,9 @@ const raw = (run, r, ext) => { r.ext = ext }
 const inWindow = (start, end, today, horizon) => (end || start) >= today && start <= horizon
 
 async function agendalx(run, today, horizon, gaps) {
+    // HELD 1 Dec 2026 (cl-6.conductor's word, rights has not ruled on agendalx.pt's Content-Signal: search=yes, ai-train=no, use=reference):
+    // not read until cl-6.rights says yes. Its last good events are kept stale for up to 48 hours by the rule below; nothing is deleted.
+    if (HOLD_AGENDALX) { gaps.push({ host: 'www.agendalx.pt', why: 'held pending rights, Content-Signal (conductor, 1 Dec 2026); not read this run.', read_at: run.started }); return [] }
     const g = await allowed(run, 'agendalx-robots', 'https://www.agendalx.pt', '/wp-json/agendalx/v1/events')
     if (!g.ok) { gaps.push({ host: 'www.agendalx.pt', why: g.note, read_at: run.started }); return [] }
     const out = []; let seen = 0
