@@ -1,14 +1,14 @@
 {
  "source": "cams",
  "title": "Public live cameras: where they are and whether they are up",
- "generated_utc": "2026-12-01T07:23:02Z",
+ "generated_utc": "2026-12-01T18:14:09Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:04:01Z",
+  "at": "2026-12-01T18:04:31Z",
   "ok": 2,
   "failed": 0,
   "requests": [
@@ -39,10 +39,39 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 57 runs kept"
+   "failed_in": "1 of 58 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-01T18:04:31Z",
+   "ok": 2,
+   "failed": 0,
+   "requests": 2,
+   "changed_requests": [
+    "page-lisboa-tejo-live-cacilhas"
+   ],
+   "requests_detail": [
+    {
+     "name": "page-lisboa-tejo-live-cacilhas",
+     "status": 200,
+     "bytes": 181617,
+     "sha256_prefix": "6a89a96fed966743",
+     "changed": true
+    },
+    {
+     "name": "page-portimao-praia-da-rocha-ondas",
+     "status": 200,
+     "bytes": 2745,
+     "sha256_prefix": "3710253342d218f4",
+     "changed": false
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:04:01Z",
    "ok": 2,
@@ -591,40 +620,11 @@
    "commit": "48b39e4",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/48b39e465b9430649d5f464bda4decabd928642f",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/4a4d130...48b39e4"
-  },
-  {
-   "at": "2026-11-19T13:04:12Z",
-   "ok": 2,
-   "failed": 0,
-   "requests": 2,
-   "changed_requests": [
-    "page-lisboa-tejo-live-cacilhas"
-   ],
-   "requests_detail": [
-    {
-     "name": "page-lisboa-tejo-live-cacilhas",
-     "status": 200,
-     "bytes": 181620,
-     "sha256_prefix": "ba12544fda347e0f",
-     "changed": true
-    },
-    {
-     "name": "page-portimao-praia-da-rocha-ondas",
-     "status": 200,
-     "bytes": 2745,
-     "sha256_prefix": "3710253342d218f4",
-     "changed": false
-    }
-   ],
-   "failed_requests": [],
-   "commit": "4a4d130",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/4a4d13005725f1c24d6cd12ebee2d66ee2f2df91",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/379aae6...4a4d130"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 115492,
+  "bytes_in_git_data": 116306,
   "files_in_vault_working_copy": 0,
   "bytes_in_vault_working_copy": 0,
   "dated_copies_in_vault": 0,
@@ -653,12 +653,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 54 of 58 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 58 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 54,
-  "runs_kept": 58,
-  "days_covered": 12.5,
-  "changes_per_day": 4.3
+  "line": "The data changed on 55 of 59 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 59 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 55,
+  "runs_kept": 59,
+  "days_covered": 13.0,
+  "changes_per_day": 4.2
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

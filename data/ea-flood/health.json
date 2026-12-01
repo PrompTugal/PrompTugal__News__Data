@@ -1,14 +1,14 @@
 {
  "source": "ea-flood",
  "title": "London flood warnings and Thames levels (Environment Agency)",
- "generated_utc": "2026-12-01T07:23:02Z",
+ "generated_utc": "2026-12-01T18:14:09Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:04:28Z",
+  "at": "2026-12-01T18:07:29Z",
   "ok": 23,
   "failed": 0,
   "requests": [
@@ -17,7 +17,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/floods?lat=51.5074&long=-0.1278&dist=30",
     "status": 200,
     "meaning": "read",
-    "bytes": 2555,
+    "bytes": 2619,
     "changed": true
    },
    {
@@ -65,7 +65,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0009/readings?latest",
     "status": 200,
     "meaning": "read",
-    "bytes": 1119,
+    "bytes": 1120,
     "changed": true
    },
    {
@@ -97,7 +97,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/3401TH/readings?latest",
     "status": 200,
     "meaning": "read",
-    "bytes": 1444,
+    "bytes": 1445,
     "changed": true
    },
    {
@@ -105,7 +105,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/3404TH/readings?latest",
     "status": 200,
     "meaning": "read",
-    "bytes": 1118,
+    "bytes": 1119,
     "changed": true
    },
    {
@@ -121,7 +121,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/246424TP/readings?since=2026-11-30T00:00:00Z&_limit=500",
     "status": 200,
     "meaning": "read",
-    "bytes": 45249,
+    "bytes": 61089,
     "changed": true
    },
    {
@@ -130,14 +130,14 @@
     "status": 200,
     "meaning": "read",
     "bytes": 971,
-    "changed": true
+    "changed": false
    },
    {
     "name": "rain-245176TP",
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/245176TP/readings?since=2026-11-30T00:00:00Z&_limit=500",
     "status": 200,
     "meaning": "read",
-    "bytes": 45249,
+    "bytes": 61089,
     "changed": true
    },
    {
@@ -146,14 +146,14 @@
     "status": 200,
     "meaning": "read",
     "bytes": 971,
-    "changed": true
+    "changed": false
    },
    {
     "name": "rain-288092TP",
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/288092TP/readings?since=2026-11-30T00:00:00Z&_limit=500",
     "status": 200,
     "meaning": "read",
-    "bytes": 45297,
+    "bytes": 61165,
     "changed": true
    },
    {
@@ -161,7 +161,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/287946TP/readings?since=2026-11-30T00:00:00Z&_limit=500",
     "status": 200,
     "meaning": "read",
-    "bytes": 45298,
+    "bytes": 61162,
     "changed": true
    },
    {
@@ -170,14 +170,14 @@
     "status": 200,
     "meaning": "read",
     "bytes": 971,
-    "changed": true
+    "changed": false
    },
    {
     "name": "rain-380002TP",
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/380002TP/readings?since=2026-11-30T00:00:00Z&_limit=500",
     "status": 200,
     "meaning": "read",
-    "bytes": 45249,
+    "bytes": 61089,
     "changed": true
    },
    {
@@ -185,7 +185,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/239374TP/readings?since=2026-11-30T00:00:00Z&_limit=500",
     "status": 200,
     "meaning": "read",
-    "bytes": 44889,
+    "bytes": 60729,
     "changed": true
    },
    {
@@ -193,7 +193,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/287864TP/readings?since=2026-11-30T00:00:00Z&_limit=500",
     "status": 200,
     "meaning": "read",
-    "bytes": 45297,
+    "bytes": 61162,
     "changed": true
    }
   ]
@@ -201,6 +201,198 @@
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T18:07:29Z",
+   "ok": 23,
+   "failed": 0,
+   "requests": 23,
+   "changed_requests": [
+    "floods",
+    "readings-0001",
+    "readings-0003",
+    "readings-0006",
+    "readings-0007",
+    "readings-0009",
+    "readings-3104TH",
+    "readings-3400TH",
+    "readings-3401TH",
+    "readings-3404TH",
+    "rain-246424TP",
+    "rain-245176TP",
+    "rain-288092TP",
+    "rain-287946TP",
+    "rain-380002TP",
+    "rain-239374TP",
+    "rain-287864TP"
+   ],
+   "requests_detail": [
+    {
+     "name": "floods",
+     "status": 200,
+     "bytes": 2619,
+     "sha256_prefix": "799b8d9583256d4f",
+     "changed": true
+    },
+    {
+     "name": "stations",
+     "status": 200,
+     "bytes": 99748,
+     "sha256_prefix": "5fce9b4bcac33fd5",
+     "changed": false
+    },
+    {
+     "name": "readings-0001",
+     "status": 200,
+     "bytes": 1119,
+     "sha256_prefix": "98f3ed1bc5eba9cf",
+     "changed": true
+    },
+    {
+     "name": "readings-0003",
+     "status": 200,
+     "bytes": 1119,
+     "sha256_prefix": "3fb547e752ca7a70",
+     "changed": true
+    },
+    {
+     "name": "readings-0006",
+     "status": 200,
+     "bytes": 1119,
+     "sha256_prefix": "ba5b1c7a76d97319",
+     "changed": true
+    },
+    {
+     "name": "readings-0007",
+     "status": 200,
+     "bytes": 1119,
+     "sha256_prefix": "667a6027de18c661",
+     "changed": true
+    },
+    {
+     "name": "readings-0009",
+     "status": 200,
+     "bytes": 1120,
+     "sha256_prefix": "66571bc00d4ceae8",
+     "changed": true
+    },
+    {
+     "name": "readings-0010",
+     "status": 200,
+     "bytes": 795,
+     "sha256_prefix": "d8f0dfc44f264c31",
+     "changed": false
+    },
+    {
+     "name": "readings-3104TH",
+     "status": 200,
+     "bytes": 1119,
+     "sha256_prefix": "ed18ec35faacef05",
+     "changed": true
+    },
+    {
+     "name": "readings-3400TH",
+     "status": 200,
+     "bytes": 1435,
+     "sha256_prefix": "e06b932236300f7d",
+     "changed": true
+    },
+    {
+     "name": "readings-3401TH",
+     "status": 200,
+     "bytes": 1445,
+     "sha256_prefix": "8d6170f8c7e41e5a",
+     "changed": true
+    },
+    {
+     "name": "readings-3404TH",
+     "status": 200,
+     "bytes": 1119,
+     "sha256_prefix": "451b4a660300d2b0",
+     "changed": true
+    },
+    {
+     "name": "rain-stations",
+     "status": 200,
+     "bytes": 10264,
+     "sha256_prefix": "53899def93f61725",
+     "changed": false
+    },
+    {
+     "name": "rain-246424TP",
+     "status": 200,
+     "bytes": 61089,
+     "sha256_prefix": "9b8c354315f21c18",
+     "changed": true
+    },
+    {
+     "name": "rain-289102TP",
+     "status": 200,
+     "bytes": 971,
+     "sha256_prefix": "2b089098df8f33b9",
+     "changed": false
+    },
+    {
+     "name": "rain-245176TP",
+     "status": 200,
+     "bytes": 61089,
+     "sha256_prefix": "d2f97d881de92a6f",
+     "changed": true
+    },
+    {
+     "name": "rain-287283TP",
+     "status": 200,
+     "bytes": 971,
+     "sha256_prefix": "09455022e86d4cde",
+     "changed": false
+    },
+    {
+     "name": "rain-288092TP",
+     "status": 200,
+     "bytes": 61165,
+     "sha256_prefix": "3a23eb00bc8e145b",
+     "changed": true
+    },
+    {
+     "name": "rain-287946TP",
+     "status": 200,
+     "bytes": 61162,
+     "sha256_prefix": "6578d7755f2211fe",
+     "changed": true
+    },
+    {
+     "name": "rain-246847TP",
+     "status": 200,
+     "bytes": 971,
+     "sha256_prefix": "ddecbe38eaa600f3",
+     "changed": false
+    },
+    {
+     "name": "rain-380002TP",
+     "status": 200,
+     "bytes": 61089,
+     "sha256_prefix": "c8af410045db4037",
+     "changed": true
+    },
+    {
+     "name": "rain-239374TP",
+     "status": 200,
+     "bytes": 60729,
+     "sha256_prefix": "085022e1125b913e",
+     "changed": true
+    },
+    {
+     "name": "rain-287864TP",
+     "status": 200,
+     "bytes": 61162,
+     "sha256_prefix": "9bfaca70c12cb6ab",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:04:28Z",
    "ok": 23,
@@ -3860,205 +4052,14 @@
    "commit": "379aae6",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/379aae67e159f2afe46678e771171e631f923e70",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/6179c7e...379aae6"
-  },
-  {
-   "at": "2026-11-19T11:04:52Z",
-   "ok": 23,
-   "failed": 0,
-   "requests": 23,
-   "changed_requests": [
-    "readings-0001",
-    "readings-0003",
-    "readings-0006",
-    "readings-0007",
-    "readings-0009",
-    "readings-3104TH",
-    "readings-3400TH",
-    "readings-3401TH",
-    "readings-3404TH",
-    "rain-246424TP",
-    "rain-245176TP",
-    "rain-288092TP",
-    "rain-287946TP",
-    "rain-380002TP",
-    "rain-239374TP",
-    "rain-287864TP"
-   ],
-   "requests_detail": [
-    {
-     "name": "floods",
-     "status": 200,
-     "bytes": 4039,
-     "sha256_prefix": "d7ad0d958891ad3b",
-     "changed": false
-    },
-    {
-     "name": "stations",
-     "status": 200,
-     "bytes": 99473,
-     "sha256_prefix": "ba307996b6eb224f",
-     "changed": false
-    },
-    {
-     "name": "readings-0001",
-     "status": 200,
-     "bytes": 1119,
-     "sha256_prefix": "ec2e0e5ce1c3a424",
-     "changed": true
-    },
-    {
-     "name": "readings-0003",
-     "status": 200,
-     "bytes": 1119,
-     "sha256_prefix": "c14b353f00d660d0",
-     "changed": true
-    },
-    {
-     "name": "readings-0006",
-     "status": 200,
-     "bytes": 1119,
-     "sha256_prefix": "d3ade10ef0578212",
-     "changed": true
-    },
-    {
-     "name": "readings-0007",
-     "status": 200,
-     "bytes": 1119,
-     "sha256_prefix": "27e13c76efa3779c",
-     "changed": true
-    },
-    {
-     "name": "readings-0009",
-     "status": 200,
-     "bytes": 1119,
-     "sha256_prefix": "afaf744e4fd7d36e",
-     "changed": true
-    },
-    {
-     "name": "readings-0010",
-     "status": 200,
-     "bytes": 795,
-     "sha256_prefix": "d8f0dfc44f264c31",
-     "changed": false
-    },
-    {
-     "name": "readings-3104TH",
-     "status": 200,
-     "bytes": 1119,
-     "sha256_prefix": "06f812623bb008ae",
-     "changed": true
-    },
-    {
-     "name": "readings-3400TH",
-     "status": 200,
-     "bytes": 1436,
-     "sha256_prefix": "ab2b91855f8d3bf8",
-     "changed": true
-    },
-    {
-     "name": "readings-3401TH",
-     "status": 200,
-     "bytes": 1445,
-     "sha256_prefix": "69440cd7c5ade6f7",
-     "changed": true
-    },
-    {
-     "name": "readings-3404TH",
-     "status": 200,
-     "bytes": 1119,
-     "sha256_prefix": "a6cbd5bb99ab1400",
-     "changed": true
-    },
-    {
-     "name": "rain-stations",
-     "status": 200,
-     "bytes": 10264,
-     "sha256_prefix": "53899def93f61725",
-     "changed": false
-    },
-    {
-     "name": "rain-246424TP",
-     "status": 200,
-     "bytes": 49569,
-     "sha256_prefix": "a9043f090f85ecdb",
-     "changed": true
-    },
-    {
-     "name": "rain-289102TP",
-     "status": 200,
-     "bytes": 971,
-     "sha256_prefix": "8d1ba650af1f41e6",
-     "changed": false
-    },
-    {
-     "name": "rain-245176TP",
-     "status": 200,
-     "bytes": 50289,
-     "sha256_prefix": "cde9a77b986fcd79",
-     "changed": true
-    },
-    {
-     "name": "rain-287283TP",
-     "status": 200,
-     "bytes": 971,
-     "sha256_prefix": "8a64a79cbccd3d8d",
-     "changed": false
-    },
-    {
-     "name": "rain-288092TP",
-     "status": 200,
-     "bytes": 50676,
-     "sha256_prefix": "8b41de61f8c892da",
-     "changed": true
-    },
-    {
-     "name": "rain-287946TP",
-     "status": 200,
-     "bytes": 50668,
-     "sha256_prefix": "34b3698e44cf395a",
-     "changed": true
-    },
-    {
-     "name": "rain-246847TP",
-     "status": 200,
-     "bytes": 971,
-     "sha256_prefix": "9fd19e86139afa03",
-     "changed": false
-    },
-    {
-     "name": "rain-380002TP",
-     "status": 200,
-     "bytes": 49929,
-     "sha256_prefix": "9b5493fbb76eee4c",
-     "changed": true
-    },
-    {
-     "name": "rain-239374TP",
-     "status": 200,
-     "bytes": 49569,
-     "sha256_prefix": "fcc3e71de3bdb1e0",
-     "changed": true
-    },
-    {
-     "name": "rain-287864TP",
-     "status": 200,
-     "bytes": 50669,
-     "sha256_prefix": "0bb1cfa3c0beb303",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "6179c7e",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/6179c7e3c43fc3591e1601011d223221e5597d92",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/1460f87...6179c7e"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 403371,
-  "files_in_vault_working_copy": 206,
-  "bytes_in_vault_working_copy": 4487461,
-  "dated_copies_in_vault": 182,
+  "bytes_in_git_data": 414513,
+  "files_in_vault_working_copy": 223,
+  "bytes_in_vault_working_copy": 5039306,
+  "dated_copies_in_vault": 199,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ea-flood/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ea-flood/reads.json",
@@ -4079,12 +4080,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 38 of 42 reads over 12 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 42 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 38,
-  "runs_kept": 42,
-  "days_covered": 12.4,
-  "changes_per_day": 3.1
+  "line": "The data changed on 39 of 43 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 43 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 39,
+  "runs_kept": 43,
+  "days_covered": 12.8,
+  "changes_per_day": 3.0
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

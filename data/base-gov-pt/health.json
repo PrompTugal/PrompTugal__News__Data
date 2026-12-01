@@ -1,14 +1,14 @@
 {
  "source": "base-gov-pt",
  "title": "Public contracts (Portal BASE)",
- "generated_utc": "2026-12-01T07:23:01Z",
+ "generated_utc": "2026-12-01T18:14:09Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:03:58Z",
+  "at": "2026-12-01T18:04:11Z",
   "ok": 1,
   "failed": 0,
   "requests": [
@@ -17,7 +17,7 @@
     "url": "https://dados.gov.pt/api/1/datasets/66d72d488ca4b7cb2de28712/",
     "status": 200,
     "meaning": "read",
-    "bytes": 45913,
+    "bytes": 45753,
     "changed": true
    }
   ]
@@ -25,6 +25,28 @@
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T18:04:11Z",
+   "ok": 1,
+   "failed": 0,
+   "requests": 1,
+   "changed_requests": [
+    "dataset"
+   ],
+   "requests_detail": [
+    {
+     "name": "dataset",
+     "status": 200,
+     "bytes": 45753,
+     "sha256_prefix": "b8a294dc83891508",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:03:58Z",
    "ok": 1,
@@ -452,33 +474,11 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T23:21:02Z",
-   "ok": 1,
-   "failed": 0,
-   "requests": 1,
-   "changed_requests": [
-    "dataset"
-   ],
-   "requests_detail": [
-    {
-     "name": "dataset",
-     "status": 200,
-     "bytes": 45931,
-     "sha256_prefix": "fa4799b3c18a8e50",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 1947230,
+  "bytes_in_git_data": 1947789,
   "files_in_vault_working_copy": 0,
   "bytes_in_vault_working_copy": 0,
   "dated_copies_in_vault": 0,
@@ -502,12 +502,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 31 of 46 reads over 13 days, about 2.5 times a day: twice a day fits.",
-  "basis": "suggestion derived from 46 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 31,
-  "runs_kept": 46,
-  "days_covered": 12.6,
-  "changes_per_day": 2.5
+  "line": "The data changed on 32 of 47 reads over 13 days, about 2.4 times a day: twice a day fits.",
+  "basis": "suggestion derived from 47 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 32,
+  "runs_kept": 47,
+  "days_covered": 13.1,
+  "changes_per_day": 2.4
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

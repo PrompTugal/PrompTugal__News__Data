@@ -1,14 +1,14 @@
 {
  "source": "tfl-jamcams",
  "title": "London traffic cameras (TfL JamCams)",
- "generated_utc": "2026-12-01T07:23:02Z",
+ "generated_utc": "2026-12-01T18:14:10Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:22:45Z",
+  "at": "2026-12-01T18:04:01Z",
   "ok": 1,
   "failed": 0,
   "requests": [
@@ -17,7 +17,7 @@
     "url": "https://api.tfl.gov.uk/Place/Type/JamCam",
     "status": 200,
     "meaning": "read",
-    "bytes": 1143742,
+    "bytes": 1145601,
     "changed": true
    }
   ]
@@ -25,6 +25,28 @@
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T18:04:01Z",
+   "ok": 1,
+   "failed": 0,
+   "requests": 1,
+   "changed_requests": [
+    "jamcams"
+   ],
+   "requests_detail": [
+    {
+     "name": "jamcams",
+     "status": 200,
+     "bytes": 1145601,
+     "sha256_prefix": "2be176d057986715",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:22:45Z",
    "ok": 1,
@@ -43,9 +65,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "a258a1a",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/a258a1a8d6fed77546c94016985f49567be2c707",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23f1e55...a258a1a"
   },
   {
    "at": "2026-11-30T07:11:33Z",
@@ -418,36 +440,14 @@
    "commit": "379aae6",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/379aae67e159f2afe46678e771171e631f923e70",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/6179c7e...379aae6"
-  },
-  {
-   "at": "2026-11-19T11:10:41Z",
-   "ok": 1,
-   "failed": 0,
-   "requests": 1,
-   "changed_requests": [
-    "jamcams"
-   ],
-   "requests_detail": [
-    {
-     "name": "jamcams",
-     "status": 200,
-     "bytes": 1146502,
-     "sha256_prefix": "2f63e6779bdbd686",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "6179c7e",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/6179c7e3c43fc3591e1601011d223221e5597d92",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/1460f87...6179c7e"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 502540,
-  "files_in_vault_working_copy": 8,
-  "bytes_in_vault_working_copy": 8013568,
-  "dated_copies_in_vault": 6,
+  "bytes_in_git_data": 507263,
+  "files_in_vault_working_copy": 9,
+  "bytes_in_vault_working_copy": 9161028,
+  "dated_copies_in_vault": 7,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/tfl-jamcams/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/tfl-jamcams/reads.json",
@@ -460,65 +460,29 @@
  "held": {
   "items": 888,
   "noun": "traffic cameras",
-  "earliest": "2026-11-20",
-  "latest": "2026-11-30",
+  "earliest": "2026-11-30",
+  "latest": "2026-12-01",
   "date_field": "modified",
   "per_day": [
    {
-    "date": "2026-11-20",
-    "count": 315
-   },
-   {
-    "date": "2026-11-21",
-    "count": 29
-   },
-   {
-    "date": "2026-11-22",
-    "count": 9
-   },
-   {
-    "date": "2026-11-23",
-    "count": 34
-   },
-   {
-    "date": "2026-11-24",
-    "count": 32
-   },
-   {
-    "date": "2026-11-25",
-    "count": 42
-   },
-   {
-    "date": "2026-11-26",
-    "count": 47
-   },
-   {
-    "date": "2026-11-27",
-    "count": 77
-   },
-   {
-    "date": "2026-11-28",
-    "count": 71
-   },
-   {
-    "date": "2026-11-29",
-    "count": 96
-   },
-   {
     "date": "2026-11-30",
-    "count": 136
+    "count": 730
+   },
+   {
+    "date": "2026-12-01",
+    "count": 158
    }
   ],
   "from": "data/tfl-jamcams/latest.json list \"cameras\"",
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 8 of 44 reads over 12 days, about 0.6 times a day: twice a day is more than needed, once a day would lose little.",
-  "basis": "suggestion derived from 44 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 8,
-  "runs_kept": 44,
-  "days_covered": 12.4,
-  "changes_per_day": 0.6
+  "line": "The data changed on 9 of 45 reads over 13 days, about 0.7 times a day: twice a day is more than needed, once a day would lose little.",
+  "basis": "suggestion derived from 45 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 9,
+  "runs_kept": 45,
+  "days_covered": 12.8,
+  "changes_per_day": 0.7
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

@@ -1,29 +1,28 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "generated_utc": "2026-12-01T07:23:01Z",
+ "generated_utc": "2026-12-01T18:14:09Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:03:57Z",
-  "ok": 1,
-  "failed": 0,
+  "at": "2026-12-01T18:03:58Z",
+  "ok": 0,
+  "failed": 1,
   "requests": [
    {
     "name": "point-lpfr",
     "url": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 1469,
+    "status": 429,
+    "meaning": "refused (rate limited)",
+    "bytes": 0,
     "changed": true
    }
   ]
  },
- "problems": [],
- "earlier_failures": [
+ "problems": [
   {
    "request": "point-lpfr",
    "url": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
@@ -31,10 +30,35 @@
     429
    ],
    "plain": "refused (rate limited)",
-   "failed_in": "5 of 98 runs kept"
+   "failed_in": "6 of 99 runs kept"
   }
  ],
+ "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T18:03:58Z",
+   "ok": 0,
+   "failed": 1,
+   "requests": 1,
+   "changed_requests": [
+    "point-lpfr"
+   ],
+   "requests_detail": [
+    {
+     "name": "point-lpfr",
+     "status": 429,
+     "bytes": 0,
+     "sha256_prefix": "e3b0c44298fc1c14",
+     "changed": true
+    }
+   ],
+   "failed_requests": [
+    "point-lpfr"
+   ],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:03:57Z",
    "ok": 1,
@@ -458,33 +482,11 @@
    "commit": "379aae6",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/379aae67e159f2afe46678e771171e631f923e70",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/6179c7e...379aae6"
-  },
-  {
-   "at": "2026-11-19T11:04:46Z",
-   "ok": 1,
-   "failed": 0,
-   "requests": 1,
-   "changed_requests": [
-    "point-lpfr"
-   ],
-   "requests_detail": [
-    {
-     "name": "point-lpfr",
-     "status": 200,
-     "bytes": 5569,
-     "sha256_prefix": "d362be602d160971",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "6179c7e",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/6179c7e3c43fc3591e1601011d223221e5597d92",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/1460f87...6179c7e"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 53062,
+  "bytes_in_git_data": 53742,
   "files_in_vault_working_copy": 0,
   "bytes_in_vault_working_copy": 0,
   "dated_copies_in_vault": 0,
@@ -508,12 +510,12 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 95 of 98 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 98 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 95,
-  "runs_kept": 98,
-  "days_covered": 13.5,
-  "changes_per_day": 7.0
+  "line": "The data changed on 96 of 99 reads over 14 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 99 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 96,
+  "runs_kept": 99,
+  "days_covered": 13.9,
+  "changes_per_day": 6.9
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

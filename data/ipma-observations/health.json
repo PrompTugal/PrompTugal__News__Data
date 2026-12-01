@@ -1,14 +1,14 @@
 {
  "source": "ipma-observations",
  "title": "IPMA station observations",
- "generated_utc": "2026-12-01T07:23:02Z",
+ "generated_utc": "2026-12-01T18:14:09Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:21:30Z",
+  "at": "2026-12-01T18:04:37Z",
   "ok": 2,
   "failed": 0,
   "requests": [
@@ -18,14 +18,14 @@
     "status": 200,
     "meaning": "read",
     "bytes": 49864,
-    "changed": true
+    "changed": false
    },
    {
     "name": "observations",
     "url": "https://api.ipma.pt/open-data/observation/meteorology/stations/observations.json",
     "status": 200,
     "meaning": "read",
-    "bytes": 1070648,
+    "bytes": 1072908,
     "changed": true
    }
   ]
@@ -39,7 +39,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 98 runs kept"
+   "failed_in": "1 of 99 runs kept"
   },
   {
    "request": "observations",
@@ -48,10 +48,39 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 98 runs kept"
+   "failed_in": "1 of 99 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-01T18:04:37Z",
+   "ok": 2,
+   "failed": 0,
+   "requests": 2,
+   "changed_requests": [
+    "observations"
+   ],
+   "requests_detail": [
+    {
+     "name": "stations",
+     "status": 200,
+     "bytes": 49864,
+     "sha256_prefix": "cd795de81f53b2c6",
+     "changed": false
+    },
+    {
+     "name": "observations",
+     "status": 200,
+     "bytes": 1072908,
+     "sha256_prefix": "f659a486b9e5a6b0",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:21:30Z",
    "ok": 2,
@@ -78,9 +107,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "a258a1a",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/a258a1a8d6fed77546c94016985f49567be2c707",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23f1e55...a258a1a"
   },
   {
    "at": "2026-11-30T07:10:25Z",
@@ -607,43 +636,14 @@
    "commit": "379aae6",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/379aae67e159f2afe46678e771171e631f923e70",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/6179c7e...379aae6"
-  },
-  {
-   "at": "2026-11-19T11:10:18Z",
-   "ok": 2,
-   "failed": 0,
-   "requests": 2,
-   "changed_requests": [
-    "observations"
-   ],
-   "requests_detail": [
-    {
-     "name": "stations",
-     "status": 200,
-     "bytes": 49864,
-     "sha256_prefix": "2d539b3686cc2c49",
-     "changed": false
-    },
-    {
-     "name": "observations",
-     "status": 200,
-     "bytes": 978806,
-     "sha256_prefix": "4af46633639096fa",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "6179c7e",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/6179c7e3c43fc3591e1601011d223221e5597d92",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/1460f87...6179c7e"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 591373,
-  "files_in_vault_working_copy": 17,
-  "bytes_in_vault_working_copy": 11939742,
-  "dated_copies_in_vault": 14,
+  "bytes_in_git_data": 674332,
+  "files_in_vault_working_copy": 18,
+  "bytes_in_vault_working_copy": 13014911,
+  "dated_copies_in_vault": 15,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-observations/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-observations/reads.json",
@@ -664,11 +664,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 45 of 98 reads over 13 days, about 3.3 times a day: twice a day fits.",
-  "basis": "suggestion derived from 98 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 45,
-  "runs_kept": 98,
-  "days_covered": 13.5,
+  "line": "The data changed on 46 of 99 reads over 14 days, about 3.3 times a day: twice a day fits.",
+  "basis": "suggestion derived from 99 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 46,
+  "runs_kept": 99,
+  "days_covered": 13.9,
   "changes_per_day": 3.3
  },
  "schedule_times": {

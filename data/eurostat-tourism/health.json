@@ -1,14 +1,14 @@
 {
  "source": "eurostat-tourism",
  "title": "Tourist nights by where guests live: Portugal, Algarve, Lisbon, London (Eurostat)",
- "generated_utc": "2026-12-01T07:23:02Z",
+ "generated_utc": "2026-12-01T18:14:09Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:07:29Z",
+  "at": "2026-12-01T18:04:41Z",
   "ok": 3,
   "failed": 0,
   "requests": [
@@ -34,13 +34,47 @@
     "status": 200,
     "meaning": "read",
     "bytes": 5509,
-    "changed": true
+    "changed": false
    }
   ]
  },
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T18:04:41Z",
+   "ok": 3,
+   "failed": 0,
+   "requests": 3,
+   "changed_requests": [],
+   "requests_detail": [
+    {
+     "name": "tour_occ_nin2",
+     "status": 200,
+     "bytes": 4765,
+     "sha256_prefix": "a6366be26ec89d79",
+     "changed": false
+    },
+    {
+     "name": "tour_occ_ninraw",
+     "status": 200,
+     "bytes": 4179,
+     "sha256_prefix": "0198c36147f36e37",
+     "changed": false
+    },
+    {
+     "name": "tour_occ_nim",
+     "status": 200,
+     "bytes": 5509,
+     "sha256_prefix": "777baffd684eaa7b",
+     "changed": false
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:07:29Z",
    "ok": 3,
@@ -690,47 +724,13 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T23:22:31Z",
-   "ok": 3,
-   "failed": 0,
-   "requests": 3,
-   "changed_requests": [],
-   "requests_detail": [
-    {
-     "name": "tour_occ_nin2",
-     "status": 200,
-     "bytes": 4765,
-     "sha256_prefix": "a6366be26ec89d79",
-     "changed": false
-    },
-    {
-     "name": "tour_occ_ninraw",
-     "status": 200,
-     "bytes": 4179,
-     "sha256_prefix": "071d3c091261066e",
-     "changed": false
-    },
-    {
-     "name": "tour_occ_nim",
-     "status": 200,
-     "bytes": 5509,
-     "sha256_prefix": "2fba815cb03ee4f6",
-     "changed": false
-    }
-   ],
-   "failed_requests": [],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 118388,
+  "bytes_in_git_data": 119970,
   "files_in_vault_working_copy": 6,
-  "bytes_in_vault_working_copy": 25906,
+  "bytes_in_vault_working_copy": 25907,
   "dated_copies_in_vault": 2,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/eurostat-tourism/latest.json",
@@ -752,11 +752,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 2 of 22 reads over 12 days, about 0.2 times a day: twice a day is more than needed, once a day would lose little.",
-  "basis": "suggestion derived from 22 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "line": "The data changed on 2 of 23 reads over 13 days, about 0.2 times a day: twice a day is more than needed, once a day would lose little.",
+  "basis": "suggestion derived from 23 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
   "runs_with_change": 2,
-  "runs_kept": 22,
-  "days_covered": 12.4,
+  "runs_kept": 23,
+  "days_covered": 12.8,
   "changes_per_day": 0.2
  },
  "schedule_times": {

@@ -1,38 +1,68 @@
 {
  "source": "nvd-cve",
  "title": "CVEs published or modified in the last 24 hours (NVD)",
- "generated_utc": "2026-12-01T07:23:02Z",
+ "generated_utc": "2026-12-01T18:14:10Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:21:53Z",
+  "at": "2026-12-01T18:05:06Z",
   "ok": 2,
   "failed": 0,
   "requests": [
    {
     "name": "modified-0",
-    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=2026-11-30T00:00:00.000&lastModEndDate=2026-12-01T07:21:53.000&resultsPerPage=2000&startIndex=0",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=2026-11-30T00:00:00.000&lastModEndDate=2026-12-01T18:05:06.000&resultsPerPage=2000&startIndex=0",
     "status": 200,
     "meaning": "read",
-    "bytes": 8590292,
+    "bytes": 8797535,
     "changed": true
    },
    {
     "name": "modified-1",
-    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=2026-11-30T00:00:00.000&lastModEndDate=2026-12-01T07:21:53.000&resultsPerPage=2000&startIndex=2000",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=2026-11-30T00:00:00.000&lastModEndDate=2026-12-01T18:05:06.000&resultsPerPage=2000&startIndex=2000",
     "status": 200,
     "meaning": "read",
-    "bytes": 5216425,
-    "changed": "first read"
+    "bytes": 7100747,
+    "changed": true
    }
   ]
  },
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T18:05:06Z",
+   "ok": 2,
+   "failed": 0,
+   "requests": 2,
+   "changed_requests": [
+    "modified-0",
+    "modified-1"
+   ],
+   "requests_detail": [
+    {
+     "name": "modified-0",
+     "status": 200,
+     "bytes": 8797535,
+     "sha256_prefix": "185f76423fb9e2b6",
+     "changed": true
+    },
+    {
+     "name": "modified-1",
+     "status": 200,
+     "bytes": 7100747,
+     "sha256_prefix": "a30f51ea29a24747",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:21:53Z",
    "ok": 2,
@@ -58,9 +88,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "a258a1a",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/a258a1a8d6fed77546c94016985f49567be2c707",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23f1e55...a258a1a"
   },
   {
    "at": "2026-11-30T07:10:48Z",
@@ -528,44 +558,14 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T22:46:31Z",
-   "ok": 2,
-   "failed": 0,
-   "requests": 2,
-   "changed_requests": [
-    "modified-0",
-    "published-0"
-   ],
-   "requests_detail": [
-    {
-     "name": "modified-0",
-     "status": 200,
-     "bytes": 6373952,
-     "sha256_prefix": "37b097e999815ab9",
-     "changed": true
-    },
-    {
-     "name": "published-0",
-     "status": 200,
-     "bytes": 5012476,
-     "sha256_prefix": "ca1c803a2ed91dce",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 1819950,
-  "files_in_vault_working_copy": 15,
-  "bytes_in_vault_working_copy": 74998094,
-  "dated_copies_in_vault": 12,
+  "bytes_in_git_data": 1162263,
+  "files_in_vault_working_copy": 17,
+  "bytes_in_vault_working_copy": 92987933,
+  "dated_copies_in_vault": 14,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/nvd-cve/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/nvd-cve/reads.json",
@@ -576,12 +576,44 @@
   "note": "collect/lib.mjs says vaults/ is meant to stay out of git, but 0 files of this source are tracked in git today (earlier commits); the sgit vault holds the full history. Dinis has not yet ruled on the vaults/ question."
  },
  "held": {
-  "items": 3136,
+  "items": 1752,
   "noun": "CVEs",
   "earliest": "2009-12-04",
   "latest": "2026-12-01",
   "date_field": "published",
   "per_day": [
+   {
+    "date": "2026-06-09",
+    "count": 1
+   },
+   {
+    "date": "2026-06-29",
+    "count": 1
+   },
+   {
+    "date": "2026-07-10",
+    "count": 1
+   },
+   {
+    "date": "2026-07-13",
+    "count": 1
+   },
+   {
+    "date": "2026-07-14",
+    "count": 1
+   },
+   {
+    "date": "2026-07-15",
+    "count": 1
+   },
+   {
+    "date": "2026-07-17",
+    "count": 1
+   },
+   {
+    "date": "2026-07-21",
+    "count": 1
+   },
    {
     "date": "2026-07-30",
     "count": 2
@@ -592,15 +624,11 @@
    },
    {
     "date": "2026-08-06",
-    "count": 22
-   },
-   {
-    "date": "2026-08-08",
-    "count": 2
+    "count": 13
    },
    {
     "date": "2026-08-10",
-    "count": 165
+    "count": 63
    },
    {
     "date": "2026-08-11",
@@ -608,10 +636,6 @@
    },
    {
     "date": "2026-08-15",
-    "count": 1
-   },
-   {
-    "date": "2026-08-18",
     "count": 1
    },
    {
@@ -627,10 +651,6 @@
     "count": 2
    },
    {
-    "date": "2026-08-26",
-    "count": 2
-   },
-   {
     "date": "2026-08-28",
     "count": 1
    },
@@ -643,10 +663,6 @@
     "count": 1
    },
    {
-    "date": "2026-09-04",
-    "count": 1
-   },
-   {
     "date": "2026-09-08",
     "count": 1
    },
@@ -655,12 +671,16 @@
     "count": 1
    },
    {
+    "date": "2026-09-11",
+    "count": 2
+   },
+   {
     "date": "2026-09-14",
     "count": 1
    },
    {
     "date": "2026-09-15",
-    "count": 3
+    "count": 1
    },
    {
     "date": "2026-09-17",
@@ -676,7 +696,7 @@
    },
    {
     "date": "2026-09-25",
-    "count": 3
+    "count": 1
    },
    {
     "date": "2026-09-28",
@@ -687,20 +707,16 @@
     "count": 1
    },
    {
-    "date": "2026-10-01",
-    "count": 3
-   },
-   {
-    "date": "2026-10-02",
+    "date": "2026-09-30",
     "count": 1
    },
    {
     "date": "2026-10-05",
-    "count": 2
+    "count": 1
    },
    {
     "date": "2026-10-06",
-    "count": 14
+    "count": 10
    },
    {
     "date": "2026-10-14",
@@ -708,27 +724,15 @@
    },
    {
     "date": "2026-10-15",
-    "count": 1
+    "count": 2
    },
    {
-    "date": "2026-10-18",
-    "count": 3
+    "date": "2026-10-20",
+    "count": 34
    },
    {
     "date": "2026-10-21",
-    "count": 4
-   },
-   {
-    "date": "2026-10-23",
-    "count": 1
-   },
-   {
-    "date": "2026-10-24",
-    "count": 1
-   },
-   {
-    "date": "2026-10-26",
-    "count": 1
+    "count": 5
    },
    {
     "date": "2026-10-30",
@@ -739,99 +743,95 @@
     "count": 1
    },
    {
+    "date": "2026-11-02",
+    "count": 1
+   },
+   {
     "date": "2026-11-03",
     "count": 5
    },
    {
     "date": "2026-11-04",
-    "count": 3
+    "count": 1
    },
    {
-    "date": "2026-11-05",
+    "date": "2026-11-08",
     "count": 1
    },
    {
     "date": "2026-11-09",
-    "count": 73
-   },
-   {
-    "date": "2026-11-10",
-    "count": 77
-   },
-   {
-    "date": "2026-11-11",
-    "count": 2
-   },
-   {
-    "date": "2026-11-13",
-    "count": 3
-   },
-   {
-    "date": "2026-11-16",
-    "count": 1
-   },
-   {
-    "date": "2026-11-17",
-    "count": 1
-   },
-   {
-    "date": "2026-11-18",
-    "count": 2
-   },
-   {
-    "date": "2026-11-19",
     "count": 13
    },
    {
-    "date": "2026-11-20",
-    "count": 5
+    "date": "2026-11-10",
+    "count": 78
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-11-11",
+    "count": 1
+   },
+   {
+    "date": "2026-11-13",
     "count": 6
    },
    {
+    "date": "2026-11-17",
+    "count": 3
+   },
+   {
+    "date": "2026-11-18",
+    "count": 12
+   },
+   {
+    "date": "2026-11-20",
+    "count": 3
+   },
+   {
+    "date": "2026-11-23",
+    "count": 2
+   },
+   {
     "date": "2026-11-24",
-    "count": 163
+    "count": 135
    },
    {
     "date": "2026-11-25",
-    "count": 199
+    "count": 147
    },
    {
     "date": "2026-11-26",
-    "count": 155
+    "count": 69
    },
    {
     "date": "2026-11-27",
-    "count": 90
+    "count": 57
    },
    {
     "date": "2026-11-28",
-    "count": 53
+    "count": 29
    },
    {
     "date": "2026-11-29",
-    "count": 93
+    "count": 58
    },
    {
     "date": "2026-11-30",
-    "count": 1602
+    "count": 389
    },
    {
     "date": "2026-12-01",
-    "count": 106
+    "count": 409
    }
   ],
   "from": "data/nvd-cve/latest.json list \"cves\"",
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 26 of 27 reads over 12 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 27 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 26,
-  "runs_kept": 27,
-  "days_covered": 12.4,
+  "line": "The data changed on 27 of 28 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 28 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 27,
+  "runs_kept": 28,
+  "days_covered": 12.9,
   "changes_per_day": 2.1
  },
  "schedule_times": {

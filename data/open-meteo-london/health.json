@@ -1,29 +1,28 @@
 {
  "source": "open-meteo-london",
  "title": "London forecast (Open-Meteo)",
- "generated_utc": "2026-12-01T07:23:02Z",
+ "generated_utc": "2026-12-01T18:14:10Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:22:15Z",
-  "ok": 1,
-  "failed": 0,
+  "at": "2026-12-01T18:03:59Z",
+  "ok": 0,
+  "failed": 1,
   "requests": [
    {
     "name": "forecast",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=51.5074&longitude=-0.1278&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m,wind_direction_10m,weather_code&daily=temperature_2m_min,temperature_2m_max,precipitation_sum,weather_code&forecast_days=3&timezone=UTC&wind_speed_unit=kmh",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 4284,
+    "status": 429,
+    "meaning": "refused (rate limited)",
+    "bytes": 86,
     "changed": true
    }
   ]
  },
- "problems": [],
- "earlier_failures": [
+ "problems": [
   {
    "request": "forecast",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=51.5074&longitude=-0.1278&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m,wind_direction_10m,weather_code&daily=temperature_2m_min,temperature_2m_max,precipitation_sum,weather_code&forecast_days=3&timezone=UTC&wind_speed_unit=kmh",
@@ -31,10 +30,35 @@
     429
    ],
    "plain": "refused (rate limited)",
-   "failed_in": "10 of 25 runs kept"
+   "failed_in": "11 of 26 runs kept"
   }
  ],
+ "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T18:03:59Z",
+   "ok": 0,
+   "failed": 1,
+   "requests": 1,
+   "changed_requests": [
+    "forecast"
+   ],
+   "requests_detail": [
+    {
+     "name": "forecast",
+     "status": 429,
+     "bytes": 86,
+     "sha256_prefix": "6e865e9281880042",
+     "changed": true
+    }
+   ],
+   "failed_requests": [
+    "forecast"
+   ],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:22:15Z",
    "ok": 1,
@@ -53,9 +77,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "a258a1a",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/a258a1a8d6fed77546c94016985f49567be2c707",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23f1e55...a258a1a"
   },
   {
    "at": "2026-11-30T07:11:04Z",
@@ -470,35 +494,13 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T23:41:04Z",
-   "ok": 1,
-   "failed": 0,
-   "requests": 1,
-   "changed_requests": [
-    "forecast"
-   ],
-   "requests_detail": [
-    {
-     "name": "forecast",
-     "status": 200,
-     "bytes": 4208,
-     "sha256_prefix": "130a131b14e744b1",
-     "changed": true
-    }
-   ],
-   "failed_requests": [],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 59138,
+  "bytes_in_git_data": 59657,
   "files_in_vault_working_copy": 5,
-  "bytes_in_vault_working_copy": 17851,
+  "bytes_in_vault_working_copy": 17771,
   "dated_copies_in_vault": 3,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/open-meteo-london/latest.json",
@@ -533,11 +535,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 23 of 25 reads over 12 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 25 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 23,
-  "runs_kept": 25,
-  "days_covered": 12.4,
+  "line": "The data changed on 24 of 26 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 26 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 24,
+  "runs_kept": 26,
+  "days_covered": 12.8,
   "changes_per_day": 1.9
  },
  "schedule_times": {

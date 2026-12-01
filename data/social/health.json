@@ -1,14 +1,14 @@
 {
  "source": "social",
  "title": "Social signals: organisations' public posts, by link",
- "generated_utc": "2026-12-01T07:23:02Z",
+ "generated_utc": "2026-12-01T18:14:10Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:22:16Z",
+  "at": "2026-12-01T18:05:38Z",
   "ok": 5,
   "failed": 5,
   "requests": [
@@ -18,14 +18,14 @@
     "status": 200,
     "meaning": "read",
     "bytes": 82115,
-    "changed": true
+    "changed": false
    },
    {
     "name": "bsky-feed-bsky-publico",
     "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=publico.pt&filter=posts_no_replies&limit=30",
     "status": 200,
     "meaning": "read",
-    "bytes": 77031,
+    "bytes": 75193,
     "changed": true
    },
    {
@@ -33,7 +33,7 @@
     "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=lusa.pt&filter=posts_no_replies&limit=30",
     "status": 200,
     "meaning": "read",
-    "bytes": 60429,
+    "bytes": 60805,
     "changed": true
    },
    {
@@ -41,7 +41,7 @@
     "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=portugalresident.com&filter=posts_no_replies&limit=30",
     "status": 200,
     "meaning": "read",
-    "bytes": 72100,
+    "bytes": 70371,
     "changed": true
    },
    {
@@ -49,7 +49,7 @@
     "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=sapo.pt&filter=posts_no_replies&limit=30",
     "status": 200,
     "meaning": "read",
-    "bytes": 68428,
+    "bytes": 65670,
     "changed": true
    },
    {
@@ -102,7 +102,7 @@
     403
    ],
    "plain": "refused (forbidden)",
-   "failed_in": "54 of 54 runs kept"
+   "failed_in": "55 of 55 runs kept"
   },
   {
    "request": "bsky-search-lisboa",
@@ -111,7 +111,7 @@
     403
    ],
    "plain": "refused (forbidden)",
-   "failed_in": "54 of 54 runs kept"
+   "failed_in": "55 of 55 runs kept"
   },
   {
    "request": "bsky-search-algarve",
@@ -120,7 +120,7 @@
     403
    ],
    "plain": "refused (forbidden)",
-   "failed_in": "54 of 54 runs kept"
+   "failed_in": "55 of 55 runs kept"
   },
   {
    "request": "bsky-search-startup-portugal",
@@ -129,7 +129,7 @@
     403
    ],
    "plain": "refused (forbidden)",
-   "failed_in": "54 of 54 runs kept"
+   "failed_in": "55 of 55 runs kept"
   },
   {
    "request": "bsky-search-ia-portugal",
@@ -138,11 +138,105 @@
     403
    ],
    "plain": "refused (forbidden)",
-   "failed_in": "54 of 54 runs kept"
+   "failed_in": "55 of 55 runs kept"
   }
  ],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T18:05:38Z",
+   "ok": 5,
+   "failed": 5,
+   "requests": 10,
+   "changed_requests": [
+    "bsky-feed-bsky-publico",
+    "bsky-feed-bsky-lusa",
+    "bsky-feed-bsky-portugalresident",
+    "bsky-feed-bsky-sapo"
+   ],
+   "requests_detail": [
+    {
+     "name": "bsky-feed-bsky-visitportugal",
+     "status": 200,
+     "bytes": 82115,
+     "sha256_prefix": "ace915c07f32f5e2",
+     "changed": false
+    },
+    {
+     "name": "bsky-feed-bsky-publico",
+     "status": 200,
+     "bytes": 75193,
+     "sha256_prefix": "a04b643ac69965d4",
+     "changed": true
+    },
+    {
+     "name": "bsky-feed-bsky-lusa",
+     "status": 200,
+     "bytes": 60805,
+     "sha256_prefix": "5b00ed6111cab360",
+     "changed": true
+    },
+    {
+     "name": "bsky-feed-bsky-portugalresident",
+     "status": 200,
+     "bytes": 70371,
+     "sha256_prefix": "9f11e01025ebed78",
+     "changed": true
+    },
+    {
+     "name": "bsky-feed-bsky-sapo",
+     "status": 200,
+     "bytes": 65670,
+     "sha256_prefix": "37f988edc1668052",
+     "changed": true
+    },
+    {
+     "name": "bsky-search-web-summit",
+     "status": 403,
+     "bytes": 2334,
+     "sha256_prefix": "8609fbf6d2510369",
+     "changed": false
+    },
+    {
+     "name": "bsky-search-lisboa",
+     "status": 403,
+     "bytes": 2334,
+     "sha256_prefix": "8609fbf6d2510369",
+     "changed": false
+    },
+    {
+     "name": "bsky-search-algarve",
+     "status": 403,
+     "bytes": 2334,
+     "sha256_prefix": "8609fbf6d2510369",
+     "changed": false
+    },
+    {
+     "name": "bsky-search-startup-portugal",
+     "status": 403,
+     "bytes": 2334,
+     "sha256_prefix": "8609fbf6d2510369",
+     "changed": false
+    },
+    {
+     "name": "bsky-search-ia-portugal",
+     "status": 403,
+     "bytes": 2334,
+     "sha256_prefix": "8609fbf6d2510369",
+     "changed": false
+    }
+   ],
+   "failed_requests": [
+    "bsky-search-web-summit",
+    "bsky-search-lisboa",
+    "bsky-search-algarve",
+    "bsky-search-startup-portugal",
+    "bsky-search-ia-portugal"
+   ],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:22:16Z",
    "ok": 5,
@@ -234,9 +328,9 @@
     "bsky-search-startup-portugal",
     "bsky-search-ia-portugal"
    ],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "a258a1a",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/a258a1a8d6fed77546c94016985f49567be2c707",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23f1e55...a258a1a"
   },
   {
    "at": "2026-11-30T07:11:04Z",
@@ -1915,103 +2009,11 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T23:26:09Z",
-   "ok": 5,
-   "failed": 5,
-   "requests": 10,
-   "changed_requests": [
-    "bsky-feed-bsky-publico",
-    "bsky-feed-bsky-lusa"
-   ],
-   "requests_detail": [
-    {
-     "name": "bsky-feed-bsky-visitportugal",
-     "status": 200,
-     "bytes": 80888,
-     "sha256_prefix": "9eb91a086fac7732",
-     "changed": false
-    },
-    {
-     "name": "bsky-feed-bsky-publico",
-     "status": 200,
-     "bytes": 77619,
-     "sha256_prefix": "d6b586afa64c742f",
-     "changed": true
-    },
-    {
-     "name": "bsky-feed-bsky-lusa",
-     "status": 200,
-     "bytes": 60837,
-     "sha256_prefix": "ea99283d6dd6f801",
-     "changed": true
-    },
-    {
-     "name": "bsky-feed-bsky-portugalresident",
-     "status": 200,
-     "bytes": 76040,
-     "sha256_prefix": "341c033b1be280bb",
-     "changed": false
-    },
-    {
-     "name": "bsky-feed-bsky-sapo",
-     "status": 200,
-     "bytes": 68811,
-     "sha256_prefix": "085eb56499bd26f8",
-     "changed": false
-    },
-    {
-     "name": "bsky-search-web-summit",
-     "status": 403,
-     "bytes": 2334,
-     "sha256_prefix": "8609fbf6d2510369",
-     "changed": false
-    },
-    {
-     "name": "bsky-search-lisboa",
-     "status": 403,
-     "bytes": 2334,
-     "sha256_prefix": "8609fbf6d2510369",
-     "changed": false
-    },
-    {
-     "name": "bsky-search-algarve",
-     "status": 403,
-     "bytes": 2334,
-     "sha256_prefix": "8609fbf6d2510369",
-     "changed": false
-    },
-    {
-     "name": "bsky-search-startup-portugal",
-     "status": 403,
-     "bytes": 2334,
-     "sha256_prefix": "8609fbf6d2510369",
-     "changed": false
-    },
-    {
-     "name": "bsky-search-ia-portugal",
-     "status": 403,
-     "bytes": 2334,
-     "sha256_prefix": "8609fbf6d2510369",
-     "changed": false
-    }
-   ],
-   "failed_requests": [
-    "bsky-search-web-summit",
-    "bsky-search-lisboa",
-    "bsky-search-algarve",
-    "bsky-search-startup-portugal",
-    "bsky-search-ia-portugal"
-   ],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 23,
-  "bytes_in_git_data": 366043,
+  "bytes_in_git_data": 369366,
   "files_in_vault_working_copy": 0,
   "bytes_in_vault_working_copy": 0,
   "dated_copies_in_vault": 0,
@@ -2109,35 +2111,27 @@
    },
    {
     "date": "2026-11-27",
-    "count": 3
-   },
-   {
-    "date": "2026-11-28",
-    "count": 2
-   },
-   {
-    "date": "2026-11-29",
-    "count": 4
+    "count": 1
    },
    {
     "date": "2026-11-30",
-    "count": 103
+    "count": 15
    },
    {
     "date": "2026-12-01",
-    "count": 10
+    "count": 106
    }
   ],
   "from": "data/social/latest.json list \"posts\"",
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 44 of 54 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 54 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 44,
-  "runs_kept": 54,
-  "days_covered": 12.7,
-  "changes_per_day": 3.5
+  "line": "The data changed on 45 of 55 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 55 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 45,
+  "runs_kept": 55,
+  "days_covered": 13.1,
+  "changes_per_day": 3.4
  },
  "schedule_times": {
   "tz": "Europe/Lisbon",

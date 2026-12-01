@@ -1,14 +1,14 @@
 {
  "source": "ipma-fire-risk",
  "title": "IPMA fire risk",
- "generated_utc": "2026-12-01T07:23:02Z",
+ "generated_utc": "2026-12-01T18:14:09Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "hourly",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T07:21:22Z",
+  "at": "2026-12-01T18:04:49Z",
   "ok": 3,
   "failed": 0,
   "requests": [
@@ -47,7 +47,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 98 runs kept"
+   "failed_in": "1 of 99 runs kept"
   },
   {
    "request": "rcm-d1",
@@ -56,7 +56,7 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 98 runs kept"
+   "failed_in": "1 of 99 runs kept"
   },
   {
    "request": "rcm-d2",
@@ -65,10 +65,48 @@
     "error"
    ],
    "plain": "could not connect or timed out",
-   "failed_in": "1 of 98 runs kept"
+   "failed_in": "1 of 99 runs kept"
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-01T18:04:49Z",
+   "ok": 3,
+   "failed": 0,
+   "requests": 3,
+   "changed_requests": [
+    "rcm-d0",
+    "rcm-d1",
+    "rcm-d2"
+   ],
+   "requests_detail": [
+    {
+     "name": "rcm-d0",
+     "status": 200,
+     "bytes": 24302,
+     "sha256_prefix": "0bf31d0c20668063",
+     "changed": true
+    },
+    {
+     "name": "rcm-d1",
+     "status": 200,
+     "bytes": 24302,
+     "sha256_prefix": "9aa005e52b335117",
+     "changed": true
+    },
+    {
+     "name": "rcm-d2",
+     "status": 200,
+     "bytes": 24302,
+     "sha256_prefix": "e3be43ff0d433f78",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T07:21:22Z",
    "ok": 3,
@@ -103,9 +141,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "a258a1a",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/a258a1a8d6fed77546c94016985f49567be2c707",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23f1e55...a258a1a"
   },
   {
    "at": "2026-11-30T07:10:18Z",
@@ -766,48 +804,14 @@
    "commit": "379aae6",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/379aae67e159f2afe46678e771171e631f923e70",
    "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/6179c7e...379aae6"
-  },
-  {
-   "at": "2026-11-19T11:10:10Z",
-   "ok": 3,
-   "failed": 0,
-   "requests": 3,
-   "changed_requests": [],
-   "requests_detail": [
-    {
-     "name": "rcm-d0",
-     "status": 200,
-     "bytes": 24302,
-     "sha256_prefix": "566b9483ac310259",
-     "changed": false
-    },
-    {
-     "name": "rcm-d1",
-     "status": 200,
-     "bytes": 24302,
-     "sha256_prefix": "bebf9983ca23bab5",
-     "changed": false
-    },
-    {
-     "name": "rcm-d2",
-     "status": 200,
-     "bytes": 24302,
-     "sha256_prefix": "aa5c93993b547c6c",
-     "changed": false
-    }
-   ],
-   "failed_requests": [],
-   "commit": "6179c7e",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/6179c7e3c43fc3591e1601011d223221e5597d92",
-   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/1460f87...6179c7e"
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 197091,
-  "files_in_vault_working_copy": 34,
-  "bytes_in_vault_working_copy": 803225,
-  "dated_copies_in_vault": 30,
+  "bytes_in_git_data": 197810,
+  "files_in_vault_working_copy": 37,
+  "bytes_in_vault_working_copy": 876131,
+  "dated_copies_in_vault": 33,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ipma-fire-risk/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ipma-fire-risk/reads.json",
@@ -828,11 +832,11 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 17 of 98 reads over 13 days, about 1.3 times a day: twice a day is more than needed, once a day would lose little.",
-  "basis": "suggestion derived from 98 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
-  "runs_with_change": 17,
-  "runs_kept": 98,
-  "days_covered": 13.5,
+  "line": "The data changed on 18 of 99 reads over 14 days, about 1.3 times a day: twice a day is more than needed, once a day would lose little.",
+  "basis": "suggestion derived from 99 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is hourly; runs before 21 Nov were hourly",
+  "runs_with_change": 18,
+  "runs_kept": 99,
+  "days_covered": 13.9,
   "changes_per_day": 1.3
  },
  "schedule_times": {
