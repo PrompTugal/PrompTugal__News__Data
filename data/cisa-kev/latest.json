@@ -1,24 +1,24 @@
 {
  "source": "cisa-kev",
  "title": "Known exploited vulnerabilities (CISA KEV)",
- "read_at": "2026-11-30T07:04:16Z",
+ "read_at": "2026-12-01T07:04:11Z",
  "provenance": {
   "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "page": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "read_at": "2026-11-30T07:04:16Z",
+  "read_at": "2026-12-01T07:04:11Z",
   "by": "sources/cisa-kev/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "CC0 1.0: \"You may use this data in any legal manner\"; third-party links keep their own terms; no use of the CISA logo or DHS seal, no endorsement implied. Not reviewed by a person.",
   "feed": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "catalog_version": "2026.11.27",
-  "date_released": "2026-11-27T18:03:12.5733Z"
+  "catalog_version": "2026.11.30",
+  "date_released": "2026-11-30T19:44:39.2733Z"
  },
  "about": "CISA's catalogue of vulnerabilities known to be exploited, as read: each CVE with its vendor, product, the day CISA added it and whether it is known to be used in ransomware campaigns; and totals per week and per vendor. Vulnerabilities in products, never a victim, host or address. A weak signal, not an audit.",
  "counts": {
-  "vulnerabilities": 1808,
-  "published_count": 1808,
-  "vendors": 303,
+  "vulnerabilities": 1810,
+  "published_count": 1810,
+  "vendors": 304,
   "fields_dropped_em_dash": 0,
-  "added_last_7_days": 16
+  "added_last_7_days": 15
  },
  "weekly": [
   {
@@ -972,6 +972,10 @@
   {
    "week_starting": "2026-11-23",
    "added": 18
+  },
+  {
+   "week_starting": "2026-11-30",
+   "added": 2
   }
  ],
  "top_vendors": [
@@ -1077,6 +1081,32 @@
   }
  ],
  "vulnerabilities": [
+  {
+   "cveID": "CVE-2026-125160",
+   "vendorProject": "TYPO3",
+   "product": "TYPO3 CMS",
+   "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
+   "dateAdded": "2026-11-30",
+   "dueDate": "2026-12-14",
+   "knownRansomwareCampaignUse": "Unknown",
+   "cwes": [
+    "CWE-209"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+  },
+  {
+   "cveID": "CVE-2026-61500",
+   "vendorProject": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "dateAdded": "2026-11-30",
+   "dueDate": "2026-12-03",
+   "knownRansomwareCampaignUse": "Unknown",
+   "cwes": [
+    "CWE-338"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+  },
   {
    "cveID": "CVE-2026-120705",
    "vendorProject": "OSGeo",

@@ -1,68 +1,69 @@
 {
  "source": "contracts-finder",
  "title": "London public contracts (Contracts Finder)",
- "generated_utc": "2026-12-01T06:37:36Z",
+ "generated_utc": "2026-12-01T07:13:36Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "every 6 hours",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-30T07:04:17Z",
-  "ok": 0,
-  "failed": 6,
+  "at": "2026-12-01T07:04:13Z",
+  "ok": 6,
+  "failed": 0,
   "requests": [
    {
     "name": "window-1",
-    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-29T07:04:17&publishedTo=2026-11-29T11:04:17&limit=100",
-    "status": 429,
-    "meaning": "refused (rate limited)",
-    "bytes": 64,
+    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-30T07:04:13&publishedTo=2026-11-30T11:04:13&limit=100",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 333411,
     "changed": true
    },
    {
     "name": "window-2",
-    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-29T11:04:17&publishedTo=2026-11-29T15:04:17&limit=100",
-    "status": 429,
-    "meaning": "refused (rate limited)",
-    "bytes": 64,
+    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-30T11:04:13&publishedTo=2026-11-30T15:04:13&limit=100",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 440613,
     "changed": true
    },
    {
     "name": "window-3",
-    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-29T15:04:17&publishedTo=2026-11-29T19:04:17&limit=100",
-    "status": 429,
-    "meaning": "refused (rate limited)",
-    "bytes": 64,
+    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-30T15:04:13&publishedTo=2026-11-30T19:04:13&limit=100",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 262089,
     "changed": true
    },
    {
     "name": "window-4",
-    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-29T19:04:17&publishedTo=2026-11-29T23:04:17&limit=100",
-    "status": 429,
-    "meaning": "refused (rate limited)",
-    "bytes": 64,
+    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-30T19:04:13&publishedTo=2026-11-30T23:04:13&limit=100",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 24228,
     "changed": true
    },
    {
     "name": "window-5",
-    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-29T23:04:17&publishedTo=2026-11-30T03:04:17&limit=100",
-    "status": 429,
-    "meaning": "refused (rate limited)",
-    "bytes": 64,
+    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-30T23:04:13&publishedTo=2026-12-01T03:04:13&limit=100",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 1420,
     "changed": true
    },
    {
     "name": "window-6",
-    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-30T03:04:17&publishedTo=2026-11-30T07:04:17&limit=100",
-    "status": 429,
-    "meaning": "refused (rate limited)",
-    "bytes": 64,
+    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-12-01T03:04:13&publishedTo=2026-12-01T07:04:13&limit=100",
+    "status": 200,
+    "meaning": "read",
+    "bytes": 1420,
     "changed": true
    }
   ]
  },
- "problems": [
+ "problems": [],
+ "earlier_failures": [
   {
    "request": "window-1",
    "url": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?publishedFrom=2026-11-18T19:30:13&publishedTo=2026-11-18T23:30:13&limit=100",
@@ -70,7 +71,7 @@
     429
    ],
    "plain": "refused (rate limited)",
-   "failed_in": "2 of 14 runs kept"
+   "failed_in": "2 of 15 runs kept"
   },
   {
    "request": "window-2",
@@ -79,7 +80,7 @@
     429
    ],
    "plain": "refused (rate limited)",
-   "failed_in": "1 of 14 runs kept"
+   "failed_in": "1 of 15 runs kept"
   },
   {
    "request": "window-3",
@@ -88,7 +89,7 @@
     429
    ],
    "plain": "refused (rate limited)",
-   "failed_in": "1 of 14 runs kept"
+   "failed_in": "1 of 15 runs kept"
   },
   {
    "request": "window-4",
@@ -97,7 +98,7 @@
     429
    ],
    "plain": "refused (rate limited)",
-   "failed_in": "1 of 14 runs kept"
+   "failed_in": "1 of 15 runs kept"
   },
   {
    "request": "window-5",
@@ -106,7 +107,7 @@
     429
    ],
    "plain": "refused (rate limited)",
-   "failed_in": "1 of 14 runs kept"
+   "failed_in": "1 of 15 runs kept"
   },
   {
    "request": "window-6",
@@ -115,11 +116,72 @@
     429
    ],
    "plain": "refused (rate limited)",
-   "failed_in": "2 of 14 runs kept"
+   "failed_in": "2 of 15 runs kept"
   }
  ],
- "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T07:04:13Z",
+   "ok": 6,
+   "failed": 0,
+   "requests": 6,
+   "changed_requests": [
+    "window-1",
+    "window-2",
+    "window-3",
+    "window-4",
+    "window-5",
+    "window-6"
+   ],
+   "requests_detail": [
+    {
+     "name": "window-1",
+     "status": 200,
+     "bytes": 333411,
+     "sha256_prefix": "c932601d8334051a",
+     "changed": true
+    },
+    {
+     "name": "window-2",
+     "status": 200,
+     "bytes": 440613,
+     "sha256_prefix": "76b71876dde17849",
+     "changed": true
+    },
+    {
+     "name": "window-3",
+     "status": 200,
+     "bytes": 262089,
+     "sha256_prefix": "7a6f2e581884e332",
+     "changed": true
+    },
+    {
+     "name": "window-4",
+     "status": 200,
+     "bytes": 24228,
+     "sha256_prefix": "249268289c8882b4",
+     "changed": true
+    },
+    {
+     "name": "window-5",
+     "status": 200,
+     "bytes": 1420,
+     "sha256_prefix": "94a3274b81ada86b",
+     "changed": true
+    },
+    {
+     "name": "window-6",
+     "status": 200,
+     "bytes": 1420,
+     "sha256_prefix": "fb1e5bb29e1ef359",
+     "changed": true
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-30T07:04:17Z",
    "ok": 0,
@@ -993,11 +1055,11 @@
   }
  ],
  "copies": {
-  "files_in_git_data": 9,
-  "bytes_in_git_data": 149247,
-  "files_in_vault_working_copy": 53,
-  "bytes_in_vault_working_copy": 4439636,
-  "dated_copies_in_vault": 46,
+  "files_in_git_data": 10,
+  "bytes_in_git_data": 189492,
+  "files_in_vault_working_copy": 59,
+  "bytes_in_vault_working_copy": 6529419,
+  "dated_copies_in_vault": 52,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/contracts-finder/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/contracts-finder/reads.json",
@@ -1008,21 +1070,26 @@
   "note": "collect/lib.mjs says vaults/ is meant to stay out of git, but 0 files of this source are tracked in git today (earlier commits); the sgit vault holds the full history. Dinis has not yet ruled on the vaults/ question."
  },
  "held": {
-  "items": 0,
+  "items": 25,
   "noun": "procurement notices",
-  "earliest": null,
-  "latest": null,
-  "date_field": null,
-  "per_day": [],
+  "earliest": "2026-11-30",
+  "latest": "2026-11-30",
+  "date_field": "published",
+  "per_day": [
+   {
+    "date": "2026-11-30",
+    "count": 25
+   }
+  ],
   "from": "data/contracts-finder/latest.json list \"notices\"",
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 13 of 14 reads over 10 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 14 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
-  "runs_with_change": 13,
-  "runs_kept": 14,
-  "days_covered": 10.5,
+  "line": "The data changed on 14 of 15 reads over 11 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 15 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is every 6 hours; runs before 21 Nov were hourly",
+  "runs_with_change": 14,
+  "runs_kept": 15,
+  "days_covered": 11.5,
   "changes_per_day": 1.2
  },
  "schedule_times": {

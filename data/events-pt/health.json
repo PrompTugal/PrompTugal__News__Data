@@ -1,97 +1,17 @@
 {
  "source": "events-pt",
  "title": "Events in Portugal, by place",
- "generated_utc": "2026-12-01T06:37:37Z",
+ "generated_utc": "2026-12-01T07:13:36Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "twice a day",
   "really": "twice a day (07:03 and 18:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-12-01T06:36:44Z",
-  "ok": 16,
+  "at": "2026-12-01T07:13:07Z",
+  "ok": 6,
   "failed": 0,
   "requests": [
-   {
-    "name": "agendalx-robots",
-    "url": "https://www.agendalx.pt/robots.txt",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 2676,
-    "changed": false
-   },
-   {
-    "name": "agendalx-events-p1",
-    "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=1",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 176578,
-    "changed": true
-   },
-   {
-    "name": "agendalx-events-p2",
-    "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=2",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 100375,
-    "changed": true
-   },
-   {
-    "name": "agendalx-events-p3",
-    "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=3",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 151600,
-    "changed": true
-   },
-   {
-    "name": "agendalx-events-p4",
-    "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=4",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 91626,
-    "changed": true
-   },
-   {
-    "name": "agendalx-events-p5",
-    "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=5",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 73892,
-    "changed": true
-   },
-   {
-    "name": "agendalx-events-p6",
-    "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=6",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 68737,
-    "changed": true
-   },
-   {
-    "name": "agendalx-events-p7",
-    "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=7",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 61744,
-    "changed": true
-   },
-   {
-    "name": "agendalx-events-p8",
-    "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=8",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 60282,
-    "changed": true
-   },
-   {
-    "name": "agendalx-events-p9",
-    "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=9",
-    "status": 200,
-    "meaning": "read",
-    "bytes": 46999,
-    "changed": true
-   },
    {
     "name": "lagos-robots",
     "url": "https://www.cm-lagos.pt/robots.txt",
@@ -106,7 +26,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 174360,
-    "changed": true
+    "changed": false
    },
    {
     "name": "figuras-robots",
@@ -122,7 +42,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 419572,
-    "changed": true
+    "changed": false
    },
    {
     "name": "tavira-robots",
@@ -138,7 +58,7 @@
     "status": 200,
     "meaning": "read",
     "bytes": 165826,
-    "changed": true
+    "changed": false
    }
   ]
  },
@@ -155,6 +75,61 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-01T07:13:07Z",
+   "ok": 6,
+   "failed": 0,
+   "requests": 6,
+   "changed_requests": [],
+   "requests_detail": [
+    {
+     "name": "lagos-robots",
+     "status": 200,
+     "bytes": 285,
+     "sha256_prefix": "848b423d72457bb6",
+     "changed": false
+    },
+    {
+     "name": "lagos-eventos",
+     "status": 200,
+     "bytes": 174360,
+     "sha256_prefix": "4f7ced4044ee44ce",
+     "changed": false
+    },
+    {
+     "name": "figuras-robots",
+     "status": 200,
+     "bytes": 93,
+     "sha256_prefix": "7b51845953bb488e",
+     "changed": false
+    },
+    {
+     "name": "figuras-agenda",
+     "status": 200,
+     "bytes": 419572,
+     "sha256_prefix": "025ba1c10994c687",
+     "changed": false
+    },
+    {
+     "name": "tavira-robots",
+     "status": 404,
+     "bytes": 236,
+     "sha256_prefix": "9448f8a1159c9b14",
+     "changed": false
+    },
+    {
+     "name": "tavira-events-p1",
+     "status": 200,
+     "bytes": 165826,
+     "sha256_prefix": "9eb39076c9548d2e",
+     "changed": false
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-12-01T06:36:44Z",
    "ok": 16,
@@ -289,9 +264,9 @@
     }
    ],
    "failed_requests": [],
-   "commit": null,
-   "commit_url": null,
-   "compare_with_previous_run_url": null
+   "commit": "cc9b4aa",
+   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/cc9b4aa5c336da5a333de958d47f569bb57ffef1",
+   "compare_with_previous_run_url": "https://github.com/PrompTugal/PrompTugal__News__Data/compare/23f1e55...cc9b4aa"
   },
   {
    "at": "2026-11-30T07:08:04Z",
@@ -2626,88 +2601,13 @@
    "commit": "83b562f",
    "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
    "compare_with_previous_run_url": null
-  },
-  {
-   "at": "2026-11-18T23:22:36Z",
-   "ok": 6,
-   "failed": 2,
-   "requests": 8,
-   "changed_requests": [
-    "agendalx-events-p1",
-    "lagos-eventos",
-    "figuras-agenda"
-   ],
-   "requests_detail": [
-    {
-     "name": "agendalx-robots",
-     "status": 200,
-     "bytes": 2676,
-     "sha256_prefix": "3073d1e371afb327",
-     "changed": false
-    },
-    {
-     "name": "agendalx-events-p1",
-     "status": 403,
-     "bytes": 5666,
-     "sha256_prefix": "4ffb3e026ddf08c6",
-     "changed": true
-    },
-    {
-     "name": "lagos-robots",
-     "status": 200,
-     "bytes": 285,
-     "sha256_prefix": "848b423d72457bb6",
-     "changed": false
-    },
-    {
-     "name": "lagos-eventos",
-     "status": 200,
-     "bytes": 231255,
-     "sha256_prefix": "956e7486e2fa422a",
-     "changed": true
-    },
-    {
-     "name": "figuras-robots",
-     "status": 200,
-     "bytes": 93,
-     "sha256_prefix": "7b51845953bb488e",
-     "changed": false
-    },
-    {
-     "name": "figuras-agenda",
-     "status": 200,
-     "bytes": 412216,
-     "sha256_prefix": "a383c4c302e8f0e4",
-     "changed": true
-    },
-    {
-     "name": "tavira-robots",
-     "status": 404,
-     "bytes": 236,
-     "sha256_prefix": "9448f8a1159c9b14",
-     "changed": false
-    },
-    {
-     "name": "tavira-events-p1",
-     "status": 200,
-     "bytes": 147059,
-     "sha256_prefix": "d8ed8fda37bb56d9",
-     "changed": false
-    }
-   ],
-   "failed_requests": [
-    "agendalx-events-p1"
-   ],
-   "commit": "83b562f",
-   "commit_url": "https://github.com/PrompTugal/PrompTugal__News__Data/commit/83b562f8fd36b81db29c05af07987a8440366de6",
-   "compare_with_previous_run_url": null
   }
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 1121736,
+  "bytes_in_git_data": 1133456,
   "files_in_vault_working_copy": 108,
-  "bytes_in_vault_working_copy": 14500984,
+  "bytes_in_vault_working_copy": 14497571,
   "dated_copies_in_vault": 90,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/events-pt/latest.json",
@@ -2729,10 +2629,10 @@
   "note": "Dates are the items' own dates (forecast sources hold future dates). per_day lists up to the 60 newest days. null where the items carry no date."
  },
  "cadence_advice": {
-  "line": "The data changed on 63 of 64 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
-  "basis": "suggestion derived from 64 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is twice a day; runs before 21 Nov were hourly",
+  "line": "The data changed on 63 of 65 reads over 13 days: nearly every read finds new data, so it changes at least as often as it is read and reading more than twice a day would catch more states. Whether the pages that use it need them is for their owners to say.",
+  "basis": "suggestion derived from 65 runs in data/<id>/reads.json (a run counts as changed when any request returned different bytes than the run before); the source's own cadence on the card is twice a day; runs before 21 Nov were hourly",
   "runs_with_change": 63,
-  "runs_kept": 64,
+  "runs_kept": 65,
   "days_covered": 12.7,
   "changes_per_day": 5.0
  },

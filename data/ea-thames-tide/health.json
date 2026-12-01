@@ -1,14 +1,14 @@
 {
  "source": "ea-thames-tide",
  "title": "The tidal Thames through London (Environment Agency)",
- "generated_utc": "2026-12-01T06:37:36Z",
+ "generated_utc": "2026-12-01T07:13:36Z",
  "about": "Why this source does or does not have a problem, from its own request log (data/<id>/reads.json) and git. Regenerated at each wake.",
  "schedule": {
   "card_says": "daily",
   "really": "once a day (07:03 Lisbon)"
  },
  "last_run": {
-  "at": "2026-11-30T07:06:12Z",
+  "at": "2026-12-01T07:06:26Z",
   "ok": 7,
   "failed": 0,
   "requests": [
@@ -17,7 +17,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0009/readings?_sorted&_limit=96",
     "status": 200,
     "meaning": "read",
-    "bytes": 32165,
+    "bytes": 32158,
     "changed": true
    },
    {
@@ -33,7 +33,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0006/readings?_sorted&_limit=96",
     "status": 200,
     "meaning": "read",
-    "bytes": 32183,
+    "bytes": 32188,
     "changed": true
    },
    {
@@ -41,7 +41,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0007/readings?_sorted&_limit=96",
     "status": 200,
     "meaning": "read",
-    "bytes": 32188,
+    "bytes": 32190,
     "changed": true
    },
    {
@@ -49,7 +49,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0001/readings?_sorted&_limit=96",
     "status": 200,
     "meaning": "read",
-    "bytes": 32184,
+    "bytes": 32190,
     "changed": true
    },
    {
@@ -57,7 +57,7 @@
     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0003/readings?_sorted&_limit=96",
     "status": 200,
     "meaning": "read",
-    "bytes": 32189,
+    "bytes": 32184,
     "changed": true
    },
    {
@@ -73,6 +73,74 @@
  "problems": [],
  "earlier_failures": [],
  "runs": [
+  {
+   "at": "2026-12-01T07:06:26Z",
+   "ok": 7,
+   "failed": 0,
+   "requests": 7,
+   "changed_requests": [
+    "gauge-0009",
+    "gauge-0006",
+    "gauge-0007",
+    "gauge-0001",
+    "gauge-0003"
+   ],
+   "requests_detail": [
+    {
+     "name": "gauge-0009",
+     "status": 200,
+     "bytes": 32158,
+     "sha256_prefix": "47d2b5d9deb3f080",
+     "changed": true
+    },
+    {
+     "name": "gauge-0010",
+     "status": 200,
+     "bytes": 858,
+     "sha256_prefix": "6e5f514c83252666",
+     "changed": false
+    },
+    {
+     "name": "gauge-0006",
+     "status": 200,
+     "bytes": 32188,
+     "sha256_prefix": "f3c5d217dc40b6aa",
+     "changed": true
+    },
+    {
+     "name": "gauge-0007",
+     "status": 200,
+     "bytes": 32190,
+     "sha256_prefix": "c75c53d1161a4634",
+     "changed": true
+    },
+    {
+     "name": "gauge-0001",
+     "status": 200,
+     "bytes": 32190,
+     "sha256_prefix": "7095b2989a03a53b",
+     "changed": true
+    },
+    {
+     "name": "gauge-0003",
+     "status": 200,
+     "bytes": 32184,
+     "sha256_prefix": "122da6a8423aae51",
+     "changed": true
+    },
+    {
+     "name": "gauge-0018",
+     "status": 200,
+     "bytes": 858,
+     "sha256_prefix": "349d476aedd5cd00",
+     "changed": false
+    }
+   ],
+   "failed_requests": [],
+   "commit": null,
+   "commit_url": null,
+   "compare_with_previous_run_url": null
+  },
   {
    "at": "2026-11-30T07:06:12Z",
    "ok": 7,
@@ -478,10 +546,10 @@
  ],
  "copies": {
   "files_in_git_data": 3,
-  "bytes_in_git_data": 60970,
-  "files_in_vault_working_copy": 33,
-  "bytes_in_vault_working_copy": 969984,
-  "dated_copies_in_vault": 25,
+  "bytes_in_git_data": 63283,
+  "files_in_vault_working_copy": 38,
+  "bytes_in_vault_working_copy": 1130895,
+  "dated_copies_in_vault": 30,
   "where": {
    "api_latest": "https://data.promptugal.news/api/v1/ea-thames-tide/latest.json",
    "api_reads": "https://data.promptugal.news/api/v1/ea-thames-tide/reads.json",
