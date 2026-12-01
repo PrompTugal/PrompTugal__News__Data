@@ -1,11 +1,11 @@
 {
  "source": "tfl-status",
  "title": "London line status (TfL)",
- "read_at": "2026-12-01T07:25:05Z",
+ "read_at": "2026-12-01T21:17:09Z",
  "provenance": {
   "source": "https://api.tfl.gov.uk/",
   "page": "https://api-portal.tfl.gov.uk/",
-  "read_at": "2026-12-01T07:25:05Z",
+  "read_at": "2026-12-01T21:17:09Z",
   "by": "sources/tfl-status/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "TfL's Transport Data Service terms (based on the Open Government Licence v2.0 with TfL amendments): free to copy, publish, distribute, transmit and adapt the information and to exploit it commercially and non-commercially; credit \"Powered by TfL Open Data\"; at most 500 calls a minute per feed; no implied endorsement.",
   "api": "https://api.tfl.gov.uk/Line/Mode/tube,overground,elizabeth-line,dlr,tram/Status"
@@ -20,8 +20,8 @@
  "attribution": "Powered by TfL Open Data",
  "counts": {
   "lines": 20,
-  "good_service": 18,
-  "not_good": 2,
+  "good_service": 13,
+  "not_good": 7,
   "fields_dropped_wording": 0
  },
  "lines": [
@@ -45,11 +45,11 @@
    "mode": "elizabeth-line",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 9,
+     "status": "Minor Delays",
+     "reason": "Minor delays between Hayes & Harlington and Reading while we fix a points failure at Twyford. GOOD SERVICE on the rest of the line.",
+     "from": "2026-12-01T21:03:52Z",
+     "to": "2026-12-02T01:29:00Z"
     }
    ]
   },
@@ -129,11 +129,11 @@
    "mode": "overground",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 6,
+     "status": "Severe Delays",
+     "reason": "Windrush Line: Severe delays between Surrey Quays and West Croydon / Crystal Palace while we fix a faulty train at Forest Hill. GOOD SERVICE on the rest of the line.",
+     "from": "2026-12-01T20:44:27Z",
+     "to": "2026-12-02T01:29:00Z"
     }
    ]
   },
@@ -157,11 +157,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 9,
+     "status": "Minor Delays",
+     "reason": "Bakerloo Line: Minor delays due to train cancellations.",
+     "from": "2026-12-01T17:53:42Z",
+     "to": "2026-12-02T01:29:00Z"
     }
    ]
   },
@@ -227,11 +227,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 9,
+     "status": "Minor Delays",
+     "reason": "Jubilee Line: Minor delays due to train cancellations.",
+     "from": "2026-12-01T16:55:50Z",
+     "to": "2026-12-02T01:29:00Z"
     }
    ]
   },
@@ -241,11 +241,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 3,
+     "status": "Part Suspended",
+     "reason": "Metropolitan Line: No service between Rickmansworth and Amersham/Chesham while we fix a signal failure at Chorleywood and remove a tree from the track. Tickets will be accepted on Chiltern Railways services. GOOD SERVICE on the rest of the line.",
+     "from": "2026-12-01T20:44:02Z",
+     "to": "2026-12-02T00:15:54Z"
     }
    ]
   },
@@ -257,8 +257,8 @@
     {
      "severity": 9,
      "status": "Minor Delays",
-     "reason": "Northern Line: Minor delays between Kennington and Camden Town via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.",
-     "from": "2026-12-01T06:19:07Z",
+     "reason": "Northern Line: Minor delays due to a points failure at Kennington and an earlier obstruction on the track at Morden.",
+     "from": "2026-12-01T18:34:06Z",
      "to": "2026-12-02T01:29:00Z"
     }
    ]
@@ -269,11 +269,18 @@
    "mode": "tube",
    "statuses": [
     {
+     "severity": 6,
+     "status": "Severe Delays",
+     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services.",
+     "from": "2026-12-01T18:43:58Z",
+     "to": "2026-12-02T01:29:00Z"
+    },
+    {
      "severity": 3,
      "status": "Part Suspended",
-     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
-     "from": "2026-12-01T04:23:24Z",
-     "to": "2026-12-01T10:24:28Z"
+     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services.",
+     "from": "2026-12-01T18:43:59Z",
+     "to": "2026-12-02T00:15:54Z"
     }
    ]
   },
