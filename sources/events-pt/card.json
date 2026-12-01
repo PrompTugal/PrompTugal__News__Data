@@ -9,8 +9,8 @@
  "source_home": "https://www.agendalx.pt/wp-json/agendalx/v1/events",
  "reader_page": "https://www.agendalx.pt/",
  "schedule": {
-  "cadence": "every 6 hours",
-  "how": "the Pages workflow (.github/workflows/pages.yml) at 17 minutes past 00, 06, 12 and 18 UTC (the agendas change daily); every other hourly run keeps the last read, copied from the live site"
+  "cadence": "twice a day",
+  "how": "the collector's wake at 07:03 and 18:03 Lisbon time (the agent's own schedule); AgendaLX is read at most twice a day (rights, 1 Dec 2026), and the last read is kept between runs"
  },
  "terms": {
   "summary": "Strictest of the sources: no reuse licence or terms page was found for any of the four hosts (teatrodasfiguras.pt and cm-tavira.pt show only \"Todos os direitos reservados\" in their footers, and cm-tavira.pt has no robots.txt). The robots.txt files that exist allow the paths read; agendalx.pt sets Content-Signal search=yes, ai-train=no, use=reference. So: reference use only, name the source, link to the event, no AI training. Not reviewed by a person: whether this is enough to republish is for Dinis.",

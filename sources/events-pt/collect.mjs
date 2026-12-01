@@ -9,8 +9,9 @@
 
 const DAY = 86400000, WINDOW_DAYS = 60
 import path from 'node:path'
+import { createHash } from 'node:crypto'
 import { ROOT, readJson } from '../../collect/lib.mjs'
-const HOLD_AGENDALX = true   // set to false only when cl-6.rights rules yes
+const HOLD_AGENDALX = false   // held 1 Dec 2026 until cl-6.rights ruled; rights ruled YES the same day (register/home-events-row.md Addendum 2), with the conditions kept in agendalx() below
 const AGENDALX = 'https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50'
 const LAGOS = 'https://www.cm-lagos.pt/municipio/eventos'
 const FIGURAS = 'https://teatrodasfiguras.pt/agenda'
@@ -25,27 +26,45 @@ async function allowed(run, name, origin, pathname) {
     const r = await run.get(name, `${origin}/robots.txt`)
     if (!r.ok) return { ok: r.status === 404, note: r.status === 404 ? 'no robots.txt (404)' : `robots.txt not read (${r.status}${r.error ? ' ' + r.error : ''})` }
     raw(run, r, 'txt')
-    let star = false, prevUA = false; const rules = []
+    let star = false, prevUA = false; const rules = [], starLines = []; let signal = null
     for (const line of r.bytes.toString('utf8').split(/\r?\n/)) {
         const m = line.replace(/#.*/, '').trim().match(/^([a-z-]+)\s*:\s*(.*)$/i); if (!m) continue
         const k = m[1].toLowerCase(), v = m[2].trim()
         if (k === 'user-agent') { star = prevUA ? (star || v === '*') : v === '*'; prevUA = true; continue }
         prevUA = false
+        if (star) starLines.push(`${k}: ${v}`)
+        if (star && k === 'content-signal') signal = v
         if (star && k === 'disallow' && v) rules.push(v)
     }
     const hit = rules.find(p => pathname.startsWith(p.replace(/\*.*$/, '')))   // AppSec 18 Nov 2026: "Disallow: /" now counts (it was skipped)
-    return { ok: !hit, note: hit ? `robots.txt disallows ${hit}` : 'robots.txt read: path allowed' }
+    return { ok: !hit, note: hit ? `robots.txt disallows ${hit}` : 'robots.txt read: path allowed', signal, group_sha: createHash('sha256').update(starLines.join('\n')).digest('hex').slice(0, 16) }
 }
 const raw = (run, r, ext) => { r.ext = ext }
 
 const inWindow = (start, end, today, horizon) => (end || start) >= today && start <= horizon
 
+let AGX_ROBOTS = null
 async function agendalx(run, today, horizon, gaps) {
     // HELD 1 Dec 2026 (cl-6.conductor's word, rights has not ruled on agendalx.pt's Content-Signal: search=yes, ai-train=no, use=reference):
     // not read until cl-6.rights says yes. Its last good events are kept stale for up to 48 hours by the rule below; nothing is deleted.
     if (HOLD_AGENDALX) { gaps.push({ host: 'www.agendalx.pt', why: 'held pending rights, Content-Signal (conductor, 1 Dec 2026); not read this run.', read_at: run.started }); return [] }
+    // Rights' conditions (register/home-events-row.md Addendum 2, via cl-6.conductor, 1 Dec 2026): our own user agent and the robots check;
+    // the Content-Signal is part of the check; stop if its search turns "no" or the * group of robots.txt changes; never train on it;
+    // read at most twice a day. The last check is kept in the output (agendalx_robots) so the next run can compare.
+    const prevAgx = (readJson(path.join(ROOT, 'data', run.id, 'latest.json')) || {}).agendalx_robots || null
+    AGX_ROBOTS = prevAgx
+    if (prevAgx && prevAgx.checked_at && Date.parse(run.started) - Date.parse(prevAgx.checked_at) < 10 * 3600e3) {
+        gaps.push({ host: 'www.agendalx.pt', why: 'read at most twice a day (rights, 1 Dec 2026): last read under 10 hours ago, kept.', read_at: run.started }); return []
+    }
     const g = await allowed(run, 'agendalx-robots', 'https://www.agendalx.pt', '/wp-json/agendalx/v1/events')
     if (!g.ok) { gaps.push({ host: 'www.agendalx.pt', why: g.note, read_at: run.started }); return [] }
+    const search = (String(g.signal || '').match(/search\s*=\s*(\w+)/i) || [])[1]
+    const now = { checked_at: run.started, content_signal: g.signal || null, group_sha256_prefix: g.group_sha }
+    if (String(search).toLowerCase() === 'no') { gaps.push({ host: 'www.agendalx.pt', why: `stopped: Content-Signal search=no (${g.signal})`, read_at: run.started }); return [] }
+    if (prevAgx && prevAgx.group_sha256_prefix && prevAgx.group_sha256_prefix !== g.group_sha) {
+        gaps.push({ host: 'www.agendalx.pt', why: 'stopped: the * group of its robots.txt changed since the last read; held for rights to look (rights, 1 Dec 2026).', read_at: run.started }); AGX_ROBOTS = { ...prevAgx, changed_seen_at: run.started, changed_to: now }; return []
+    }
+    AGX_ROBOTS = now
     const out = []; let seen = 0
     for (let page = 1; page <= 10; page++) {
         const r = await run.get(`agendalx-events-p${page}`, `${AGENDALX}&page=${page}`)
@@ -248,5 +267,6 @@ export default async function (run) {
         counts: { events: Object.values(places).reduce((n, p) => n + p.length, 0), places: Object.keys(places).length, by_source, dropped_duplicates_or_unknown_place: dropped },
         ...(stale.length ? { stale_note: 'These hosts could not be read this run; their events are from the last good read (each has stale: true and its own read_at), kept for at most 48 hours.', stale } : {}),
         history_rolling_starts: { marked: Object.values(history).reduce((n, h) => n + h.changes.filter(c => c.rolling).length, 0), about: 'Start-date changes marked rolling: true, where the source shows a running event as starting on the day it is read (the end unchanged). Kept as changes; not the organiser moving the event.' },
+        agendalx_robots: AGX_ROBOTS,
         places, gaps, history_from: (prev && prev.history_from) || (prev && prev.read_at) || at, history }
 }
