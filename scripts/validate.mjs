@@ -8,16 +8,17 @@ import { join, dirname } from 'node:path';
 const walk = d => readdirSync(d).flatMap(f => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
 const problems = [];
 const fail = m => problems.push(m);
-const hype = /\b(revolutionary|cutting[- ]edge|seamless(?:ly)?|world[- ]class|game[- ]changing)\b/i;
+import { HYPE as hype, allowedNames, hypeExempt } from './wording.mjs';   // one exemption by exact field path: third-party product and vendor names in nvd-cve and euvd records (security ruling, 1 Dec 2026)
 const isTemplate = existsSync('.factory-template');
 if (!existsSync('_site')) { console.error('FAILED: _site/ is not built: run node scripts/build.mjs'); process.exit(1); }
 const files = walk('_site');
 for (const f of [...files, 'hub.json', 'README.md']) {
   if (!existsSync(f) || !/\.(html|js|css|json|md)$/.test(f)) continue;
   const s = readFileSync(f, 'utf8');
+  const allowedNameFields = f.endsWith('.json') ? allowedNames(f, s) : null;
   s.split('\n').forEach((line, i) => {
     if (line.includes('—')) fail(`${f}:${i + 1}: em dash`);
-    const m = line.match(hype); if (m) fail(`${f}:${i + 1}: hype word "${m[0]}"`);
+    const m = line.match(hype); if (m && !hypeExempt(line, allowedNameFields)) fail(`${f}:${i + 1}: hype word "${m[0]}"`);
     if (!isTemplate && /__SITE_[A-Z]+__/.test(line)) fail(`${f}:${i + 1}: template placeholder left in a seeded site`);
   });
   if (f.endsWith('.html')) {
