@@ -1,11 +1,11 @@
 {
  "source": "tfl-status",
  "title": "London line status (TfL)",
- "read_at": "2026-12-01T07:22:48Z",
+ "read_at": "2026-12-01T07:25:05Z",
  "provenance": {
   "source": "https://api.tfl.gov.uk/",
   "page": "https://api-portal.tfl.gov.uk/",
-  "read_at": "2026-12-01T07:22:48Z",
+  "read_at": "2026-12-01T07:25:05Z",
   "by": "sources/tfl-status/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "TfL's Transport Data Service terms (based on the Open Government Licence v2.0 with TfL amendments): free to copy, publish, distribute, transmit and adapt the information and to exploit it commercially and non-commercially; credit \"Powered by TfL Open Data\"; at most 500 calls a minute per feed; no implied endorsement.",
   "api": "https://api.tfl.gov.uk/Line/Mode/tube,overground,elizabeth-line,dlr,tram/Status"
@@ -20,8 +20,8 @@
  "attribution": "Powered by TfL Open Data",
  "counts": {
   "lines": 20,
-  "good_service": 17,
-  "not_good": 3,
+  "good_service": 18,
+  "not_good": 2,
   "fields_dropped_wording": 0
  },
  "lines": [
@@ -241,11 +241,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 9,
-     "status": "Minor Delays",
-     "reason": "Metropolitan Line: Minor delays between Harrow-on-the-Hill and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
-     "from": "2026-12-01T06:24:40Z",
-     "to": "2026-12-02T01:29:00Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
@@ -273,7 +273,7 @@
      "status": "Part Suspended",
      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
      "from": "2026-12-01T04:23:24Z",
-     "to": "2026-12-01T10:21:29Z"
+     "to": "2026-12-01T10:24:28Z"
     }
    ]
   },

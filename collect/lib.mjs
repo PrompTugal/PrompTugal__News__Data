@@ -54,8 +54,16 @@ export async function get(url, { tries = 3, timeout = 60000, shared = false, gap
 
 /** What a run of one source keeps: its reads and its raw files, then writes latest.json, reads.json and the vault copy. */
 export class Run {
-    constructor(id, card) { this.id = id; this.card = card; this.reads = []; this.raw = []; this.started = now() }
-    async get(name, url, opts) { const r = await get(url, opts); this.reads.push({ name, url, at: r.at, status: r.status, bytes: r.bytes.length, sha256: r.sha256, ...(r.error ? { error: r.error } : {}) }); if (r.ok) this.raw.push({ name, r }); return r }
+    // A time limit per source (cl-6.conductor, 1 Dec 2026: one slow source must not starve the rest). Once it has passed, every further
+    // request of this run is skipped and recorded as a failed read with status 'time-limit', so the collector winds down and the run
+    // moves to the next source; the source keeps its last latest.json and says why in reads.json. Default 300 s; a card may set
+    // schedule.max_seconds. A request in flight is cut to the time left (plus a few seconds).
+    constructor(id, card, maxSeconds = 300) { this.id = id; this.card = card; this.reads = []; this.raw = []; this.started = now(); this.deadline = Date.now() + (card?.schedule?.max_seconds ?? maxSeconds) * 1000; this.timedOut = false }
+    async get(name, url, opts = {}) {
+        const left = this.deadline - Date.now()
+        if (left <= 0) { const first = !this.timedOut; this.timedOut = true; const at = now(); if (first) this.reads.push({ name, url, at, status: 'time-limit', bytes: 0, sha256: null, error: 'source time limit reached; request not made' }); const r = { ok: false, status: 'time-limit', error: 'time-limit', bytes: Buffer.alloc(0), sha256: null, at, url, json: () => null }; return r }
+        opts = { ...opts, timeout: Math.min(opts.timeout || 60000, left + 5000), ...(left < 30000 ? { tries: 1 } : {}) }
+        const r = await get(url, opts); this.reads.push({ name, url, at: r.at, status: r.status, bytes: r.bytes.length, sha256: r.sha256, ...(r.error ? { error: r.error } : {}) }); if (r.ok) this.raw.push({ name, r }); return r }
     // Files in git and on the site carry the first 16 hex of each sha256 (sha256_prefix); the full sha256 goes to the vault
     // (latest/reads-full.json). The leak scan flags any longer hex run, and its rules are not ours to loosen.
     async json(name, url, opts) { const r = await this.get(name, url, opts); return r.ok ? r.json() : null }

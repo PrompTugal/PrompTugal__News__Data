@@ -42,13 +42,18 @@ const refusedAgo = id => { const r = readJson(path.join(ROOT, 'data', id, 'reads
 // waits at least 4 hours (not a whole cadence) and is tried again at the next wake rather than the one after
 const REFUSED_WAIT = 4 * 3600e3
 const due = c => c.schedule?.cadence === 'hourly' || (refusedAgo(c.id) > REFUSED_WAIT && ((c.schedule?.cadence === 'every 6 hours' && ageOf(c.id) > SIX) || (c.schedule?.cadence === 'daily' && ageOf(c.id) > DAILY)))
-const todo = only.length ? pick : cards.filter(c => inRegion(c) && due(c))
+const todo0 = only.length ? pick : cards.filter(c => inRegion(c) && due(c))
+// Order (cl-6.conductor, 1 Dec 2026): the quickest sources first, by how long each one's last run took (reads.json: finished minus at),
+// so weather and tfl are always read before a slow source such as euvd (about 35 requests, five minutes). A source never seen goes last.
+const lastSeconds = id => { const r = readJson(path.join(ROOT, 'data', id, 'reads.json'), null)?.runs?.[0]; const d = (Date.parse(r?.finished || '') - Date.parse(r?.at || '')) / 1000; return Number.isFinite(d) && d >= 0 ? d : 1e9 }
+const todo = only.length ? todo0 : [...todo0].sort((a, b) => lastSeconds(a.id) - lastSeconds(b.id) || a.id.localeCompare(b.id))
 const summary = []
 for (const c of todo) {
     const mod = await import(path.join(ROOT, 'sources', c.id, 'collect.mjs'))
     const run = new Run(c.id, c)
     let latest = null
     try { latest = await mod.default(run, readJson(path.join(ROOT, 'data', c.id, 'latest.json'), null)) } catch (e) { run.reads.push({ name: 'collector', url: null, at: now(), status: 'error', error: String(e.message).slice(0, 200) }) }
+    if (run.timedOut) { latest = null; run.reads.push({ name: 'collector', url: null, at: now(), status: 'time-limit', error: `stopped at the source time limit (${c.schedule?.max_seconds || 300} s); last latest.json kept as it was` }) }
     const r = run.finish(latest)
     summary.push({ id: c.id, ok: r.ok, failed: r.failed, wrote: !!latest })
     console.log(`${c.id}: ${r.ok} read, ${r.failed} failed${latest ? '' : ' (latest.json kept as it was)'}`)
