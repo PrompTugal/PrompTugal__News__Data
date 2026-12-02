@@ -1,15 +1,15 @@
 {
  "source": "carbon-intensity-london",
  "title": "London's electricity carbon intensity (NESO)",
- "read_at": "2026-12-01T21:15:31Z",
+ "read_at": "2026-12-02T06:34:09Z",
  "provenance": {
   "source": "https://carbonintensity.org.uk/",
   "page": "https://carbon-intensity.github.io/api-definitions/",
-  "read_at": "2026-12-01T21:15:31Z",
+  "read_at": "2026-12-02T06:34:09Z",
   "by": "sources/carbon-intensity-london/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "The API definitions state CC BY 4.0 and that no operation needs authentication. The API terms: NESO provides the API for free, applies a rate limit and may block applications that make a large number of calls; no selling, leasing or sublicensing of the API, no application that substantially replaces the core user experience, and no NESO logo without written approval.",
   "api": "https://api.carbonintensity.org.uk/regional/regionid/13",
-  "forecast_api": "https://api.carbonintensity.org.uk/regional/intensity/2026-12-01T21:00Z/fw48h/regionid/13"
+  "forecast_api": "https://api.carbonintensity.org.uk/regional/intensity/2026-12-02T06:30Z/fw48h/regionid/13"
  },
  "country": "GB",
  "place": "london",
@@ -25,20 +25,20 @@
   "dno": "UKPN London"
  },
  "now": {
-  "from": "2026-12-01T20:30Z",
-  "to": "2026-12-01T21:00Z",
-  "forecast_gco2_kwh": 187,
+  "from": "2026-12-02T06:00Z",
+  "to": "2026-12-02T06:30Z",
+  "forecast_gco2_kwh": 183,
   "index": "high",
   "mix": {
-   "biomass": 1.4,
+   "biomass": 1.3,
    "coal": 0,
-   "imports": 17.6,
-   "gas": 34.7,
-   "nuclear": 8.9,
+   "imports": 5.7,
+   "gas": 40.1,
+   "nuclear": 11.1,
    "other": 0,
    "hydro": 0.1,
    "solar": 0,
-   "wind": 37.3
+   "wind": 41.7
   }
  },
  "counts": {
@@ -46,1087 +46,288 @@
  },
  "forecast": [
   {
-   "from": "2026-12-01T20:30Z",
-   "to": "2026-12-01T21:00Z",
-   "forecast_gco2_kwh": 187,
+   "from": "2026-12-02T06:00Z",
+   "to": "2026-12-02T06:30Z",
+   "forecast_gco2_kwh": 183,
    "index": "high",
    "mix": {
-    "biomass": 1.4,
+    "biomass": 1.3,
     "coal": 0,
-    "imports": 17.6,
-    "gas": 34.7,
-    "nuclear": 8.9,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 37.3
-   }
-  },
-  {
-   "from": "2026-12-01T21:00Z",
-   "to": "2026-12-01T21:30Z",
-   "forecast_gco2_kwh": 172,
-   "index": "high",
-   "mix": {
-    "biomass": 1.7,
-    "coal": 0,
-    "imports": 18.5,
-    "gas": 30.3,
-    "nuclear": 9.3,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 40
-   }
-  },
-  {
-   "from": "2026-12-01T21:30Z",
-   "to": "2026-12-01T22:00Z",
-   "forecast_gco2_kwh": 167,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.5,
-    "coal": 0,
-    "imports": 19.9,
-    "gas": 27.7,
-    "nuclear": 9.8,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 41
-   }
-  },
-  {
-   "from": "2026-12-01T22:00Z",
-   "to": "2026-12-01T22:30Z",
-   "forecast_gco2_kwh": 164,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.5,
-    "coal": 0,
-    "imports": 20.3,
-    "gas": 26.7,
-    "nuclear": 9.9,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 41.5
-   }
-  },
-  {
-   "from": "2026-12-01T22:30Z",
-   "to": "2026-12-01T23:00Z",
-   "forecast_gco2_kwh": 160,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.4,
-    "coal": 0,
-    "imports": 20.8,
-    "gas": 25.4,
-    "nuclear": 10.4,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 41.9
-   }
-  },
-  {
-   "from": "2026-12-01T23:00Z",
-   "to": "2026-12-01T23:30Z",
-   "forecast_gco2_kwh": 151,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.5,
-    "coal": 0,
-    "imports": 21.5,
-    "gas": 23,
-    "nuclear": 10.8,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 43.1
-   }
-  },
-  {
-   "from": "2026-12-01T23:30Z",
-   "to": "2026-12-02T00:00Z",
-   "forecast_gco2_kwh": 151,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.5,
-    "coal": 0,
-    "imports": 21.7,
-    "gas": 22.5,
-    "nuclear": 10.5,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 43.7
-   }
-  },
-  {
-   "from": "2026-12-02T00:00Z",
-   "to": "2026-12-02T00:30Z",
-   "forecast_gco2_kwh": 150,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.6,
-    "coal": 0,
-    "imports": 22,
-    "gas": 21.8,
-    "nuclear": 10.4,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 44.1
-   }
-  },
-  {
-   "from": "2026-12-02T00:30Z",
-   "to": "2026-12-02T01:00Z",
-   "forecast_gco2_kwh": 149,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.6,
-    "coal": 0,
-    "imports": 22,
-    "gas": 21.5,
+    "imports": 5.7,
+    "gas": 40.1,
     "nuclear": 11.1,
     "other": 0,
     "hydro": 0.1,
     "solar": 0,
-    "wind": 43.7
-   }
-  },
-  {
-   "from": "2026-12-02T01:00Z",
-   "to": "2026-12-02T01:30Z",
-   "forecast_gco2_kwh": 146,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.4,
-    "coal": 0,
-    "imports": 22.2,
-    "gas": 20.7,
-    "nuclear": 11.7,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 43.8
-   }
-  },
-  {
-   "from": "2026-12-02T01:30Z",
-   "to": "2026-12-02T02:00Z",
-   "forecast_gco2_kwh": 145,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.4,
-    "coal": 0,
-    "imports": 22.5,
-    "gas": 20.3,
-    "nuclear": 11.8,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 43.9
-   }
-  },
-  {
-   "from": "2026-12-02T02:00Z",
-   "to": "2026-12-02T02:30Z",
-   "forecast_gco2_kwh": 145,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.4,
-    "coal": 0,
-    "imports": 22.4,
-    "gas": 20.3,
-    "nuclear": 12.1,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 43.7
-   }
-  },
-  {
-   "from": "2026-12-02T02:30Z",
-   "to": "2026-12-02T03:00Z",
-   "forecast_gco2_kwh": 144,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.4,
-    "coal": 0,
-    "imports": 22.5,
-    "gas": 19.8,
-    "nuclear": 11.9,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 44.4
-   }
-  },
-  {
-   "from": "2026-12-02T03:00Z",
-   "to": "2026-12-02T03:30Z",
-   "forecast_gco2_kwh": 144,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.5,
-    "coal": 0,
-    "imports": 22.6,
-    "gas": 19.5,
-    "nuclear": 12.1,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 44.2
-   }
-  },
-  {
-   "from": "2026-12-02T03:30Z",
-   "to": "2026-12-02T04:00Z",
-   "forecast_gco2_kwh": 142,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.5,
-    "coal": 0,
-    "imports": 22.8,
-    "gas": 18.9,
-    "nuclear": 12.3,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 44.5
-   }
-  },
-  {
-   "from": "2026-12-02T04:00Z",
-   "to": "2026-12-02T04:30Z",
-   "forecast_gco2_kwh": 143,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.5,
-    "coal": 0,
-    "imports": 22.6,
-    "gas": 19.1,
-    "nuclear": 12.5,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 44.2
-   }
-  },
-  {
-   "from": "2026-12-02T04:30Z",
-   "to": "2026-12-02T05:00Z",
-   "forecast_gco2_kwh": 143,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.3,
-    "coal": 0,
-    "imports": 22.7,
-    "gas": 19.2,
-    "nuclear": 12.8,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 44
-   }
-  },
-  {
-   "from": "2026-12-02T05:00Z",
-   "to": "2026-12-02T05:30Z",
-   "forecast_gco2_kwh": 142,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.3,
-    "coal": 0,
-    "imports": 23.2,
-    "gas": 18.5,
-    "nuclear": 12.9,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 44
-   }
-  },
-  {
-   "from": "2026-12-02T05:30Z",
-   "to": "2026-12-02T06:00Z",
-   "forecast_gco2_kwh": 145,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.3,
-    "coal": 0,
-    "imports": 23,
-    "gas": 19.8,
-    "nuclear": 12.7,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 43.1
-   }
-  },
-  {
-   "from": "2026-12-02T06:00Z",
-   "to": "2026-12-02T06:30Z",
-   "forecast_gco2_kwh": 150,
-   "index": "moderate",
-   "mix": {
-    "biomass": 1.4,
-    "coal": 0,
-    "imports": 22.5,
-    "gas": 21.5,
-    "nuclear": 12.4,
-    "other": 0,
-    "hydro": 0.1,
-    "solar": 0,
-    "wind": 42.1
+    "wind": 41.7
    }
   },
   {
    "from": "2026-12-02T06:30Z",
    "to": "2026-12-02T07:00Z",
-   "forecast_gco2_kwh": 160,
-   "index": "moderate",
+   "forecast_gco2_kwh": 208,
+   "index": "high",
    "mix": {
     "biomass": 2.1,
     "coal": 0,
-    "imports": 21.4,
-    "gas": 24.3,
-    "nuclear": 11.7,
+    "imports": 5.2,
+    "gas": 46.8,
+    "nuclear": 10,
     "other": 0,
-    "hydro": 0,
+    "hydro": 0.1,
     "solar": 0,
-    "wind": 40.5
+    "wind": 35.8
    }
   },
   {
    "from": "2026-12-02T07:00Z",
    "to": "2026-12-02T07:30Z",
-   "forecast_gco2_kwh": 169,
-   "index": "moderate",
+   "forecast_gco2_kwh": 231,
+   "index": "very high",
    "mix": {
-    "biomass": 1.8,
+    "biomass": 2.2,
     "coal": 0,
-    "imports": 20.5,
-    "gas": 27.1,
-    "nuclear": 11.9,
+    "imports": 5.5,
+    "gas": 52.3,
+    "nuclear": 9.4,
     "other": 0,
-    "hydro": 0,
+    "hydro": 0.1,
     "solar": 0,
-    "wind": 38.6
+    "wind": 30.6
    }
   },
   {
    "from": "2026-12-02T07:30Z",
    "to": "2026-12-02T08:00Z",
-   "forecast_gco2_kwh": 176,
-   "index": "high",
+   "forecast_gco2_kwh": 243,
+   "index": "very high",
    "mix": {
-    "biomass": 1.8,
+    "biomass": 1.9,
     "coal": 0,
-    "imports": 19.9,
-    "gas": 29.4,
-    "nuclear": 11.7,
+    "imports": 6.2,
+    "gas": 54.6,
+    "nuclear": 9,
     "other": 0,
-    "hydro": 0,
-    "solar": 0.3,
-    "wind": 36.9
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 28.1
    }
   },
   {
    "from": "2026-12-02T08:00Z",
    "to": "2026-12-02T08:30Z",
-   "forecast_gco2_kwh": 177,
-   "index": "high",
+   "forecast_gco2_kwh": 238,
+   "index": "very high",
    "mix": {
-    "biomass": 1.9,
+    "biomass": 2,
     "coal": 0,
-    "imports": 19.7,
-    "gas": 30.1,
-    "nuclear": 11.8,
+    "imports": 7.2,
+    "gas": 53.1,
+    "nuclear": 9,
     "other": 0,
-    "hydro": 0,
-    "solar": 0.4,
-    "wind": 36
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 28.6
    }
   },
   {
    "from": "2026-12-02T08:30Z",
    "to": "2026-12-02T09:00Z",
-   "forecast_gco2_kwh": 181,
-   "index": "high",
+   "forecast_gco2_kwh": 241,
+   "index": "very high",
    "mix": {
     "biomass": 1.9,
     "coal": 0,
-    "imports": 19.6,
-    "gas": 31.4,
-    "nuclear": 11.7,
+    "imports": 7.8,
+    "gas": 53.5,
+    "nuclear": 9,
     "other": 0,
-    "hydro": 0,
-    "solar": 0.7,
-    "wind": 34.6
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 27.7
    }
   },
   {
    "from": "2026-12-02T09:00Z",
    "to": "2026-12-02T09:30Z",
-   "forecast_gco2_kwh": 185,
-   "index": "high",
+   "forecast_gco2_kwh": 243,
+   "index": "very high",
    "mix": {
-    "biomass": 1.8,
+    "biomass": 1.9,
     "coal": 0,
-    "imports": 19.1,
-    "gas": 32.7,
-    "nuclear": 11.7,
+    "imports": 8.1,
+    "gas": 54,
+    "nuclear": 8.9,
     "other": 0,
-    "hydro": 0,
-    "solar": 1.5,
-    "wind": 33.1
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 27
    }
   },
   {
    "from": "2026-12-02T09:30Z",
    "to": "2026-12-02T10:00Z",
-   "forecast_gco2_kwh": 187,
-   "index": "high",
+   "forecast_gco2_kwh": 242,
+   "index": "very high",
    "mix": {
-    "biomass": 1.8,
+    "biomass": 2.1,
     "coal": 0,
-    "imports": 18.9,
-    "gas": 33.3,
-    "nuclear": 11.7,
+    "imports": 8.1,
+    "gas": 53.9,
+    "nuclear": 8.9,
     "other": 0,
-    "hydro": 0,
-    "solar": 2.3,
-    "wind": 32
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 26.8
    }
   },
   {
    "from": "2026-12-02T10:00Z",
    "to": "2026-12-02T10:30Z",
-   "forecast_gco2_kwh": 184,
-   "index": "high",
+   "forecast_gco2_kwh": 239,
+   "index": "very high",
    "mix": {
-    "biomass": 1.8,
+    "biomass": 2.2,
     "coal": 0,
-    "imports": 19.1,
-    "gas": 32.5,
-    "nuclear": 11.7,
+    "imports": 8.6,
+    "gas": 53.1,
+    "nuclear": 9.1,
     "other": 0,
-    "hydro": 0,
-    "solar": 3.2,
-    "wind": 31.7
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 27
    }
   },
   {
    "from": "2026-12-02T10:30Z",
    "to": "2026-12-02T11:00Z",
-   "forecast_gco2_kwh": 185,
-   "index": "high",
+   "forecast_gco2_kwh": 235,
+   "index": "very high",
    "mix": {
-    "biomass": 1.7,
+    "biomass": 2.3,
     "coal": 0,
-    "imports": 19.1,
-    "gas": 32.8,
-    "nuclear": 11.7,
+    "imports": 9.1,
+    "gas": 52.1,
+    "nuclear": 9.4,
     "other": 0,
-    "hydro": 0,
-    "solar": 3.5,
-    "wind": 31.1
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 27.1
    }
   },
   {
    "from": "2026-12-02T11:00Z",
    "to": "2026-12-02T11:30Z",
-   "forecast_gco2_kwh": 188,
-   "index": "high",
+   "forecast_gco2_kwh": 231,
+   "index": "very high",
    "mix": {
-    "biomass": 1.7,
+    "biomass": 2.2,
     "coal": 0,
-    "imports": 19,
-    "gas": 33.6,
-    "nuclear": 11.6,
+    "imports": 9.5,
+    "gas": 51.4,
+    "nuclear": 9.5,
     "other": 0,
-    "hydro": 0,
-    "solar": 3.7,
-    "wind": 30.4
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 27.4
    }
   },
   {
    "from": "2026-12-02T11:30Z",
    "to": "2026-12-02T12:00Z",
-   "forecast_gco2_kwh": 189,
+   "forecast_gco2_kwh": 229,
    "index": "high",
    "mix": {
-    "biomass": 1.7,
+    "biomass": 2.3,
     "coal": 0,
-    "imports": 19,
-    "gas": 33.9,
-    "nuclear": 11.6,
+    "imports": 9.8,
+    "gas": 50.9,
+    "nuclear": 9.7,
     "other": 0,
-    "hydro": 0,
-    "solar": 3.7,
-    "wind": 30.1
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 27.2
    }
   },
   {
    "from": "2026-12-02T12:00Z",
    "to": "2026-12-02T12:30Z",
-   "forecast_gco2_kwh": 193,
+   "forecast_gco2_kwh": 225,
    "index": "high",
    "mix": {
-    "biomass": 1.7,
+    "biomass": 2.3,
     "coal": 0,
-    "imports": 18.9,
-    "gas": 34.9,
-    "nuclear": 11.7,
+    "imports": 10.7,
+    "gas": 49.8,
+    "nuclear": 10,
     "other": 0,
-    "hydro": 0,
-    "solar": 3.6,
-    "wind": 29.2
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 27.1
    }
   },
   {
    "from": "2026-12-02T12:30Z",
    "to": "2026-12-02T13:00Z",
-   "forecast_gco2_kwh": 195,
+   "forecast_gco2_kwh": 225,
    "index": "high",
    "mix": {
-    "biomass": 1.8,
+    "biomass": 2.4,
     "coal": 0,
-    "imports": 18.9,
-    "gas": 35.6,
-    "nuclear": 11.6,
+    "imports": 11.1,
+    "gas": 49.7,
+    "nuclear": 10.2,
     "other": 0,
-    "hydro": 0,
-    "solar": 3.6,
-    "wind": 28.6
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 26.5
    }
   },
   {
    "from": "2026-12-02T13:00Z",
    "to": "2026-12-02T13:30Z",
-   "forecast_gco2_kwh": 199,
+   "forecast_gco2_kwh": 223,
    "index": "high",
    "mix": {
-    "biomass": 1.9,
+    "biomass": 2.7,
     "coal": 0,
-    "imports": 19.1,
-    "gas": 36.6,
-    "nuclear": 11.5,
+    "imports": 10.3,
+    "gas": 50.6,
+    "nuclear": 10.2,
     "other": 0,
-    "hydro": 0,
-    "solar": 3.4,
-    "wind": 27.6
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 26.1
    }
   },
   {
    "from": "2026-12-02T13:30Z",
    "to": "2026-12-02T14:00Z",
-   "forecast_gco2_kwh": 202,
+   "forecast_gco2_kwh": 225,
    "index": "high",
    "mix": {
-    "biomass": 1.9,
+    "biomass": 3.1,
     "coal": 0,
-    "imports": 19.5,
-    "gas": 37.2,
-    "nuclear": 11.9,
+    "imports": 8.9,
+    "gas": 52.4,
+    "nuclear": 10,
     "other": 0,
     "hydro": 0,
-    "solar": 2.7,
-    "wind": 26.8
+    "solar": 0,
+    "wind": 25.5
    }
   },
   {
    "from": "2026-12-02T14:00Z",
    "to": "2026-12-02T14:30Z",
-   "forecast_gco2_kwh": 208,
-   "index": "high",
-   "mix": {
-    "biomass": 2,
-    "coal": 0,
-    "imports": 19.8,
-    "gas": 38.3,
-    "nuclear": 12,
-    "other": 0,
-    "hydro": 0,
-    "solar": 1.8,
-    "wind": 26.1
-   }
-  },
-  {
-   "from": "2026-12-02T14:30Z",
-   "to": "2026-12-02T15:00Z",
-   "forecast_gco2_kwh": 215,
-   "index": "high",
-   "mix": {
-    "biomass": 2.1,
-    "coal": 0,
-    "imports": 19.6,
-    "gas": 40.3,
-    "nuclear": 11.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 1.1,
-    "wind": 25.1
-   }
-  },
-  {
-   "from": "2026-12-02T15:00Z",
-   "to": "2026-12-02T15:30Z",
-   "forecast_gco2_kwh": 219,
-   "index": "high",
-   "mix": {
-    "biomass": 2,
-    "coal": 0,
-    "imports": 19.7,
-    "gas": 41.3,
-    "nuclear": 11.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0.6,
-    "wind": 24.5
-   }
-  },
-  {
-   "from": "2026-12-02T15:30Z",
-   "to": "2026-12-02T16:00Z",
-   "forecast_gco2_kwh": 223,
-   "index": "high",
-   "mix": {
-    "biomass": 2.2,
-    "coal": 0,
-    "imports": 19.6,
-    "gas": 42.6,
-    "nuclear": 11.6,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0.5,
-    "wind": 23.4
-   }
-  },
-  {
-   "from": "2026-12-02T16:00Z",
-   "to": "2026-12-02T16:30Z",
-   "forecast_gco2_kwh": 228,
-   "index": "high",
-   "mix": {
-    "biomass": 2.1,
-    "coal": 0,
-    "imports": 19.7,
-    "gas": 43.7,
-    "nuclear": 11.6,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 22.8
-   }
-  },
-  {
-   "from": "2026-12-02T16:30Z",
-   "to": "2026-12-02T17:00Z",
-   "forecast_gco2_kwh": 230,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.7,
-    "coal": 0,
-    "imports": 19.5,
-    "gas": 44.5,
-    "nuclear": 11.7,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21.6
-   }
-  },
-  {
-   "from": "2026-12-02T17:00Z",
-   "to": "2026-12-02T17:30Z",
-   "forecast_gco2_kwh": 229,
-   "index": "high",
-   "mix": {
-    "biomass": 2.7,
-    "coal": 0,
-    "imports": 19.8,
-    "gas": 43.9,
-    "nuclear": 11.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21.6
-   }
-  },
-  {
-   "from": "2026-12-02T17:30Z",
-   "to": "2026-12-02T18:00Z",
-   "forecast_gco2_kwh": 230,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.9,
-    "coal": 0,
-    "imports": 19.7,
-    "gas": 44.3,
-    "nuclear": 11.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21.2
-   }
-  },
-  {
-   "from": "2026-12-02T18:00Z",
-   "to": "2026-12-02T18:30Z",
-   "forecast_gco2_kwh": 234,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.6,
-    "coal": 0,
-    "imports": 19.3,
-    "gas": 45.4,
-    "nuclear": 12.2,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 20.4
-   }
-  },
-  {
-   "from": "2026-12-02T18:30Z",
-   "to": "2026-12-02T19:00Z",
-   "forecast_gco2_kwh": 238,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.5,
-    "coal": 0,
-    "imports": 19.1,
-    "gas": 46.3,
-    "nuclear": 12.2,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 19.8
-   }
-  },
-  {
-   "from": "2026-12-02T19:00Z",
-   "to": "2026-12-02T19:30Z",
-   "forecast_gco2_kwh": 235,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.7,
-    "coal": 0,
-    "imports": 18.4,
-    "gas": 45.5,
-    "nuclear": 12.4,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21
-   }
-  },
-  {
-   "from": "2026-12-02T19:30Z",
-   "to": "2026-12-02T20:00Z",
-   "forecast_gco2_kwh": 236,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.7,
-    "coal": 0,
-    "imports": 17.9,
-    "gas": 46,
-    "nuclear": 12.7,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 20.7
-   }
-  },
-  {
-   "from": "2026-12-02T20:00Z",
-   "to": "2026-12-02T20:30Z",
-   "forecast_gco2_kwh": 232,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.9,
-    "coal": 0,
-    "imports": 18,
-    "gas": 44.8,
-    "nuclear": 12.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21.4
-   }
-  },
-  {
-   "from": "2026-12-02T20:30Z",
-   "to": "2026-12-02T21:00Z",
-   "forecast_gco2_kwh": 233,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.8,
-    "coal": 0,
-    "imports": 17.4,
-    "gas": 45.4,
-    "nuclear": 13.1,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21.3
-   }
-  },
-  {
-   "from": "2026-12-02T21:00Z",
-   "to": "2026-12-02T21:30Z",
-   "forecast_gco2_kwh": 233,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.5,
-    "coal": 0,
-    "imports": 17.8,
-    "gas": 45.1,
-    "nuclear": 13.5,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21.1
-   }
-  },
-  {
-   "from": "2026-12-02T21:30Z",
-   "to": "2026-12-02T22:00Z",
-   "forecast_gco2_kwh": 233,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.6,
-    "coal": 0,
-    "imports": 16.6,
-    "gas": 45.7,
-    "nuclear": 13.6,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21.5
-   }
-  },
-  {
-   "from": "2026-12-02T22:00Z",
-   "to": "2026-12-02T22:30Z",
-   "forecast_gco2_kwh": 234,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.8,
-    "coal": 0,
-    "imports": 16.8,
-    "gas": 44.4,
-    "nuclear": 14.3,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21.6
-   }
-  },
-  {
-   "from": "2026-12-02T22:30Z",
-   "to": "2026-12-02T23:00Z",
-   "forecast_gco2_kwh": 239,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.7,
-    "coal": 0,
-    "imports": 15.9,
-    "gas": 45.2,
-    "nuclear": 14.3,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 21.8
-   }
-  },
-  {
-   "from": "2026-12-02T23:00Z",
-   "to": "2026-12-02T23:30Z",
-   "forecast_gco2_kwh": 239,
-   "index": "very high",
-   "mix": {
-    "biomass": 2.8,
-    "coal": 0,
-    "imports": 14.3,
-    "gas": 45.7,
-    "nuclear": 14.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 22.3
-   }
-  },
-  {
-   "from": "2026-12-02T23:30Z",
-   "to": "2026-12-03T00:00Z",
-   "forecast_gco2_kwh": 234,
-   "index": "very high",
-   "mix": {
-    "biomass": 3.1,
-    "coal": 0,
-    "imports": 13.4,
-    "gas": 45.9,
-    "nuclear": 15.1,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 22.4
-   }
-  },
-  {
-   "from": "2026-12-03T00:00Z",
-   "to": "2026-12-03T00:30Z",
-   "forecast_gco2_kwh": 236,
-   "index": "very high",
-   "mix": {
-    "biomass": 3.4,
-    "coal": 0,
-    "imports": 10.8,
-    "gas": 47.9,
-    "nuclear": 15.1,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 22.8
-   }
-  },
-  {
-   "from": "2026-12-03T00:30Z",
-   "to": "2026-12-03T01:00Z",
-   "forecast_gco2_kwh": 233,
-   "index": "very high",
-   "mix": {
-    "biomass": 3.8,
-    "coal": 0,
-    "imports": 8.8,
-    "gas": 49,
-    "nuclear": 14.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 23.5
-   }
-  },
-  {
-   "from": "2026-12-03T01:00Z",
-   "to": "2026-12-03T01:30Z",
    "forecast_gco2_kwh": 231,
    "index": "very high",
    "mix": {
-    "biomass": 4,
+    "biomass": 3.3,
     "coal": 0,
-    "imports": 6.9,
-    "gas": 50.4,
-    "nuclear": 15.4,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 23.3
-   }
-  },
-  {
-   "from": "2026-12-03T01:30Z",
-   "to": "2026-12-03T02:00Z",
-   "forecast_gco2_kwh": 230,
-   "index": "very high",
-   "mix": {
-    "biomass": 3.7,
-    "coal": 0,
-    "imports": 6.5,
-    "gas": 50.7,
-    "nuclear": 15.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 23.1
-   }
-  },
-  {
-   "from": "2026-12-03T02:00Z",
-   "to": "2026-12-03T02:30Z",
-   "forecast_gco2_kwh": 231,
-   "index": "very high",
-   "mix": {
-    "biomass": 3.8,
-    "coal": 0,
-    "imports": 6.6,
-    "gas": 50.9,
-    "nuclear": 15.8,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 22.8
-   }
-  },
-  {
-   "from": "2026-12-03T02:30Z",
-   "to": "2026-12-03T03:00Z",
-   "forecast_gco2_kwh": 233,
-   "index": "very high",
-   "mix": {
-    "biomass": 3.7,
-    "coal": 0,
-    "imports": 6.5,
-    "gas": 51.3,
-    "nuclear": 15.5,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 23
-   }
-  },
-  {
-   "from": "2026-12-03T03:00Z",
-   "to": "2026-12-03T03:30Z",
-   "forecast_gco2_kwh": 232,
-   "index": "very high",
-   "mix": {
-    "biomass": 3.1,
-    "coal": 0,
-    "imports": 9.2,
-    "gas": 48.4,
-    "nuclear": 16.3,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 22.9
-   }
-  },
-  {
-   "from": "2026-12-03T03:30Z",
-   "to": "2026-12-03T04:00Z",
-   "forecast_gco2_kwh": 232,
-   "index": "very high",
-   "mix": {
-    "biomass": 3.2,
-    "coal": 0,
-    "imports": 8.8,
-    "gas": 48.3,
-    "nuclear": 16.6,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 23.1
-   }
-  },
-  {
-   "from": "2026-12-03T04:00Z",
-   "to": "2026-12-03T04:30Z",
-   "forecast_gco2_kwh": 224,
-   "index": "high",
-   "mix": {
-    "biomass": 4.4,
-    "coal": 0,
-    "imports": 5.3,
-    "gas": 49.9,
-    "nuclear": 16.1,
+    "imports": 9.4,
+    "gas": 52.8,
+    "nuclear": 10.2,
     "other": 0,
     "hydro": 0,
     "solar": 0,
@@ -1134,101 +335,101 @@
    }
   },
   {
-   "from": "2026-12-03T04:30Z",
-   "to": "2026-12-03T05:00Z",
-   "forecast_gco2_kwh": 224,
-   "index": "high",
-   "mix": {
-    "biomass": 4.4,
-    "coal": 0,
-    "imports": 5.1,
-    "gas": 49.9,
-    "nuclear": 16.2,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 24.4
-   }
-  },
-  {
-   "from": "2026-12-03T05:00Z",
-   "to": "2026-12-03T05:30Z",
-   "forecast_gco2_kwh": 221,
-   "index": "high",
-   "mix": {
-    "biomass": 5.1,
-    "coal": 0,
-    "imports": 3.6,
-    "gas": 51,
-    "nuclear": 16,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 24.3
-   }
-  },
-  {
-   "from": "2026-12-03T05:30Z",
-   "to": "2026-12-03T06:00Z",
-   "forecast_gco2_kwh": 223,
-   "index": "high",
-   "mix": {
-    "biomass": 5.7,
-    "coal": 0,
-    "imports": 3.1,
-    "gas": 51.9,
-    "nuclear": 15.6,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 23.7
-   }
-  },
-  {
-   "from": "2026-12-03T06:00Z",
-   "to": "2026-12-03T06:30Z",
-   "forecast_gco2_kwh": 236,
+   "from": "2026-12-02T14:30Z",
+   "to": "2026-12-02T15:00Z",
+   "forecast_gco2_kwh": 230,
    "index": "very high",
    "mix": {
-    "biomass": 6.1,
+    "biomass": 3.6,
     "coal": 0,
-    "imports": 2.6,
-    "gas": 55.4,
-    "nuclear": 13.7,
+    "imports": 11.1,
+    "gas": 51.6,
+    "nuclear": 10.8,
     "other": 0,
     "hydro": 0,
     "solar": 0,
-    "wind": 22.1
+    "wind": 22.9
    }
   },
   {
-   "from": "2026-12-03T06:30Z",
-   "to": "2026-12-03T07:00Z",
-   "forecast_gco2_kwh": 250,
-   "index": "very high",
+   "from": "2026-12-02T15:00Z",
+   "to": "2026-12-02T15:30Z",
+   "forecast_gco2_kwh": 227,
+   "index": "high",
    "mix": {
-    "biomass": 5.6,
+    "biomass": 3.7,
     "coal": 0,
-    "imports": 2.4,
-    "gas": 59.1,
-    "nuclear": 13,
+    "imports": 12.1,
+    "gas": 50.8,
+    "nuclear": 11,
     "other": 0,
     "hydro": 0,
     "solar": 0,
-    "wind": 19.8
+    "wind": 22.4
    }
   },
   {
-   "from": "2026-12-03T07:00Z",
-   "to": "2026-12-03T07:30Z",
-   "forecast_gco2_kwh": 256,
-   "index": "very high",
+   "from": "2026-12-02T15:30Z",
+   "to": "2026-12-02T16:00Z",
+   "forecast_gco2_kwh": 222,
+   "index": "high",
    "mix": {
-    "biomass": 5.6,
+    "biomass": 3.7,
     "coal": 0,
-    "imports": 2.3,
-    "gas": 60.7,
-    "nuclear": 12.6,
+    "imports": 14.4,
+    "gas": 49.8,
+    "nuclear": 11,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 21.1
+   }
+  },
+  {
+   "from": "2026-12-02T16:00Z",
+   "to": "2026-12-02T16:30Z",
+   "forecast_gco2_kwh": 219,
+   "index": "high",
+   "mix": {
+    "biomass": 3.5,
+    "coal": 0,
+    "imports": 16.6,
+    "gas": 48.6,
+    "nuclear": 11,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 20.3
+   }
+  },
+  {
+   "from": "2026-12-02T16:30Z",
+   "to": "2026-12-02T17:00Z",
+   "forecast_gco2_kwh": 219,
+   "index": "high",
+   "mix": {
+    "biomass": 3.6,
+    "coal": 0,
+    "imports": 17.4,
+    "gas": 48.5,
+    "nuclear": 11,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 19.6
+   }
+  },
+  {
+   "from": "2026-12-02T17:00Z",
+   "to": "2026-12-02T17:30Z",
+   "forecast_gco2_kwh": 215,
+   "index": "high",
+   "mix": {
+    "biomass": 3.2,
+    "coal": 0,
+    "imports": 20.3,
+    "gas": 46.3,
+    "nuclear": 11.5,
     "other": 0,
     "hydro": 0,
     "solar": 0,
@@ -1236,356 +437,577 @@
    }
   },
   {
-   "from": "2026-12-03T07:30Z",
-   "to": "2026-12-03T08:00Z",
-   "forecast_gco2_kwh": 261,
-   "index": "very high",
+   "from": "2026-12-02T17:30Z",
+   "to": "2026-12-02T18:00Z",
+   "forecast_gco2_kwh": 223,
+   "index": "high",
    "mix": {
-    "biomass": 5.7,
+    "biomass": 3.2,
     "coal": 0,
-    "imports": 1.9,
-    "gas": 62.5,
-    "nuclear": 11.7,
+    "imports": 19,
+    "gas": 47.6,
+    "nuclear": 11.6,
     "other": 0,
     "hydro": 0,
-    "solar": 0.3,
-    "wind": 17.9
+    "solar": 0,
+    "wind": 18.5
+   }
+  },
+  {
+   "from": "2026-12-02T18:00Z",
+   "to": "2026-12-02T18:30Z",
+   "forecast_gco2_kwh": 231,
+   "index": "very high",
+   "mix": {
+    "biomass": 3.5,
+    "coal": 0,
+    "imports": 15.7,
+    "gas": 50.7,
+    "nuclear": 11.2,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 18.9
+   }
+  },
+  {
+   "from": "2026-12-02T18:30Z",
+   "to": "2026-12-02T19:00Z",
+   "forecast_gco2_kwh": 233,
+   "index": "very high",
+   "mix": {
+    "biomass": 3.7,
+    "coal": 0,
+    "imports": 14.2,
+    "gas": 51.7,
+    "nuclear": 11.6,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 18.8
+   }
+  },
+  {
+   "from": "2026-12-02T19:00Z",
+   "to": "2026-12-02T19:30Z",
+   "forecast_gco2_kwh": 225,
+   "index": "high",
+   "mix": {
+    "biomass": 3.6,
+    "coal": 0,
+    "imports": 15.2,
+    "gas": 51,
+    "nuclear": 12,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 18.1
+   }
+  },
+  {
+   "from": "2026-12-02T19:30Z",
+   "to": "2026-12-02T20:00Z",
+   "forecast_gco2_kwh": 222,
+   "index": "high",
+   "mix": {
+    "biomass": 3.9,
+    "coal": 0,
+    "imports": 13.5,
+    "gas": 51.6,
+    "nuclear": 12.3,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 18.7
+   }
+  },
+  {
+   "from": "2026-12-02T20:00Z",
+   "to": "2026-12-02T20:30Z",
+   "forecast_gco2_kwh": 226,
+   "index": "high",
+   "mix": {
+    "biomass": 4.1,
+    "coal": 0,
+    "imports": 10.6,
+    "gas": 53.7,
+    "nuclear": 12.2,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 19.3
+   }
+  },
+  {
+   "from": "2026-12-02T20:30Z",
+   "to": "2026-12-02T21:00Z",
+   "forecast_gco2_kwh": 224,
+   "index": "high",
+   "mix": {
+    "biomass": 4.3,
+    "coal": 0,
+    "imports": 9.4,
+    "gas": 54.4,
+    "nuclear": 12.2,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 19.6
+   }
+  },
+  {
+   "from": "2026-12-02T21:00Z",
+   "to": "2026-12-02T21:30Z",
+   "forecast_gco2_kwh": 219,
+   "index": "high",
+   "mix": {
+    "biomass": 3.7,
+    "coal": 0,
+    "imports": 11.5,
+    "gas": 53.1,
+    "nuclear": 13.1,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 18.5
+   }
+  },
+  {
+   "from": "2026-12-02T21:30Z",
+   "to": "2026-12-02T22:00Z",
+   "forecast_gco2_kwh": 223,
+   "index": "high",
+   "mix": {
+    "biomass": 4.1,
+    "coal": 0,
+    "imports": 8.6,
+    "gas": 54.4,
+    "nuclear": 12.9,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 20
+   }
+  },
+  {
+   "from": "2026-12-02T22:00Z",
+   "to": "2026-12-02T22:30Z",
+   "forecast_gco2_kwh": 210,
+   "index": "high",
+   "mix": {
+    "biomass": 2.6,
+    "coal": 0,
+    "imports": 12.9,
+    "gas": 50.7,
+    "nuclear": 13.9,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 19.9
+   }
+  },
+  {
+   "from": "2026-12-02T22:30Z",
+   "to": "2026-12-02T23:00Z",
+   "forecast_gco2_kwh": 206,
+   "index": "high",
+   "mix": {
+    "biomass": 2.8,
+    "coal": 0,
+    "imports": 13.5,
+    "gas": 49.1,
+    "nuclear": 14,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 20.5
+   }
+  },
+  {
+   "from": "2026-12-02T23:00Z",
+   "to": "2026-12-02T23:30Z",
+   "forecast_gco2_kwh": 197,
+   "index": "high",
+   "mix": {
+    "biomass": 2.4,
+    "coal": 0,
+    "imports": 14,
+    "gas": 46.7,
+    "nuclear": 15,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 21.8
+   }
+  },
+  {
+   "from": "2026-12-02T23:30Z",
+   "to": "2026-12-03T00:00Z",
+   "forecast_gco2_kwh": 198,
+   "index": "high",
+   "mix": {
+    "biomass": 2.8,
+    "coal": 0,
+    "imports": 14.2,
+    "gas": 46.8,
+    "nuclear": 14.4,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 21.7
+   }
+  },
+  {
+   "from": "2026-12-03T00:00Z",
+   "to": "2026-12-03T00:30Z",
+   "forecast_gco2_kwh": 195,
+   "index": "high",
+   "mix": {
+    "biomass": 2.9,
+    "coal": 0,
+    "imports": 14,
+    "gas": 45.6,
+    "nuclear": 14.9,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 22.5
+   }
+  },
+  {
+   "from": "2026-12-03T00:30Z",
+   "to": "2026-12-03T01:00Z",
+   "forecast_gco2_kwh": 198,
+   "index": "high",
+   "mix": {
+    "biomass": 2.8,
+    "coal": 0,
+    "imports": 13,
+    "gas": 46.4,
+    "nuclear": 14.8,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 23.1
+   }
+  },
+  {
+   "from": "2026-12-03T01:00Z",
+   "to": "2026-12-03T01:30Z",
+   "forecast_gco2_kwh": 210,
+   "index": "high",
+   "mix": {
+    "biomass": 2.7,
+    "coal": 0,
+    "imports": 9.1,
+    "gas": 50.2,
+    "nuclear": 14.7,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 23.2
+   }
+  },
+  {
+   "from": "2026-12-03T01:30Z",
+   "to": "2026-12-03T02:00Z",
+   "forecast_gco2_kwh": 210,
+   "index": "high",
+   "mix": {
+    "biomass": 3.1,
+    "coal": 0,
+    "imports": 8.3,
+    "gas": 50.3,
+    "nuclear": 14.8,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 23.6
+   }
+  },
+  {
+   "from": "2026-12-03T02:00Z",
+   "to": "2026-12-03T02:30Z",
+   "forecast_gco2_kwh": 198,
+   "index": "high",
+   "mix": {
+    "biomass": 2.5,
+    "coal": 0,
+    "imports": 10.9,
+    "gas": 47.6,
+    "nuclear": 15.3,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 23.6
+   }
+  },
+  {
+   "from": "2026-12-03T02:30Z",
+   "to": "2026-12-03T03:00Z",
+   "forecast_gco2_kwh": 190,
+   "index": "high",
+   "mix": {
+    "biomass": 2.2,
+    "coal": 0,
+    "imports": 13.9,
+    "gas": 43.8,
+    "nuclear": 15.6,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 24.5
+   }
+  },
+  {
+   "from": "2026-12-03T03:00Z",
+   "to": "2026-12-03T03:30Z",
+   "forecast_gco2_kwh": 194,
+   "index": "high",
+   "mix": {
+    "biomass": 2.2,
+    "coal": 0,
+    "imports": 8.9,
+    "gas": 46.3,
+    "nuclear": 16.2,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 26.4
+   }
+  },
+  {
+   "from": "2026-12-03T03:30Z",
+   "to": "2026-12-03T04:00Z",
+   "forecast_gco2_kwh": 193,
+   "index": "high",
+   "mix": {
+    "biomass": 2,
+    "coal": 0,
+    "imports": 9.2,
+    "gas": 45.9,
+    "nuclear": 16.5,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 26.3
+   }
+  },
+  {
+   "from": "2026-12-03T04:00Z",
+   "to": "2026-12-03T04:30Z",
+   "forecast_gco2_kwh": 188,
+   "index": "high",
+   "mix": {
+    "biomass": 2.4,
+    "coal": 0,
+    "imports": 8.9,
+    "gas": 44.3,
+    "nuclear": 16.8,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 27.6
+   }
+  },
+  {
+   "from": "2026-12-03T04:30Z",
+   "to": "2026-12-03T05:00Z",
+   "forecast_gco2_kwh": 182,
+   "index": "high",
+   "mix": {
+    "biomass": 2.5,
+    "coal": 0,
+    "imports": 10.3,
+    "gas": 42.1,
+    "nuclear": 16.8,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 28.3
+   }
+  },
+  {
+   "from": "2026-12-03T05:00Z",
+   "to": "2026-12-03T05:30Z",
+   "forecast_gco2_kwh": 180,
+   "index": "high",
+   "mix": {
+    "biomass": 2.4,
+    "coal": 0,
+    "imports": 10.5,
+    "gas": 41.9,
+    "nuclear": 16.9,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 28.2
+   }
+  },
+  {
+   "from": "2026-12-03T05:30Z",
+   "to": "2026-12-03T06:00Z",
+   "forecast_gco2_kwh": 189,
+   "index": "high",
+   "mix": {
+    "biomass": 2.7,
+    "coal": 0,
+    "imports": 9,
+    "gas": 43.5,
+    "nuclear": 16.4,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 28.3
+   }
+  },
+  {
+   "from": "2026-12-03T06:00Z",
+   "to": "2026-12-03T06:30Z",
+   "forecast_gco2_kwh": 206,
+   "index": "high",
+   "mix": {
+    "biomass": 3.2,
+    "coal": 0,
+    "imports": 8.6,
+    "gas": 48.5,
+    "nuclear": 14,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 25.7
+   }
+  },
+  {
+   "from": "2026-12-03T06:30Z",
+   "to": "2026-12-03T07:00Z",
+   "forecast_gco2_kwh": 219,
+   "index": "high",
+   "mix": {
+    "biomass": 4.5,
+    "coal": 0,
+    "imports": 9.1,
+    "gas": 50.9,
+    "nuclear": 13.3,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 22.1
+   }
+  },
+  {
+   "from": "2026-12-03T07:00Z",
+   "to": "2026-12-03T07:30Z",
+   "forecast_gco2_kwh": 229,
+   "index": "high",
+   "mix": {
+    "biomass": 4.1,
+    "coal": 0,
+    "imports": 8.8,
+    "gas": 54.1,
+    "nuclear": 12.5,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 20.4
+   }
+  },
+  {
+   "from": "2026-12-03T07:30Z",
+   "to": "2026-12-03T08:00Z",
+   "forecast_gco2_kwh": 239,
+   "index": "very high",
+   "mix": {
+    "biomass": 4.6,
+    "coal": 0,
+    "imports": 8.4,
+    "gas": 56.6,
+    "nuclear": 11.4,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 19
    }
   },
   {
    "from": "2026-12-03T08:00Z",
    "to": "2026-12-03T08:30Z",
-   "forecast_gco2_kwh": 263,
+   "forecast_gco2_kwh": 240,
    "index": "very high",
    "mix": {
-    "biomass": 5.5,
+    "biomass": 4.4,
     "coal": 0,
-    "imports": 2.3,
-    "gas": 62.9,
-    "nuclear": 11.6,
+    "imports": 9.7,
+    "gas": 56.3,
+    "nuclear": 11.3,
     "other": 0,
     "hydro": 0,
-    "solar": 0.6,
-    "wind": 17.2
+    "solar": 0,
+    "wind": 18.4
    }
   },
   {
    "from": "2026-12-03T08:30Z",
    "to": "2026-12-03T09:00Z",
-   "forecast_gco2_kwh": 262,
+   "forecast_gco2_kwh": 243,
    "index": "very high",
    "mix": {
-    "biomass": 5.4,
+    "biomass": 4.4,
     "coal": 0,
-    "imports": 2.4,
-    "gas": 62.9,
-    "nuclear": 11.3,
+    "imports": 9.5,
+    "gas": 57.1,
+    "nuclear": 11.1,
     "other": 0,
     "hydro": 0,
-    "solar": 1.1,
-    "wind": 16.7
+    "solar": 0,
+    "wind": 17.8
    }
   },
   {
    "from": "2026-12-03T09:00Z",
    "to": "2026-12-03T09:30Z",
-   "forecast_gco2_kwh": 263,
+   "forecast_gco2_kwh": 247,
    "index": "very high",
    "mix": {
-    "biomass": 5.1,
+    "biomass": 4.6,
     "coal": 0,
-    "imports": 3.7,
-    "gas": 61.7,
-    "nuclear": 11.3,
+    "imports": 9.9,
+    "gas": 57,
+    "nuclear": 10.9,
     "other": 0,
     "hydro": 0,
-    "solar": 2.6,
-    "wind": 15.7
+    "solar": 0,
+    "wind": 17.5
    }
   },
   {
    "from": "2026-12-03T09:30Z",
    "to": "2026-12-03T10:00Z",
-   "forecast_gco2_kwh": 260,
+   "forecast_gco2_kwh": 247,
    "index": "very high",
    "mix": {
-    "biomass": 5.1,
+    "biomass": 4.5,
     "coal": 0,
-    "imports": 3.8,
-    "gas": 61,
-    "nuclear": 11.2,
+    "imports": 11.9,
+    "gas": 55.6,
+    "nuclear": 11,
     "other": 0,
     "hydro": 0,
-    "solar": 4.2,
-    "wind": 14.8
+    "solar": 0,
+    "wind": 16.9
    }
   },
   {
    "from": "2026-12-03T10:00Z",
    "to": "2026-12-03T10:30Z",
-   "forecast_gco2_kwh": 255,
+   "forecast_gco2_kwh": 247,
    "index": "very high",
    "mix": {
-    "biomass": 5,
+    "biomass": 4.5,
     "coal": 0,
-    "imports": 3.2,
-    "gas": 60.6,
-    "nuclear": 11,
-    "other": 0,
-    "hydro": 0,
-    "solar": 6.2,
-    "wind": 14
-   }
-  },
-  {
-   "from": "2026-12-03T10:30Z",
-   "to": "2026-12-03T11:00Z",
-   "forecast_gco2_kwh": 253,
-   "index": "very high",
-   "mix": {
-    "biomass": 5.1,
-    "coal": 0,
-    "imports": 3.2,
-    "gas": 59.9,
-    "nuclear": 10.6,
-    "other": 0,
-    "hydro": 0,
-    "solar": 7.5,
-    "wind": 13.7
-   }
-  },
-  {
-   "from": "2026-12-03T11:00Z",
-   "to": "2026-12-03T11:30Z",
-   "forecast_gco2_kwh": 251,
-   "index": "very high",
-   "mix": {
-    "biomass": 4.8,
-    "coal": 0,
-    "imports": 3.4,
-    "gas": 59.2,
-    "nuclear": 10.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 8.2,
-    "wind": 13.4
-   }
-  },
-  {
-   "from": "2026-12-03T11:30Z",
-   "to": "2026-12-03T12:00Z",
-   "forecast_gco2_kwh": 252,
-   "index": "very high",
-   "mix": {
-    "biomass": 4.8,
-    "coal": 0,
-    "imports": 3.2,
-    "gas": 59.7,
-    "nuclear": 11.1,
-    "other": 0,
-    "hydro": 0,
-    "solar": 8.3,
-    "wind": 12.9
-   }
-  },
-  {
-   "from": "2026-12-03T12:00Z",
-   "to": "2026-12-03T12:30Z",
-   "forecast_gco2_kwh": 248,
-   "index": "very high",
-   "mix": {
-    "biomass": 5.2,
-    "coal": 0,
-    "imports": 1.9,
-    "gas": 60.4,
-    "nuclear": 10.8,
-    "other": 0,
-    "hydro": 0,
-    "solar": 8.7,
-    "wind": 13
-   }
-  },
-  {
-   "from": "2026-12-03T12:30Z",
-   "to": "2026-12-03T13:00Z",
-   "forecast_gco2_kwh": 250,
-   "index": "very high",
-   "mix": {
-    "biomass": 4.9,
-    "coal": 0,
-    "imports": 1.9,
-    "gas": 61.1,
-    "nuclear": 10.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 8.3,
-    "wind": 12.9
-   }
-  },
-  {
-   "from": "2026-12-03T13:00Z",
-   "to": "2026-12-03T13:30Z",
-   "forecast_gco2_kwh": 254,
-   "index": "very high",
-   "mix": {
-    "biomass": 5.1,
-    "coal": 0,
-    "imports": 1.6,
-    "gas": 61.9,
-    "nuclear": 10.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 7.6,
-    "wind": 13
-   }
-  },
-  {
-   "from": "2026-12-03T13:30Z",
-   "to": "2026-12-03T14:00Z",
-   "forecast_gco2_kwh": 257,
-   "index": "very high",
-   "mix": {
-    "biomass": 5.3,
-    "coal": 0,
-    "imports": 2,
-    "gas": 62.5,
-    "nuclear": 11.2,
-    "other": 0,
-    "hydro": 0,
-    "solar": 5.8,
-    "wind": 13.1
-   }
-  },
-  {
-   "from": "2026-12-03T14:00Z",
-   "to": "2026-12-03T14:30Z",
-   "forecast_gco2_kwh": 262,
-   "index": "very high",
-   "mix": {
-    "biomass": 5.6,
-    "coal": 0,
-    "imports": 2.3,
-    "gas": 63.4,
-    "nuclear": 10.9,
-    "other": 0,
-    "hydro": 0,
-    "solar": 4.2,
-    "wind": 13.6
-   }
-  },
-  {
-   "from": "2026-12-03T14:30Z",
-   "to": "2026-12-03T15:00Z",
-   "forecast_gco2_kwh": 264,
-   "index": "very high",
-   "mix": {
-    "biomass": 5.6,
-    "coal": 0,
-    "imports": 2.5,
-    "gas": 63.9,
-    "nuclear": 11.5,
-    "other": 0,
-    "hydro": 0,
-    "solar": 2.4,
-    "wind": 14.1
-   }
-  },
-  {
-   "from": "2026-12-03T15:00Z",
-   "to": "2026-12-03T15:30Z",
-   "forecast_gco2_kwh": 265,
-   "index": "very high",
-   "mix": {
-    "biomass": 5.8,
-    "coal": 0,
-    "imports": 2.4,
-    "gas": 64.2,
-    "nuclear": 11.6,
-    "other": 0,
-    "hydro": 0,
-    "solar": 1.1,
-    "wind": 14.8
-   }
-  },
-  {
-   "from": "2026-12-03T15:30Z",
-   "to": "2026-12-03T16:00Z",
-   "forecast_gco2_kwh": 266,
-   "index": "very high",
-   "mix": {
-    "biomass": 5.9,
-    "coal": 0,
-    "imports": 2.6,
-    "gas": 64.2,
-    "nuclear": 11.3,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0.7,
-    "wind": 15.3
-   }
-  },
-  {
-   "from": "2026-12-03T16:00Z",
-   "to": "2026-12-03T16:30Z",
-   "forecast_gco2_kwh": 266,
-   "index": "very high",
-   "mix": {
-    "biomass": 6,
-    "coal": 0,
-    "imports": 2.6,
-    "gas": 64.2,
+    "imports": 12.8,
+    "gas": 55,
     "nuclear": 11.4,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 15.8
-   }
-  },
-  {
-   "from": "2026-12-03T16:30Z",
-   "to": "2026-12-03T17:00Z",
-   "forecast_gco2_kwh": 266,
-   "index": "very high",
-   "mix": {
-    "biomass": 6,
-    "coal": 0,
-    "imports": 2.8,
-    "gas": 63.9,
-    "nuclear": 11.3,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 15.9
-   }
-  },
-  {
-   "from": "2026-12-03T17:00Z",
-   "to": "2026-12-03T17:30Z",
-   "forecast_gco2_kwh": 265,
-   "index": "very high",
-   "mix": {
-    "biomass": 6.1,
-    "coal": 0,
-    "imports": 2.8,
-    "gas": 63.7,
-    "nuclear": 11.4,
-    "other": 0,
-    "hydro": 0,
-    "solar": 0,
-    "wind": 16.1
-   }
-  },
-  {
-   "from": "2026-12-03T17:30Z",
-   "to": "2026-12-03T18:00Z",
-   "forecast_gco2_kwh": 263,
-   "index": "very high",
-   "mix": {
-    "biomass": 6.1,
-    "coal": 0,
-    "imports": 2.8,
-    "gas": 63.3,
-    "nuclear": 11.6,
     "other": 0,
     "hydro": 0,
     "solar": 0,
@@ -1593,105 +1015,683 @@
    }
   },
   {
-   "from": "2026-12-03T18:00Z",
-   "to": "2026-12-03T18:30Z",
-   "forecast_gco2_kwh": 261,
+   "from": "2026-12-03T10:30Z",
+   "to": "2026-12-03T11:00Z",
+   "forecast_gco2_kwh": 243,
    "index": "very high",
    "mix": {
-    "biomass": 6.2,
+    "biomass": 4.3,
     "coal": 0,
-    "imports": 1.8,
-    "gas": 64,
-    "nuclear": 11.6,
+    "imports": 15.3,
+    "gas": 53.3,
+    "nuclear": 11.5,
     "other": 0,
     "hydro": 0,
     "solar": 0,
-    "wind": 16.4
+    "wind": 15.6
+   }
+  },
+  {
+   "from": "2026-12-03T11:00Z",
+   "to": "2026-12-03T11:30Z",
+   "forecast_gco2_kwh": 245,
+   "index": "very high",
+   "mix": {
+    "biomass": 4.1,
+    "coal": 0,
+    "imports": 15.8,
+    "gas": 53.6,
+    "nuclear": 11.1,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 15.3
+   }
+  },
+  {
+   "from": "2026-12-03T11:30Z",
+   "to": "2026-12-03T12:00Z",
+   "forecast_gco2_kwh": 234,
+   "index": "very high",
+   "mix": {
+    "biomass": 3.8,
+    "coal": 0,
+    "imports": 21.4,
+    "gas": 49,
+    "nuclear": 11,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 14.8
+   }
+  },
+  {
+   "from": "2026-12-03T12:00Z",
+   "to": "2026-12-03T12:30Z",
+   "forecast_gco2_kwh": 218,
+   "index": "high",
+   "mix": {
+    "biomass": 3.3,
+    "coal": 0,
+    "imports": 29.1,
+    "gas": 43.1,
+    "nuclear": 11.2,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 13.3
+   }
+  },
+  {
+   "from": "2026-12-03T12:30Z",
+   "to": "2026-12-03T13:00Z",
+   "forecast_gco2_kwh": 216,
+   "index": "high",
+   "mix": {
+    "biomass": 3.2,
+    "coal": 0,
+    "imports": 30.3,
+    "gas": 42.5,
+    "nuclear": 11.3,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 12.7
+   }
+  },
+  {
+   "from": "2026-12-03T13:00Z",
+   "to": "2026-12-03T13:30Z",
+   "forecast_gco2_kwh": 229,
+   "index": "high",
+   "mix": {
+    "biomass": 3.6,
+    "coal": 0,
+    "imports": 26.2,
+    "gas": 45.9,
+    "nuclear": 10.6,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 13.6
+   }
+  },
+  {
+   "from": "2026-12-03T13:30Z",
+   "to": "2026-12-03T14:00Z",
+   "forecast_gco2_kwh": 240,
+   "index": "very high",
+   "mix": {
+    "biomass": 4.5,
+    "coal": 0,
+    "imports": 20.5,
+    "gas": 50.9,
+    "nuclear": 9.6,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 14.4
+   }
+  },
+  {
+   "from": "2026-12-03T14:00Z",
+   "to": "2026-12-03T14:30Z",
+   "forecast_gco2_kwh": 228,
+   "index": "high",
+   "mix": {
+    "biomass": 4,
+    "coal": 0,
+    "imports": 26.9,
+    "gas": 46.2,
+    "nuclear": 9.8,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 13.1
+   }
+  },
+  {
+   "from": "2026-12-03T14:30Z",
+   "to": "2026-12-03T15:00Z",
+   "forecast_gco2_kwh": 222,
+   "index": "high",
+   "mix": {
+    "biomass": 3.6,
+    "coal": 0,
+    "imports": 30.8,
+    "gas": 43.1,
+    "nuclear": 10.1,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 12.4
+   }
+  },
+  {
+   "from": "2026-12-03T15:00Z",
+   "to": "2026-12-03T15:30Z",
+   "forecast_gco2_kwh": 221,
+   "index": "high",
+   "mix": {
+    "biomass": 3.6,
+    "coal": 0,
+    "imports": 30.7,
+    "gas": 43.3,
+    "nuclear": 10.1,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 12.3
+   }
+  },
+  {
+   "from": "2026-12-03T15:30Z",
+   "to": "2026-12-03T16:00Z",
+   "forecast_gco2_kwh": 222,
+   "index": "high",
+   "mix": {
+    "biomass": 3.7,
+    "coal": 0,
+    "imports": 31.1,
+    "gas": 43,
+    "nuclear": 9.7,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 12.5
+   }
+  },
+  {
+   "from": "2026-12-03T16:00Z",
+   "to": "2026-12-03T16:30Z",
+   "forecast_gco2_kwh": 222,
+   "index": "high",
+   "mix": {
+    "biomass": 3.8,
+    "coal": 0,
+    "imports": 30.3,
+    "gas": 43.8,
+    "nuclear": 9.4,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 12.7
+   }
+  },
+  {
+   "from": "2026-12-03T16:30Z",
+   "to": "2026-12-03T17:00Z",
+   "forecast_gco2_kwh": 226,
+   "index": "high",
+   "mix": {
+    "biomass": 4.1,
+    "coal": 0,
+    "imports": 28.9,
+    "gas": 45,
+    "nuclear": 9.1,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 12.9
+   }
+  },
+  {
+   "from": "2026-12-03T17:00Z",
+   "to": "2026-12-03T17:30Z",
+   "forecast_gco2_kwh": 229,
+   "index": "high",
+   "mix": {
+    "biomass": 3.8,
+    "coal": 0,
+    "imports": 28.6,
+    "gas": 45.9,
+    "nuclear": 9.2,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 12.5
+   }
+  },
+  {
+   "from": "2026-12-03T17:30Z",
+   "to": "2026-12-03T18:00Z",
+   "forecast_gco2_kwh": 231,
+   "index": "very high",
+   "mix": {
+    "biomass": 4.2,
+    "coal": 0,
+    "imports": 25.7,
+    "gas": 48.1,
+    "nuclear": 9.1,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 12.9
+   }
+  },
+  {
+   "from": "2026-12-03T18:00Z",
+   "to": "2026-12-03T18:30Z",
+   "forecast_gco2_kwh": 230,
+   "index": "very high",
+   "mix": {
+    "biomass": 4.1,
+    "coal": 0,
+    "imports": 26.2,
+    "gas": 47.6,
+    "nuclear": 9.5,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 12.6
    }
   },
   {
    "from": "2026-12-03T18:30Z",
    "to": "2026-12-03T19:00Z",
-   "forecast_gco2_kwh": 258,
-   "index": "very high",
+   "forecast_gco2_kwh": 228,
+   "index": "high",
    "mix": {
-    "biomass": 6.2,
+    "biomass": 4.2,
     "coal": 0,
-    "imports": 1.9,
-    "gas": 63.3,
-    "nuclear": 12.1,
+    "imports": 25.1,
+    "gas": 48.4,
+    "nuclear": 9.6,
     "other": 0,
     "hydro": 0,
     "solar": 0,
-    "wind": 16.5
+    "wind": 12.6
    }
   },
   {
    "from": "2026-12-03T19:00Z",
    "to": "2026-12-03T19:30Z",
-   "forecast_gco2_kwh": 258,
-   "index": "very high",
+   "forecast_gco2_kwh": 229,
+   "index": "high",
    "mix": {
-    "biomass": 6.5,
+    "biomass": 4.3,
     "coal": 0,
-    "imports": 1.7,
-    "gas": 63,
-    "nuclear": 12.1,
+    "imports": 24.3,
+    "gas": 49.2,
+    "nuclear": 9.6,
     "other": 0,
     "hydro": 0,
     "solar": 0,
-    "wind": 16.7
+    "wind": 12.5
    }
   },
   {
    "from": "2026-12-03T19:30Z",
    "to": "2026-12-03T20:00Z",
-   "forecast_gco2_kwh": 257,
+   "forecast_gco2_kwh": 230,
    "index": "very high",
    "mix": {
-    "biomass": 6.5,
+    "biomass": 4.2,
     "coal": 0,
-    "imports": 1.7,
-    "gas": 62.8,
-    "nuclear": 12.3,
+    "imports": 25,
+    "gas": 49,
+    "nuclear": 9.5,
     "other": 0,
     "hydro": 0,
     "solar": 0,
-    "wind": 16.7
+    "wind": 12.2
    }
   },
   {
    "from": "2026-12-03T20:00Z",
    "to": "2026-12-03T20:30Z",
-   "forecast_gco2_kwh": 256,
+   "forecast_gco2_kwh": 233,
    "index": "very high",
    "mix": {
-    "biomass": 6.6,
+    "biomass": 4.4,
     "coal": 0,
-    "imports": 1.7,
-    "gas": 62.5,
-    "nuclear": 12.5,
+    "imports": 24.3,
+    "gas": 49.4,
+    "nuclear": 9.8,
     "other": 0,
     "hydro": 0,
     "solar": 0,
-    "wind": 16.6
+    "wind": 12.1
    }
   },
   {
    "from": "2026-12-03T20:30Z",
    "to": "2026-12-03T21:00Z",
-   "forecast_gco2_kwh": 255,
+   "forecast_gco2_kwh": 233,
    "index": "very high",
    "mix": {
-    "biomass": 6.8,
+    "biomass": 4.3,
     "coal": 0,
-    "imports": 1.7,
-    "gas": 62.4,
-    "nuclear": 12.5,
+    "imports": 24.6,
+    "gas": 49.3,
+    "nuclear": 10,
     "other": 0,
     "hydro": 0,
     "solar": 0,
-    "wind": 16.5
+    "wind": 11.8
+   }
+  },
+  {
+   "from": "2026-12-03T21:00Z",
+   "to": "2026-12-03T21:30Z",
+   "forecast_gco2_kwh": 230,
+   "index": "very high",
+   "mix": {
+    "biomass": 4,
+    "coal": 0,
+    "imports": 26.6,
+    "gas": 47.8,
+    "nuclear": 10,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 11.5
+   }
+  },
+  {
+   "from": "2026-12-03T21:30Z",
+   "to": "2026-12-03T22:00Z",
+   "forecast_gco2_kwh": 227,
+   "index": "high",
+   "mix": {
+    "biomass": 4.1,
+    "coal": 0,
+    "imports": 27.6,
+    "gas": 46.7,
+    "nuclear": 10.5,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 11.2
+   }
+  },
+  {
+   "from": "2026-12-03T22:00Z",
+   "to": "2026-12-03T22:30Z",
+   "forecast_gco2_kwh": 222,
+   "index": "high",
+   "mix": {
+    "biomass": 4.1,
+    "coal": 0,
+    "imports": 29,
+    "gas": 44.9,
+    "nuclear": 10.9,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 11
+   }
+  },
+  {
+   "from": "2026-12-03T22:30Z",
+   "to": "2026-12-03T23:00Z",
+   "forecast_gco2_kwh": 216,
+   "index": "high",
+   "mix": {
+    "biomass": 3.2,
+    "coal": 0,
+    "imports": 30,
+    "gas": 43.7,
+    "nuclear": 11.6,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 11.5
+   }
+  },
+  {
+   "from": "2026-12-03T23:00Z",
+   "to": "2026-12-03T23:30Z",
+   "forecast_gco2_kwh": 213,
+   "index": "high",
+   "mix": {
+    "biomass": 3.1,
+    "coal": 0,
+    "imports": 31.6,
+    "gas": 42.1,
+    "nuclear": 11.8,
+    "other": 0,
+    "hydro": 0,
+    "solar": 0,
+    "wind": 11.4
+   }
+  },
+  {
+   "from": "2026-12-03T23:30Z",
+   "to": "2026-12-04T00:00Z",
+   "forecast_gco2_kwh": 206,
+   "index": "high",
+   "mix": {
+    "biomass": 2.1,
+    "coal": 0,
+    "imports": 34.8,
+    "gas": 39.6,
+    "nuclear": 12.1,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 11.4
+   }
+  },
+  {
+   "from": "2026-12-04T00:00Z",
+   "to": "2026-12-04T00:30Z",
+   "forecast_gco2_kwh": 202,
+   "index": "high",
+   "mix": {
+    "biomass": 2.3,
+    "coal": 0,
+    "imports": 36.3,
+    "gas": 38.1,
+    "nuclear": 12.3,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 10.9
+   }
+  },
+  {
+   "from": "2026-12-04T00:30Z",
+   "to": "2026-12-04T01:00Z",
+   "forecast_gco2_kwh": 203,
+   "index": "high",
+   "mix": {
+    "biomass": 2.7,
+    "coal": 0,
+    "imports": 35.8,
+    "gas": 38.7,
+    "nuclear": 12,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 10.7
+   }
+  },
+  {
+   "from": "2026-12-04T01:00Z",
+   "to": "2026-12-04T01:30Z",
+   "forecast_gco2_kwh": 205,
+   "index": "high",
+   "mix": {
+    "biomass": 2.2,
+    "coal": 0,
+    "imports": 36.5,
+    "gas": 38.9,
+    "nuclear": 12.2,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 10.2
+   }
+  },
+  {
+   "from": "2026-12-04T01:30Z",
+   "to": "2026-12-04T02:00Z",
+   "forecast_gco2_kwh": 197,
+   "index": "high",
+   "mix": {
+    "biomass": 2.1,
+    "coal": 0,
+    "imports": 38.2,
+    "gas": 36.9,
+    "nuclear": 12.7,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 10.1
+   }
+  },
+  {
+   "from": "2026-12-04T02:00Z",
+   "to": "2026-12-04T02:30Z",
+   "forecast_gco2_kwh": 191,
+   "index": "high",
+   "mix": {
+    "biomass": 2,
+    "coal": 0,
+    "imports": 39.9,
+    "gas": 34.8,
+    "nuclear": 13,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 10.2
+   }
+  },
+  {
+   "from": "2026-12-04T02:30Z",
+   "to": "2026-12-04T03:00Z",
+   "forecast_gco2_kwh": 185,
+   "index": "high",
+   "mix": {
+    "biomass": 1.8,
+    "coal": 0,
+    "imports": 42.3,
+    "gas": 32.7,
+    "nuclear": 13.2,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 9.9
+   }
+  },
+  {
+   "from": "2026-12-04T03:00Z",
+   "to": "2026-12-04T03:30Z",
+   "forecast_gco2_kwh": 188,
+   "index": "high",
+   "mix": {
+    "biomass": 1.7,
+    "coal": 0,
+    "imports": 42.5,
+    "gas": 33.1,
+    "nuclear": 13.2,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 9.4
+   }
+  },
+  {
+   "from": "2026-12-04T03:30Z",
+   "to": "2026-12-04T04:00Z",
+   "forecast_gco2_kwh": 186,
+   "index": "high",
+   "mix": {
+    "biomass": 1.8,
+    "coal": 0,
+    "imports": 43,
+    "gas": 32.7,
+    "nuclear": 13.3,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 9.1
+   }
+  },
+  {
+   "from": "2026-12-04T04:00Z",
+   "to": "2026-12-04T04:30Z",
+   "forecast_gco2_kwh": 188,
+   "index": "high",
+   "mix": {
+    "biomass": 1.8,
+    "coal": 0,
+    "imports": 41.5,
+    "gas": 33.6,
+    "nuclear": 13.9,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 9.1
+   }
+  },
+  {
+   "from": "2026-12-04T04:30Z",
+   "to": "2026-12-04T05:00Z",
+   "forecast_gco2_kwh": 187,
+   "index": "high",
+   "mix": {
+    "biomass": 1.9,
+    "coal": 0,
+    "imports": 39.6,
+    "gas": 34.4,
+    "nuclear": 14.7,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 9.3
+   }
+  },
+  {
+   "from": "2026-12-04T05:00Z",
+   "to": "2026-12-04T05:30Z",
+   "forecast_gco2_kwh": 190,
+   "index": "high",
+   "mix": {
+    "biomass": 2.4,
+    "coal": 0,
+    "imports": 34.1,
+    "gas": 37.8,
+    "nuclear": 14.7,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 11
+   }
+  },
+  {
+   "from": "2026-12-04T05:30Z",
+   "to": "2026-12-04T06:00Z",
+   "forecast_gco2_kwh": 195,
+   "index": "high",
+   "mix": {
+    "biomass": 2.8,
+    "coal": 0,
+    "imports": 30.5,
+    "gas": 39.7,
+    "nuclear": 14.7,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 12.1
+   }
+  },
+  {
+   "from": "2026-12-04T06:00Z",
+   "to": "2026-12-04T06:30Z",
+   "forecast_gco2_kwh": 206,
+   "index": "high",
+   "mix": {
+    "biomass": 3.1,
+    "coal": 0,
+    "imports": 25,
+    "gas": 45.2,
+    "nuclear": 13.5,
+    "other": 0,
+    "hydro": 0.1,
+    "solar": 0,
+    "wind": 13.1
    }
   }
  ]

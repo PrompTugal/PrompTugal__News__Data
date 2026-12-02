@@ -3,6 +3,23 @@
  "source": "tfl-status",
  "runs": [
   {
+   "at": "2026-12-02T06:35:05Z",
+   "finished": "2026-12-02T06:35:07Z",
+   "ok": 1,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "status",
+     "url": "https://api.tfl.gov.uk/Line/Mode/tube,overground,elizabeth-line,dlr,tram/Status",
+     "at": "2026-12-02T06:35:07Z",
+     "status": 200,
+     "bytes": 18104,
+     "sha256_prefix": "d242241ae1d14954",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-01T21:17:09Z",
    "finished": "2026-12-01T21:17:15Z",
    "ok": 1,
