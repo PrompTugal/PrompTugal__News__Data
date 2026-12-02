@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-12-02T07:03:50Z",
+ "read_at": "2026-12-02T18:03:51Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-12-02T07:03:50Z",
+  "read_at": "2026-12-02T18:03:51Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,29 +18,77 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1796195030501,
+ "feed_time_ms": 1796234631507,
  "counts": {
-  "airline": 1,
+  "airline": 5,
   "other_aircraft": 0,
   "other_on_ground": 0,
   "by_airline": {
-   "VLG": 1
+   "CFG": 1,
+   "NJE": 1,
+   "TVF": 1,
+   "WZZ": 2
   },
   "by_altitude_band": {
-   "30,000 ft and above": 1
+   "30,000 ft and above": 4,
+   "5,000 to 15,000 ft": 1
   }
  },
  "airline": [
   {
-   "callsign": "VLG2RH",
-   "airline_icao": "VLG",
-   "type": "A320",
-   "alt_ft": 37000,
+   "callsign": "CFG5AL",
+   "airline_icao": "CFG",
+   "type": "A21N",
+   "alt_ft": 34025,
    "on_ground": false,
-   "ground_speed_kt": 454.9,
-   "track_deg": 207.64,
-   "lat": 37.44,
-   "lon": -8.43
+   "ground_speed_kt": 441.6,
+   "track_deg": 50.14,
+   "lat": 37.16,
+   "lon": -7.2
+  },
+  {
+   "callsign": "NJE769E",
+   "airline_icao": "NJE",
+   "type": "CL35",
+   "alt_ft": 10975,
+   "on_ground": false,
+   "ground_speed_kt": 274.2,
+   "track_deg": 282.21,
+   "lat": 36.87,
+   "lon": -8.01
+  },
+  {
+   "callsign": "TVF49ZA",
+   "airline_icao": "TVF",
+   "type": "B738",
+   "alt_ft": 40000,
+   "on_ground": false,
+   "ground_speed_kt": 425.3,
+   "track_deg": 26.99,
+   "lat": 37.35,
+   "lon": -8.49
+  },
+  {
+   "callsign": "WZZ59CV",
+   "airline_icao": "WZZ",
+   "type": "A21N",
+   "alt_ft": 36000,
+   "on_ground": false,
+   "ground_speed_kt": 431.9,
+   "track_deg": 6.65,
+   "lat": 36.97,
+   "lon": -7.72
+  },
+  {
+   "callsign": "WZZ62VA",
+   "airline_icao": "WZZ",
+   "type": "A21N",
+   "alt_ft": 36000,
+   "on_ground": false,
+   "ground_speed_kt": 427.9,
+   "track_deg": 14.62,
+   "lat": 36.7,
+   "lon": -8.08
   }
  ]
 }

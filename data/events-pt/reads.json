@@ -3,6 +3,159 @@
  "source": "events-pt",
  "runs": [
   {
+   "at": "2026-12-02T18:12:53Z",
+   "finished": "2026-12-02T18:13:38Z",
+   "ok": 16,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "agendalx-robots",
+     "url": "https://www.agendalx.pt/robots.txt",
+     "at": "2026-12-02T18:12:55Z",
+     "status": 200,
+     "bytes": 2676,
+     "sha256_prefix": "3073d1e371afb327",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p1",
+     "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=1",
+     "at": "2026-12-02T18:12:57Z",
+     "status": 200,
+     "bytes": 197660,
+     "sha256_prefix": "f93976ff8ce77667",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p2",
+     "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=2",
+     "at": "2026-12-02T18:13:00Z",
+     "status": 200,
+     "bytes": 95492,
+     "sha256_prefix": "ace8a142b9ac02b4",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p3",
+     "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=3",
+     "at": "2026-12-02T18:13:03Z",
+     "status": 200,
+     "bytes": 110958,
+     "sha256_prefix": "3fa0180bec0b3f39",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p4",
+     "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=4",
+     "at": "2026-12-02T18:13:05Z",
+     "status": 200,
+     "bytes": 119001,
+     "sha256_prefix": "263063ee8852e957",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p5",
+     "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=5",
+     "at": "2026-12-02T18:13:08Z",
+     "status": 200,
+     "bytes": 71897,
+     "sha256_prefix": "29ddf7b9a3ebebca",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p6",
+     "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=6",
+     "at": "2026-12-02T18:13:10Z",
+     "status": 200,
+     "bytes": 67579,
+     "sha256_prefix": "845afbf5882b0d53",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p7",
+     "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=7",
+     "at": "2026-12-02T18:13:13Z",
+     "status": 200,
+     "bytes": 62260,
+     "sha256_prefix": "21d0df7d4a094b2e",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p8",
+     "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=8",
+     "at": "2026-12-02T18:13:15Z",
+     "status": 200,
+     "bytes": 59955,
+     "sha256_prefix": "1c8e662465e98a94",
+     "changed": false
+    },
+    {
+     "name": "agendalx-events-p9",
+     "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50&page=9",
+     "at": "2026-12-02T18:13:18Z",
+     "status": 200,
+     "bytes": 39907,
+     "sha256_prefix": "7cdc0dbf3c589551",
+     "changed": false
+    },
+    {
+     "name": "lagos-robots",
+     "url": "https://www.cm-lagos.pt/robots.txt",
+     "at": "2026-12-02T18:13:20Z",
+     "status": 200,
+     "bytes": 285,
+     "sha256_prefix": "848b423d72457bb6",
+     "changed": false
+    },
+    {
+     "name": "lagos-eventos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos",
+     "at": "2026-12-02T18:13:23Z",
+     "status": 200,
+     "bytes": 175675,
+     "sha256_prefix": "aeb9602f0c735659",
+     "changed": "first read"
+    },
+    {
+     "name": "figuras-robots",
+     "url": "https://teatrodasfiguras.pt/robots.txt",
+     "at": "2026-12-02T18:13:25Z",
+     "status": 200,
+     "bytes": 93,
+     "sha256_prefix": "7b51845953bb488e",
+     "changed": false
+    },
+    {
+     "name": "figuras-agenda",
+     "url": "https://teatrodasfiguras.pt/agenda",
+     "at": "2026-12-02T18:13:28Z",
+     "status": 200,
+     "bytes": 416201,
+     "sha256_prefix": "2b159b83a0c0f2a2",
+     "changed": true
+    },
+    {
+     "name": "tavira-robots",
+     "url": "https://cm-tavira.pt/robots.txt",
+     "at": "2026-12-02T18:13:30Z",
+     "status": 404,
+     "bytes": 236,
+     "sha256_prefix": "9448f8a1159c9b14",
+     "changed": false,
+     "no_rules": true
+    },
+    {
+     "name": "tavira-events-p1",
+     "url": "https://cm-tavira.pt/site/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-02&end_date=2027-01-31",
+     "at": "2026-12-02T18:13:33Z",
+     "status": 200,
+     "bytes": 162547,
+     "sha256_prefix": "0fd41b3387c3483b",
+     "changed": false
+    }
+   ]
+  },
+  {
    "at": "2026-12-02T07:05:42Z",
    "finished": "2026-12-02T07:09:57Z",
    "ok": 15,

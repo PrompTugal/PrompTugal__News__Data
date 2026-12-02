@@ -1,17 +1,17 @@
 {
  "source": "contracts-finder",
  "title": "London public contracts (Contracts Finder)",
- "read_at": "2026-12-02T06:32:01Z",
+ "read_at": "2026-12-02T18:05:14Z",
  "place": "london",
  "provenance": {
   "source": "https://www.contractsfinder.service.gov.uk/",
   "page": "https://www.contractsfinder.service.gov.uk/Search",
-  "read_at": "2026-12-02T06:32:01Z",
+  "read_at": "2026-12-02T18:05:14Z",
   "by": "sources/contracts-finder/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "Open Government Licence v3.0, Crown copyright (Crown Commercial Service); credit every value with: \"Contains public sector information licensed under the Open Government Licence v3.0.\" Every OCDS package carries the licence. robots.txt has no rules (page not found). The published search needs no token. Natural persons are not kept (suppliers can be sole traders). Not reviewed by a person.",
   "api": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search",
-  "window_from": "2026-12-01T06:32:01Z",
-  "window_to": "2026-12-02T06:32:01Z",
+  "window_from": "2026-12-01T18:05:14Z",
+  "window_to": "2026-12-02T18:05:14Z",
   "interface": "Contracts Finder published OCDS search (no key)",
   "robots": "https://www.contractsfinder.service.gov.uk/robots.txt answered page not found (no rules), 19 Nov 2026"
  },
@@ -25,42 +25,42 @@
  },
  "about": "Procurement notices that London public bodies published on Contracts Finder in the 24 hours before the read: each with its notice page, stage, title, buyer (as published: mostly public bodies, sometimes an agent publishing for one), the buyer's postcode district, value, award value and deadline, as published. London means the buyer's locality says London or its postcode area lies wholly inside Greater London (E, EC, N, NW, SE, SW, W, WC); bodies in the outer areas that straddle the boundary are not counted. When the locality says London it counts even if the postcode lies outside London: some national bodies publish a non-geographic postcode (HMRC uses SS99, Southend) with a London address. Suppliers and contacts are not kept. Source: Contracts Finder (Crown Commercial Service); OGL v3.0. A weak signal, not an audit.",
  "counts": {
-  "notices_in_window": 138,
-  "london_notices": 26,
+  "notices_in_window": 153,
+  "london_notices": 19,
   "windows_read": 6,
   "windows_full": 0,
   "complete": true,
   "buyers": 18,
   "fields_dropped_wording": 0,
-  "value_gbp_listed": 107904889
+  "value_gbp_listed": 24208713
  },
  "top_buyers": [
   {
+   "buyer": "London Ambulance Service NHS Trust",
+   "notices": 2
+  },
+  {
+   "buyer": "BANK OF ENGLAND",
+   "notices": 1
+  },
+  {
+   "buyer": "Chemonics International, Inc.",
+   "notices": 1
+  },
+  {
+   "buyer": "Costain Group PLC",
+   "notices": 1
+  },
+  {
+   "buyer": "Department for Environment, Food & Rural Affairs",
+   "notices": 1
+  },
+  {
+   "buyer": "Department of Health and Social Care",
+   "notices": 1
+  },
+  {
    "buyer": "DfTc - Department for Transport",
-   "notices": 5
-  },
-  {
-   "buyer": "Government Legal Department",
-   "notices": 3
-  },
-  {
-   "buyer": "SOUTHERN HOUSING",
-   "notices": 2
-  },
-  {
-   "buyer": "TRANSPORT FOR LONDON",
-   "notices": 2
-  },
-  {
-   "buyer": "Cabinet Office",
-   "notices": 1
-  },
-  {
-   "buyer": "Defra",
-   "notices": 1
-  },
-  {
-   "buyer": "DEFRA",
    "notices": 1
   },
   {
@@ -68,35 +68,35 @@
    "notices": 1
   },
   {
+   "buyer": "FCA",
+   "notices": 1
+  },
+  {
    "buyer": "Financial Conduct Authority",
    "notices": 1
   },
   {
-   "buyer": "Home Office",
+   "buyer": "H M REVENUE & CUSTOMS",
    "notices": 1
   },
   {
-   "buyer": "London Ambulance Service NHS Trust",
+   "buyer": "London Borough of Southwark",
    "notices": 1
   },
   {
-   "buyer": "London Borough of Haringey",
+   "buyer": "Medicines and Healthcare Products Regulatory Agency",
    "notices": 1
   },
   {
-   "buyer": "Ministry of Defence",
+   "buyer": "Ministry of Justice",
    "notices": 1
   },
   {
-   "buyer": "National Audit Office",
+   "buyer": "Ofgem",
    "notices": 1
   },
   {
-   "buyer": "The Mayor and Commonalty and Citizens of the City of London",
-   "notices": 1
-  },
-  {
-   "buyer": "Tower Hamlets",
+   "buyer": "Peabody Trust",
    "notices": 1
   },
   {
@@ -104,19 +104,151 @@
    "notices": 1
   },
   {
-   "buyer": "UK Health Security Agency",
+   "buyer": "WANDLE HOUSING ASSOCIATION LIMITED",
    "notices": 1
   }
  ],
  "notices": [
   {
-   "ocid": "ocds-b5fd17-50769917-cf5c-4db8-95c5-a7c6cde74bd7",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/711c89b4-cdfe-4d69-8f30-1eab2de11ab5",
-   "published": "2026-12-01T15:51:09Z",
+   "ocid": "ocds-b5fd17-a2093ba1-1e8c-455b-aee9-031072da5a71",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/6d68bc95-cbc3-4307-88f0-6c841f5b7b17",
+   "published": "2026-12-02T17:57:17Z",
+   "stage": [
+    "award"
+   ],
+   "title": "CoW & EA Provision (Wandsworth Mills)",
+   "buyer": "WANDLE HOUSING ASSOCIATION LIMITED",
+   "buyer_locality": "LONDON",
+   "buyer_postcode_district": "SE1",
+   "status": "complete",
+   "value": {
+    "amount": 280478,
+    "currency": "GBP"
+   },
+   "award_value": {
+    "amount": 280478,
+    "currency": "GBP"
+   },
+   "deadline": "2026-08-31T12:00:00+01:00",
+   "procurement_method": "selective"
+  },
+  {
+   "ocid": "ocds-b5fd17-01dc4881-2986-460f-8762-8258cc88fbf8",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/38d71225-55a4-4b17-ac0b-150463365d7f",
+   "published": "2026-12-02T17:45:04Z",
+   "stage": [
+    "award"
+   ],
+   "title": "2026-074 Heat Networks Consumer panel",
+   "buyer": "Ofgem",
+   "buyer_locality": "London",
+   "buyer_postcode_district": "E14",
+   "status": "complete",
+   "value": {
+    "amount": 280000,
+    "currency": "GBP"
+   },
+   "award_value": {
+    "amount": 280000,
+    "currency": "GBP"
+   },
+   "deadline": "2026-01-01T00:00:00Z",
+   "procurement_method": "open"
+  },
+  {
+   "ocid": "ocds-b5fd17-5d9c60b8-996d-4d2d-b788-4b12b0cc045b",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/d31c2eb4-3b58-4755-9dad-0a25a98ceb54",
+   "published": "2026-12-02T17:16:30Z",
+   "stage": [
+    "award"
+   ],
+   "title": "Hybrid 50% working extra furniture",
+   "buyer": "Financial Conduct Authority",
+   "buyer_locality": "London",
+   "buyer_postcode_district": "E20",
+   "status": "complete",
+   "value": {
+    "amount": 630000,
+    "currency": "GBP"
+   },
+   "award_value": {
+    "amount": 630000,
+    "currency": "GBP"
+   },
+   "deadline": "2026-05-20T12:00:00+01:00",
+   "procurement_method": "selective"
+  },
+  {
+   "ocid": "ocds-b5fd17-d089221a-457d-415e-bd51-55c28db1cbc9",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/245aa664-f1ab-4676-8a19-50904aea6090",
+   "published": "2026-12-02T17:00:22Z",
+   "stage": [
+    "award"
+   ],
+   "title": "PE0565 - Asbestos Services Framework",
+   "buyer": "Peabody Trust",
+   "buyer_locality": "London",
+   "buyer_postcode_district": "SE1",
+   "status": "complete",
+   "value": {
+    "amount": 20000000,
+    "currency": "GBP"
+   },
+   "award_value": {
+    "amount": 20000000,
+    "currency": "GBP"
+   },
+   "deadline": "2026-10-21T00:00:00+01:00",
+   "procurement_method": "selective"
+  },
+  {
+   "ocid": "ocds-b5fd17-f577e4db-a859-4311-8fde-8458bd4ae70a",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/ea6544f3-8583-447f-8d36-f61ecd64e608",
+   "published": "2026-12-02T16:43:03Z",
+   "stage": [
+    "award"
+   ],
+   "title": "LAS ECU - MAN Decontamination Units",
+   "buyer": "London Ambulance Service NHS Trust",
+   "buyer_locality": "London",
+   "buyer_postcode_district": "SE1",
+   "status": "complete",
+   "value": null,
+   "award_value": {
+    "amount": 278000,
+    "currency": "GBP"
+   },
+   "deadline": "2026-10-20T12:00:00+01:00",
+   "procurement_method": "selective"
+  },
+  {
+   "ocid": "ocds-b5fd17-f24e1216-85a4-4af6-9531-45d917c26ada",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/56f060ee-87fd-4778-aaf9-92b7a47d5daa",
+   "published": "2026-12-02T16:18:36Z",
+   "stage": [
+    "award"
+   ],
+   "title": "LAS - Mercedes Conversions",
+   "buyer": "London Ambulance Service NHS Trust",
+   "buyer_locality": "London",
+   "buyer_postcode_district": "SE1",
+   "status": "complete",
+   "value": null,
+   "award_value": {
+    "amount": 2089793,
+    "currency": "GBP"
+   },
+   "deadline": "2026-09-01T12:00:00+01:00",
+   "procurement_method": "selective"
+  },
+  {
+   "ocid": "ocds-b5fd17-32fdae5b-865d-45bb-85af-09dad59827d5",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/f166d3f4-735c-4de2-b53a-dcb6a0f838ff",
+   "published": "2026-12-02T16:03:13Z",
    "stage": [
     "tender"
    ],
-   "title": "CA18722 - Twyford Church of England Academies Trust - Building Cleaning Tender",
+   "title": "CA18772 - Building Cleaning contract for Twyford church of England Academies Trust",
    "buyer": "Twyford C of E Academies Trust",
    "buyer_locality": "Acton",
    "buyer_postcode_district": "W3",
@@ -126,109 +258,43 @@
     "currency": "GBP"
    },
    "award_value": null,
-   "deadline": "2027-01-11T12:00:00Z",
+   "deadline": "2026-12-28T12:00:00Z",
    "procurement_method": "open"
   },
   {
-   "ocid": "ocds-b5fd17-1ca56b33-3904-4c61-98fc-998fe970b4c0",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/37fef88b-a605-4741-a575-e2aea77c5253",
-   "published": "2026-12-01T15:48:47Z",
+   "ocid": "ocds-b5fd17-273c82ff-0ece-43bf-9e4a-0e4d7a11cc14",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/c61a2aad-69ce-4c73-bb5c-b4cb063d0fb6",
+   "published": "2026-12-02T15:57:43Z",
    "stage": [
-    "tender"
+    "award"
    ],
-   "title": "DSP1 1460 Tree Works",
-   "buyer": "London Borough of Haringey",
+   "title": "Highshore Annex (Comber Grove) - Appointment of Structural Consultancy Services",
+   "buyer": "London Borough of Southwark",
    "buyer_locality": "London",
-   "buyer_postcode_district": "N22",
-   "status": "active",
-   "value": {
-    "amount": 90000,
-    "currency": "GBP"
-   },
-   "award_value": null,
-   "deadline": "2026-12-07T15:41:33Z",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-8f015cf9-5be4-4200-84ab-2bc78126a8be",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/aa9f542f-c965-49f1-8352-edaea2d9ab43",
-   "published": "2026-12-01T15:47:19Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Clerk of Works service for Warm Homes Local Grant",
-   "buyer": "TRANSPORT FOR LONDON",
-   "buyer_locality": "LONDON",
-   "buyer_postcode_district": "E16",
+   "buyer_postcode_district": "SE1",
    "status": "complete",
    "value": {
-    "amount": 145540,
+    "amount": 94500,
     "currency": "GBP"
    },
    "award_value": {
-    "amount": 145540,
+    "amount": 94500,
     "currency": "GBP"
    },
-   "deadline": "2026-08-03T00:00:00+01:00",
-   "procurement_method": "selective"
+   "deadline": "2025-10-27T10:30:00Z",
+   "procurement_method": "direct"
   },
   {
-   "ocid": "ocds-b5fd17-f47b8ca3-f572-4913-b78a-c5cd16fab553",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/4f5b5f8b-73eb-4f59-9521-3106d088374e",
-   "published": "2026-12-01T15:46:58Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Provision of Employment Legal Advisory and Litigation Services",
-   "buyer": "Government Legal Department",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SW1H",
-   "status": "complete",
-   "value": {
-    "amount": 26500000,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 4500000,
-    "currency": "GBP"
-   },
-   "deadline": "2026-08-24T14:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-ab4713fe-aa9e-4f93-8e0d-e3990402dae6",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/7f73d4d0-564a-4615-999e-82f5ed7fd4a4",
-   "published": "2026-12-01T15:33:00Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Supply of Pan London Underground Rotating Machines and the performance of related services",
-   "buyer": "TRANSPORT FOR LONDON",
-   "buyer_locality": "LONDON",
-   "buyer_postcode_district": "E20",
-   "status": "complete",
-   "value": {
-    "amount": 58504000,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 58504000,
-    "currency": "GBP"
-   },
-   "deadline": "2026-07-10T15:56:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-29e7f141-5bac-42b6-8403-236048599cfa",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/f1712f2a-96ca-4764-84c6-20aa1c3bf95c",
-   "published": "2026-12-01T14:59:57Z",
+   "ocid": "ocds-b5fd17-34dde750-dbc1-4bbf-8058-d88a5e86bd06",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/92edc091-a193-46aa-977a-782406baeff7",
+   "published": "2026-12-02T15:31:27Z",
    "stage": [
     "planning"
    ],
-   "title": "Biometric Remote Enrolment Trials (Mobile Devices) - Phase 2",
-   "buyer": "Home Office",
+   "title": "Innovation Catalyst Programme: Widening Access to Reading Materials and Support",
+   "buyer": "Ministry of Justice",
    "buyer_locality": "London",
-   "buyer_postcode_district": "SW1P",
+   "buyer_postcode_district": "SW1H",
    "status": "planning",
    "value": null,
    "award_value": null,
@@ -236,464 +302,228 @@
    "procurement_method": null
   },
   {
-   "ocid": "ocds-b5fd17-73b535c4-c455-46b6-8f47-6a4185694be4",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/dc10d7f5-4300-4379-824b-71db4b1ea151",
-   "published": "2026-12-01T14:39:06Z",
+   "ocid": "ocds-b5fd17-cae8d9d2-68a3-42be-8ca9-bce9cd37cdeb",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/12569913-5df9-4458-a131-302a61ced1bc",
+   "published": "2026-12-02T15:26:48Z",
    "stage": [
     "awardUpdate"
    ],
-   "title": "THRE02-B02 Technical Advisors to support the Rail Contract Projects",
-   "buyer": "DfTc - Department for Transport",
-   "buyer_locality": "City of Westminster",
-   "buyer_postcode_district": "SW1P",
+   "title": "Operational Safety, Protection and Restraint Equipment",
+   "buyer": "H M REVENUE & CUSTOMS",
+   "buyer_locality": "LONDON",
+   "buyer_postcode_district": "SS99",
    "status": "complete",
    "value": {
-    "amount": 277094,
+    "amount": 102000,
     "currency": "GBP"
    },
    "award_value": {
-    "amount": 277094,
+    "amount": 42000,
     "currency": "GBP"
    },
-   "deadline": "2024-04-26T17:00:00+01:00",
+   "deadline": "2026-11-20T17:00:00Z",
    "procurement_method": "selective"
   },
   {
-   "ocid": "ocds-b5fd17-05d93596-71f6-4744-9bd9-f3aa950ad54d",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/c3571d34-2dbd-4324-bb7e-3e19fdcdaf9f",
-   "published": "2026-12-01T14:26:55Z",
+   "ocid": "ocds-b5fd17-11ef799a-98f3-4b76-b44d-028a3b9369a9",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/bd5bd039-7b4b-47e7-abf2-c78f540fbe7a",
+   "published": "2026-12-02T14:04:57Z",
    "stage": [
     "award"
    ],
-   "title": "Hearings Procedure",
-   "buyer": "Government Legal Department",
+   "title": "Digital Information Screens",
+   "buyer": "Department of Health and Social Care",
    "buyer_locality": "London",
    "buyer_postcode_district": "SW1H",
    "status": "complete",
    "value": {
-    "amount": 59222,
+    "amount": 58473.46,
     "currency": "GBP"
    },
    "award_value": {
-    "amount": 59222,
+    "amount": 58473.46,
     "currency": "GBP"
    },
-   "deadline": "2026-11-02T17:00:00Z",
+   "deadline": "2026-10-16T17:00:00+01:00",
    "procurement_method": "selective"
   },
   {
-   "ocid": "ocds-b5fd17-6252947c-cb92-468f-9e0b-a3f6979c363f",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/a038946b-53de-4830-ae20-abc6bdcc5648",
-   "published": "2026-12-01T14:20:59Z",
+   "ocid": "ocds-b5fd17-87c08c3d-29da-492b-9bde-aaad0debda27",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/f3ae8428-b7b2-4208-8b47-bb110170a900",
+   "published": "2026-12-02T13:48:37Z",
    "stage": [
     "award"
    ],
-   "title": "JREAP ITHC Award Notice",
-   "buyer": "Ministry of Defence",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "HA6",
-   "status": "complete",
-   "value": {
-    "amount": 18340,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 21332.4,
-    "currency": "GBP"
-   },
-   "deadline": "2026-11-02T17:00:00Z",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-4537a13b-5321-443e-8592-4af6e7a7da33",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/fd202fac-66e7-4559-8e30-342d218c0ad2",
-   "published": "2026-12-01T13:56:26Z",
-   "stage": [
-    "award"
-   ],
-   "title": "TODW Apple Mac Secure OS Design and Build UKHSA",
-   "buyer": "UK Health Security Agency",
-   "buyer_locality": "Canary Wharf",
-   "buyer_postcode_district": "E14",
-   "status": "complete",
-   "value": {
-    "amount": 99200,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 99200,
-    "currency": "GBP"
-   },
-   "deadline": "2026-11-19T12:00:00Z",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-92ab2416-53e3-4fbf-8194-8f0c192db304",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/10d64d33-07d3-4d07-9a9e-847e2b4b7d3e",
-   "published": "2026-12-01T13:26:07Z",
-   "stage": [
-    "award"
-   ],
-   "title": "eDisclosure and Review Services 2",
-   "buyer": "Government Legal Department",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SW1H",
-   "status": "complete",
-   "value": {
-    "amount": 48131.02,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 48131.02,
-    "currency": "GBP"
-   },
-   "deadline": "2026-11-27T12:00:00Z",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-83a0c5a5-a8e1-4e09-a827-ef7f3081fae6",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/5dded4bd-57ce-4239-a463-cc34bb2abd10",
-   "published": "2026-12-01T13:21:58Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Project profession support for rapid delivery of an AI-enabled adviser support trial through Storm",
-   "buyer": "DEFRA",
+   "title": "Changing Responsibilities: Exploring the Shift in Perceptions of Personal Respon",
+   "buyer": "Department for Environment, Food & Rural Affairs",
    "buyer_locality": "London",
    "buyer_postcode_district": "SW1P",
    "status": "complete",
    "value": {
-    "amount": 81858,
+    "amount": 99832.25,
     "currency": "GBP"
    },
    "award_value": {
-    "amount": 81858,
+    "amount": 99832.25,
     "currency": "GBP"
    },
-   "deadline": "2026-12-01T12:00:00Z",
+   "deadline": "2024-02-20T12:00:00Z",
    "procurement_method": "selective"
   },
   {
-   "ocid": "ocds-b5fd17-126dc334-c5e1-43ff-a147-33758138599b",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/9a883eae-efc9-4e86-a9c9-a072b8173394",
-   "published": "2026-12-01T12:40:05Z",
+   "ocid": "ocds-b5fd17-eafccfb5-09c7-404a-b492-de7a63e7fd25",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/e58e91ab-9ca2-4fd7-952a-05a9c298f467",
+   "published": "2026-12-02T13:40:24Z",
    "stage": [
     "award"
    ],
-   "title": "LAS Business Continuity Solution to Replace Fax Machines",
-   "buyer": "London Ambulance Service NHS Trust",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SE1",
-   "status": "complete",
-   "value": {
-    "amount": 86294.18,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 86294.18,
-    "currency": "GBP"
-   },
-   "deadline": "2026-06-08T14:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-2ac6402a-baa9-43f5-9f91-0051901d4a25",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/a96f7bca-bac4-4989-8165-cfa72ce11b8f",
-   "published": "2026-12-01T12:22:08Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Mandatory Water Efficiency Labelling Scheme - Label Generator",
-   "buyer": "Defra",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SW1P",
-   "status": "complete",
-   "value": {
-    "amount": 47750,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 47750,
-    "currency": "GBP"
-   },
-   "deadline": "2026-09-04T12:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-216eea1d-093f-4c94-ac10-fd981bd7749a",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/dc2c4ab2-bfbf-4514-a7ef-f9e0825e4388",
-   "published": "2026-12-01T12:10:13Z",
-   "stage": [
-    "award"
-   ],
-   "title": "THRE0093 Rail Delivery Commercial Support",
+   "title": "THRE0084 Technical Advisor to support Rolling Stock Lease Review",
    "buyer": "DfTc - Department for Transport",
    "buyer_locality": "London",
    "buyer_postcode_district": "SW1P",
    "status": "complete",
    "value": {
-    "amount": 302400,
+    "amount": 157500,
     "currency": "GBP"
    },
    "award_value": {
-    "amount": 302400,
+    "amount": 157500,
     "currency": "GBP"
    },
-   "deadline": "2026-11-16T17:00:00Z",
-   "procurement_method": null
+   "deadline": "2026-10-12T12:00:00+01:00",
+   "procurement_method": "selective"
   },
   {
-   "ocid": "ocds-b5fd17-f882469c-e248-4287-92dc-4f45ec5cf112",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/9348518a-f1c8-4b13-9fca-778d96676ef5",
-   "published": "2026-12-01T11:48:04Z",
+   "ocid": "ocds-b5fd17-0ae89d66-6bf2-4a8c-b1ab-bef7d2ee7b49",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/43db1976-2e90-4050-a3cd-3cc4db5b9cc7",
+   "published": "2026-12-02T12:14:12Z",
    "stage": [
     "award"
    ],
-   "title": "AOMR North Lot 2 Pumped Eel Pass DA-Galliford-CLA Eel Pass Programme",
+   "title": "Statistical Consultancy Services",
+   "buyer": "FCA",
+   "buyer_locality": "London",
+   "buyer_postcode_district": "E20",
+   "status": "complete",
+   "value": {
+    "amount": 174000,
+    "currency": "GBP"
+   },
+   "award_value": {
+    "amount": 174000,
+    "currency": "GBP"
+   },
+   "deadline": "2026-10-26T12:00:00Z",
+   "procurement_method": "selective"
+  },
+  {
+   "ocid": "ocds-b5fd17-16bc5c7a-7bc8-4beb-ad65-cccd34c64070",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/78316389-2c12-4cb1-a823-30fba4282d0c",
+   "published": "2026-12-02T11:58:26Z",
+   "stage": [
+    "award"
+   ],
+   "title": "Enterprise Linux operating system and application server middleware subscription licences 2026-2028",
+   "buyer": "BANK OF ENGLAND",
+   "buyer_locality": "LONDON",
+   "buyer_postcode_district": "EC2R",
+   "status": "complete",
+   "value": {
+    "amount": 25791.86,
+    "currency": "GBP"
+   },
+   "award_value": {
+    "amount": 25791.86,
+    "currency": "GBP"
+   },
+   "deadline": "2026-11-04T17:00:00Z",
+   "procurement_method": "selective"
+  },
+  {
+   "ocid": "ocds-b5fd17-9dcfb2b4-5192-4ce5-992d-49dd11ff85eb",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/dee02055-62ad-4a2d-92eb-66fad78fe5e5",
+   "published": "2026-12-02T11:20:15Z",
+   "stage": [
+    "award"
+   ],
+   "title": "L&W007 - Old Bedford Counterdrain Desilting 2026-2027",
    "buyer": "Environment Agency",
    "buyer_locality": "London",
    "buyer_postcode_district": "SW1P",
    "status": "complete",
    "value": {
-    "amount": 99828.29,
+    "amount": 161616.92,
     "currency": "GBP"
    },
    "award_value": {
-    "amount": 99828.29,
+    "amount": 161616.92,
     "currency": "GBP"
    },
-   "deadline": "2026-07-03T12:00:00+01:00",
+   "deadline": "2026-11-10T17:00:00Z",
    "procurement_method": "selective"
   },
   {
-   "ocid": "ocds-b5fd17-8906c061-fe5d-4481-9acc-871695332666",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/6cb174b5-2d9e-4268-92c9-f0597ce9a8e6",
-   "published": "2026-12-01T11:47:50Z",
+   "ocid": "ocds-b5fd17-f08d251e-5e0f-4a8a-bd37-efae86293197",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/5a2e26e8-1653-4c8e-bbb4-08d950892e1d",
+   "published": "2026-12-02T10:10:12Z",
    "stage": [
-    "award"
+    "tender"
    ],
-   "title": "PD and lead designer for Fire Remediation works",
-   "buyer": "SOUTHERN HOUSING",
-   "buyer_locality": "LONDON",
-   "buyer_postcode_district": "CR0",
-   "status": "complete",
-   "value": {
-    "amount": 14000000,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 14000000,
-    "currency": "GBP"
-   },
-   "deadline": "2025-08-01T13:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-304d5b30-3b7b-4801-bd65-c1c3f8716235",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/ab43bde5-7772-4a75-9ed6-978365c105ca",
-   "published": "2026-12-01T11:35:33Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Microsoft Dynamics Licences",
-   "buyer": "SOUTHERN HOUSING",
-   "buyer_locality": "LONDON",
-   "buyer_postcode_district": "CR0",
-   "status": "complete",
-   "value": {
-    "amount": 1760165.88,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 1760165.88,
-    "currency": "GBP"
-   },
-   "deadline": "2026-11-01T12:00:00Z",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-7503d5cb-33c7-45bc-a6b7-0dfef861260b",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/174d353e-1a95-469c-b2eb-d06964a43c95",
-   "published": "2026-12-01T11:05:19Z",
-   "stage": [
-    "award"
-   ],
-   "title": "CO6196: Supply of Refuse Sacks and Compostable Liners",
-   "buyer": "Tower Hamlets",
+   "title": "SMC JV - HS2 WWH 132kV Transformer procurement",
+   "buyer": "Costain Group PLC",
    "buyer_locality": "London",
-   "buyer_postcode_district": "E1",
-   "status": "complete",
+   "buyer_postcode_district": "EC3A",
+   "status": "active",
    "value": {
-    "amount": 217056,
+    "amount": 1000000,
     "currency": "GBP"
    },
-   "award_value": {
-    "amount": 217056,
-    "currency": "GBP"
-   },
-   "deadline": "2026-08-03T23:59:00+01:00",
-   "procurement_method": "direct"
+   "award_value": null,
+   "deadline": "2026-12-15T13:45:00Z",
+   "procurement_method": null
   },
   {
-   "ocid": "ocds-b5fd17-9cb63608-ed31-4913-8b36-e4be27e73f00",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/b386c34d-ba5d-4249-a378-236a2abf498d",
-   "published": "2026-12-01T10:44:48Z",
-   "stage": [
-    "awardUpdate"
-   ],
-   "title": "CPT_25_47 Print and Design Services",
-   "buyer": "National Audit Office",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SW1W",
-   "status": "complete",
-   "value": {
-    "amount": 100000,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 100000,
-    "currency": "GBP"
-   },
-   "deadline": "2026-02-06T12:00:00Z",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-98852fb9-9624-492d-8bb6-2ec2bdd97c45",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/5793b2d7-cf05-42f2-add7-4acf42d1ae13",
-   "published": "2026-12-01T10:41:32Z",
+   "ocid": "ocds-b5fd17-0c1728a4-da76-4056-a20c-edcb60023a36",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/6b5d5cab-bdfa-42c1-ab26-a8988080c1ce",
+   "published": "2026-12-02T09:05:47Z",
    "stage": [
     "award"
    ],
-   "title": "Technical advice and support for Agentic AI development",
-   "buyer": "Financial Conduct Authority",
+   "title": "Development of MHRA International Plan",
+   "buyer": "Medicines and Healthcare Products Regulatory Agency",
    "buyer_locality": "London",
-   "buyer_postcode_district": "E20",
+   "buyer_postcode_district": "E14",
    "status": "complete",
    "value": {
-    "amount": 700000,
+    "amount": 244520,
     "currency": "GBP"
    },
    "award_value": {
-    "amount": 499024,
+    "amount": 244520,
     "currency": "GBP"
    },
-   "deadline": "2026-09-15T17:00:00+01:00",
+   "deadline": "2026-09-09T12:00:00+01:00",
    "procurement_method": "selective"
   },
   {
-   "ocid": "ocds-b5fd17-61aecbc7-ce5d-4826-baae-0fa031c9d046",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/a15fbf82-f2bf-4c28-ace0-a975fdfb2469",
-   "published": "2026-12-01T10:23:08Z",
+   "ocid": "ocds-b5fd17-ed43a87f-f511-4b28-8158-871ee2643aaf",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/a4ec527d-2e0d-49ce-ba38-f11880a15447",
+   "published": "2026-12-02T02:54:17Z",
    "stage": [
-    "award"
+    "tenderAmendment"
    ],
-   "title": "Strategic Realignment and Organisational Redesign",
-   "buyer": "Cabinet Office",
-   "buyer_locality": "LONDON",
-   "buyer_postcode_district": "SW1A",
-   "status": "complete",
+   "title": "Procurement of Monocrystalline Photovoltaic Solar Modules",
+   "buyer": "Chemonics International, Inc.",
+   "buyer_locality": "Kyiv",
+   "buyer_postcode_district": "EC1M",
+   "status": "active",
    "value": {
-    "amount": 100000,
+    "amount": 1,
     "currency": "GBP"
    },
-   "award_value": {
-    "amount": 100000,
-    "currency": "GBP"
-   },
-   "deadline": "2026-10-23T12:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-99eae704-49a4-4ab6-99cf-08b679b0c121",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/11bf3140-cab4-4ef2-9ddf-c4d72473dd3f",
-   "published": "2026-12-01T10:18:37Z",
-   "stage": [
-    "award"
-   ],
-   "title": "THRE0083 Infrastructure Efficiency and Engineering (IEE) Team Technical Advice Call Off Contract - C",
-   "buyer": "DfTc - Department for Transport",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SW1P",
-   "status": "complete",
-   "value": {
-    "amount": 500000,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 500000,
-    "currency": "GBP"
-   },
-   "deadline": "2026-10-01T12:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-8ee5efc0-25c2-4355-a6eb-1a9aaee99778",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/436a5133-2cc6-4286-9a35-94a4217a4b9d",
-   "published": "2026-12-01T10:17:40Z",
-   "stage": [
-    "award"
-   ],
-   "title": "THRE0083 Infrastructure Efficiency and Engineering (IEE) Team Technical Advice Call Off Contract - C",
-   "buyer": "DfTc - Department for Transport",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SW1P",
-   "status": "complete",
-   "value": {
-    "amount": 600000,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 600000,
-    "currency": "GBP"
-   },
-   "deadline": "2026-10-01T12:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-04eeb6e5-eb2d-4c76-bd95-2b3be6b3a3b6",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/a154f7a3-3ab0-406f-ad8f-4654799a5640",
-   "published": "2026-12-01T10:16:23Z",
-   "stage": [
-    "award"
-   ],
-   "title": "THRE0083 Infrastructure Efficiency and Engineering (IEE) Team Technical Advice Call Off Contract - A",
-   "buyer": "DfTc - Department for Transport",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SW1P",
-   "status": "complete",
-   "value": {
-    "amount": 900000,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 900000,
-    "currency": "GBP"
-   },
-   "deadline": "2026-10-01T12:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-3aafc777-b2fd-4874-a3d2-6991d068bdfd",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/4f2b9269-c8aa-4933-91aa-c9cd0d734167",
-   "published": "2026-12-01T09:38:54Z",
-   "stage": [
-    "award"
-   ],
-   "title": "FPEP Office Furniture",
-   "buyer": "The Mayor and Commonalty and Citizens of the City of London",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "EC2P",
-   "status": "complete",
-   "value": {
-    "amount": 1768010,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 1768010,
-    "currency": "GBP"
-   },
-   "deadline": "2026-08-03T12:00:00+01:00",
-   "procurement_method": "selective"
+   "award_value": null,
+   "deadline": "2026-12-08T15:00:00Z",
+   "procurement_method": "open"
   }
  ]
 }

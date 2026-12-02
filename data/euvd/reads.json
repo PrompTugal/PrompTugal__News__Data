@@ -3,6 +3,222 @@
  "source": "euvd",
  "runs": [
   {
+   "at": "2026-12-02T18:09:03Z",
+   "finished": "2026-12-02T18:12:53Z",
+   "ok": 23,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "robots-euvd",
+     "url": "https://euvd.enisa.europa.eu/robots.txt",
+     "at": "2026-12-02T18:09:12Z",
+     "status": 200,
+     "bytes": 67,
+     "sha256_prefix": "90d24bc3bf698ac1",
+     "changed": false
+    },
+    {
+     "name": "robots-services",
+     "url": "https://euvdservices.enisa.europa.eu/robots.txt",
+     "at": "2026-12-02T18:09:22Z",
+     "status": 404,
+     "bytes": 196,
+     "sha256_prefix": "80c3fe2ae1062abf",
+     "changed": false,
+     "no_rules": true
+    },
+    {
+     "name": "latest",
+     "url": "https://euvdservices.enisa.europa.eu/api/lastvulnerabilities",
+     "at": "2026-12-02T18:09:32Z",
+     "status": 200,
+     "bytes": 9057,
+     "sha256_prefix": "34fdfcbc67bd037e",
+     "changed": true
+    },
+    {
+     "name": "exploited",
+     "url": "https://euvdservices.enisa.europa.eu/api/exploitedvulnerabilities",
+     "at": "2026-12-02T18:09:42Z",
+     "status": 200,
+     "bytes": 10587,
+     "sha256_prefix": "cd6c991001ea15a5",
+     "changed": true
+    },
+    {
+     "name": "exploited-total",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?exploited=true&size=1&page=0",
+     "at": "2026-12-02T18:09:52Z",
+     "status": 200,
+     "bytes": 1358,
+     "sha256_prefix": "bf5a9460a4837491",
+     "changed": true
+    },
+    {
+     "name": "updated-0",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=0",
+     "at": "2026-12-02T18:10:02Z",
+     "status": 200,
+     "bytes": 131749,
+     "sha256_prefix": "4ce5638c7f992ca0",
+     "changed": true
+    },
+    {
+     "name": "updated-1",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=1",
+     "at": "2026-12-02T18:10:12Z",
+     "status": 200,
+     "bytes": 140724,
+     "sha256_prefix": "c14d70031b6cea43",
+     "changed": true
+    },
+    {
+     "name": "updated-2",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=2",
+     "at": "2026-12-02T18:10:22Z",
+     "status": 200,
+     "bytes": 148381,
+     "sha256_prefix": "2bed0c91d2e6e89c",
+     "changed": true
+    },
+    {
+     "name": "updated-3",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=3",
+     "at": "2026-12-02T18:10:32Z",
+     "status": 200,
+     "bytes": 153877,
+     "sha256_prefix": "59117ac2f3efb834",
+     "changed": true
+    },
+    {
+     "name": "updated-4",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=4",
+     "at": "2026-12-02T18:10:42Z",
+     "status": 200,
+     "bytes": 151790,
+     "sha256_prefix": "cd533cada1081acc",
+     "changed": true
+    },
+    {
+     "name": "updated-5",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=5",
+     "at": "2026-12-02T18:10:52Z",
+     "status": 200,
+     "bytes": 154206,
+     "sha256_prefix": "632e8ddc09dad699",
+     "changed": true
+    },
+    {
+     "name": "updated-6",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=6",
+     "at": "2026-12-02T18:11:02Z",
+     "status": 200,
+     "bytes": 222271,
+     "sha256_prefix": "1c6df9794a223750",
+     "changed": true
+    },
+    {
+     "name": "updated-7",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=7",
+     "at": "2026-12-02T18:11:12Z",
+     "status": 200,
+     "bytes": 323734,
+     "sha256_prefix": "929da78276b59cc8",
+     "changed": true
+    },
+    {
+     "name": "updated-8",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=8",
+     "at": "2026-12-02T18:11:22Z",
+     "status": 200,
+     "bytes": 155354,
+     "sha256_prefix": "0f107b96fcea8e14",
+     "changed": true
+    },
+    {
+     "name": "updated-9",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=9",
+     "at": "2026-12-02T18:11:32Z",
+     "status": 200,
+     "bytes": 176868,
+     "sha256_prefix": "96308cd1e9b1e710",
+     "changed": true
+    },
+    {
+     "name": "updated-10",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=10",
+     "at": "2026-12-02T18:11:42Z",
+     "status": 200,
+     "bytes": 126021,
+     "sha256_prefix": "5f5c468b0d5fa495",
+     "changed": true
+    },
+    {
+     "name": "updated-11",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=11",
+     "at": "2026-12-02T18:11:52Z",
+     "status": 200,
+     "bytes": 143050,
+     "sha256_prefix": "f2db8cd50d000bd1",
+     "changed": true
+    },
+    {
+     "name": "updated-12",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=12",
+     "at": "2026-12-02T18:12:02Z",
+     "status": 200,
+     "bytes": 146435,
+     "sha256_prefix": "6322d98d7a12a031",
+     "changed": true
+    },
+    {
+     "name": "updated-13",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=13",
+     "at": "2026-12-02T18:12:12Z",
+     "status": 200,
+     "bytes": 140788,
+     "sha256_prefix": "4594101d320696fa",
+     "changed": true
+    },
+    {
+     "name": "updated-14",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=14",
+     "at": "2026-12-02T18:12:22Z",
+     "status": 200,
+     "bytes": 164420,
+     "sha256_prefix": "55ff7e1bf9fa861a",
+     "changed": true
+    },
+    {
+     "name": "updated-15",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=15",
+     "at": "2026-12-02T18:12:32Z",
+     "status": 200,
+     "bytes": 157799,
+     "sha256_prefix": "1764c83d13920400",
+     "changed": true
+    },
+    {
+     "name": "updated-16",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=16",
+     "at": "2026-12-02T18:12:42Z",
+     "status": 200,
+     "bytes": 122858,
+     "sha256_prefix": "067509011f25195c",
+     "changed": true
+    },
+    {
+     "name": "updated-17",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-01&toUpdatedDate=2026-12-02&size=100&page=17",
+     "at": "2026-12-02T18:12:52Z",
+     "status": 200,
+     "bytes": 142847,
+     "sha256_prefix": "297142e719e73af0",
+     "changed": "first read"
+    }
+   ]
+  },
+  {
    "at": "2026-12-02T07:13:18Z",
    "finished": "2026-12-02T07:16:52Z",
    "ok": 22,

@@ -3,6 +3,32 @@
  "source": "ipma-uv",
  "runs": [
   {
+   "at": "2026-12-02T18:04:24Z",
+   "finished": "2026-12-02T18:04:29Z",
+   "ok": 2,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "distrits-islands",
+     "url": "https://api.ipma.pt/open-data/distrits-islands.json",
+     "at": "2026-12-02T18:04:26Z",
+     "status": 200,
+     "bytes": 10071,
+     "sha256_prefix": "fe67afbdef8527b7",
+     "changed": false
+    },
+    {
+     "name": "uv",
+     "url": "https://api.ipma.pt/open-data/forecast/meteorology/uv/uv.json",
+     "at": "2026-12-02T18:04:29Z",
+     "status": 200,
+     "bytes": 20100,
+     "sha256_prefix": "a8eabbe60e8ac920",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-02T07:04:10Z",
    "finished": "2026-12-02T07:04:15Z",
    "ok": 2,
