@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-12-01T07:03:57Z",
+ "read_at": "2026-12-02T07:03:50Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-12-01T07:03:57Z",
+  "read_at": "2026-12-02T07:03:50Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,43 +18,29 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1796108638005,
+ "feed_time_ms": 1796195030501,
  "counts": {
-  "airline": 2,
+  "airline": 1,
   "other_aircraft": 0,
   "other_on_ground": 0,
   "by_airline": {
-   "RYR": 1,
    "VLG": 1
   },
   "by_altitude_band": {
-   "30,000 ft and above": 2
+   "30,000 ft and above": 1
   }
  },
  "airline": [
   {
-   "callsign": "RYR72MQ",
-   "airline_icao": "RYR",
-   "type": "B738",
-   "alt_ft": 36000,
-   "on_ground": false,
-   "ground_speed_kt": 395.9,
-   "track_deg": 5.65,
-   "lat": 37.35,
-   "lon": -7.71
-  },
-  {
-   "callsign": "VLG5MR",
+   "callsign": "VLG2RH",
    "airline_icao": "VLG",
    "type": "A320",
-   "alt_ft": 35000,
+   "alt_ft": 37000,
    "on_ground": false,
-   "ground_speed_kt": 480.8,
-   "track_deg": 207.63,
-   "lat": 37.26,
-   "lon": -8.54
+   "ground_speed_kt": 454.9,
+   "track_deg": 207.64,
+   "lat": 37.44,
+   "lon": -8.43
   }
- ],
- "stale": true,
- "stale_note": "adsb.lol could not be read at 2026-12-01T18:03:58Z; these values are from the last read, at read_at."
+ ]
 }

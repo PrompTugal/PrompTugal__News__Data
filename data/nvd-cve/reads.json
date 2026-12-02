@@ -3,6 +3,32 @@
  "source": "nvd-cve",
  "runs": [
   {
+   "at": "2026-12-02T07:05:03Z",
+   "finished": "2026-12-02T07:05:17Z",
+   "ok": 2,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "modified-0",
+     "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=2026-12-01T00:00:00.000&lastModEndDate=2026-12-02T07:05:03.000&resultsPerPage=2000&startIndex=0",
+     "at": "2026-12-02T07:05:10Z",
+     "status": 200,
+     "bytes": 7740743,
+     "sha256_prefix": "76a17a2a73db7030",
+     "changed": true
+    },
+    {
+     "name": "modified-1",
+     "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?lastModStartDate=2026-12-01T00:00:00.000&lastModEndDate=2026-12-02T07:05:03.000&resultsPerPage=2000&startIndex=2000",
+     "at": "2026-12-02T07:05:17Z",
+     "status": 200,
+     "bytes": 444966,
+     "sha256_prefix": "b008ad05ce3d236b",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-01T18:05:06Z",
    "finished": "2026-12-01T18:05:21Z",
    "ok": 2,
