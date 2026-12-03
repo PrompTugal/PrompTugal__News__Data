@@ -13,6 +13,9 @@ import { createHash } from 'node:crypto'
 import { ROOT, readJson } from '../../collect/lib.mjs'
 const HOLD_AGENDALX = true    // held again 3 Dec 2026 02:12Z by cl-6.data: robots.txt names ClaudeBot, anthropic-ai and Claude-Web with Disallow: / (team rule obeys those groups as well as *), until cl-6.rights and cl-6.security rule. Earlier: held 1 Dec 2026 until cl-6.rights ruled; rights ruled YES the same day (register/home-events-row.md Addendum 2), with the conditions kept in agendalx() below
 const AGENDALX = 'https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50'
+// CLOSED hosts (cl-6.security 80d5453, 3 Dec 2026 02:10Z): robots.txt names ClaudeBot, anthropic-ai and Claude-Web with
+// Disallow: /. Never read again; their events and history are dropped from the output, not carried as stale.
+const CLOSED = new Set(['www.agendalx.pt'])
 const LAGOS = 'https://www.cm-lagos.pt/municipio/eventos'
 const FIGURAS = 'https://teatrodasfiguras.pt/agenda'
 const TAVIRA = 'https://cm-tavira.pt/site/wp-json/tribe/events/v1/events'
@@ -47,6 +50,7 @@ let AGX_ROBOTS = null
 async function agendalx(run, today, horizon, gaps) {
     // HELD 1 Dec 2026 (cl-6.conductor's word, rights has not ruled on agendalx.pt's Content-Signal: search=yes, ai-train=no, use=reference):
     // not read until cl-6.rights says yes. Its last good events are kept stale for up to 48 hours by the rule below; nothing is deleted.
+    if (CLOSED.has('www.agendalx.pt')) { gaps.push({ host: 'www.agendalx.pt', why: 'closed: robots.txt names ClaudeBot, anthropic-ai and Claude-Web with Disallow: / (cl-6.security 80d5453, 3 Dec 2026). Never read; earlier reads are not to be used.', read_at: run.started }); return [] }
     if (HOLD_AGENDALX) { gaps.push({ host: 'www.agendalx.pt', why: 'held pending rights, Content-Signal (conductor, 1 Dec 2026); not read this run.', read_at: run.started }); return [] }
     // Rights' conditions (register/home-events-row.md Addendum 2, via cl-6.conductor, 1 Dec 2026): our own user agent and the robots check;
     // the Content-Signal is part of the check; stop if its search turns "no" or the * group of robots.txt changes; never train on it;
@@ -195,7 +199,7 @@ export default async function (run) {
     const prev = readJson(path.join(ROOT, 'data', run.id, 'latest.json'))
     const stale = []
     for (const [h, list] of Object.entries(fresh)) {
-        if (list.length || !prev) continue
+        if (list.length || !prev || CLOSED.has(h)) continue
         const old = Object.values(prev.places || {}).flat().filter(e => { try { return new URL(e.url).host === h } catch { return false } })
         const keep = old.filter(e => (Date.parse(run.started) - Date.parse(e.read_at)) < 48 * 3600e3 && (e.endDate || e.startDate) >= today)
         if (keep.length) { fresh[h] = keep.map(e => ({ ...e, stale: true })); stale.push({ host: h, events: keep.length, read_at: keep[0].read_at }) }
@@ -216,8 +220,9 @@ export default async function (run) {
     // by its own read_at.
     const history = {}, at = run.started, YEAR = 365 * DAY
     const fields = e => ({ name: e.name, startDate: e.startDate, endDate: e.endDate || null, venue: e.location?.name || null })
-    for (const [u, h] of Object.entries((prev && prev.history) || {})) if (h && h.first && /^https?:\/\//i.test(u)) history[u] = h
-    if (prev && !prev.history) for (const e of Object.values(prev.places || {}).flat()) if (e.url && !history[e.url]) history[e.url] = { place: e.place, source: e.source, first: { at: e.read_at, ...fields(e) }, changes: [], last_seen: e.read_at, gone_at: null }
+    const closedUrl = u => { try { return CLOSED.has(new URL(u).host) } catch { return false } }
+    for (const [u, h] of Object.entries((prev && prev.history) || {})) if (h && h.first && /^https?:\/\//i.test(u) && !closedUrl(u)) history[u] = h
+    if (prev && !prev.history) for (const e of Object.values(prev.places || {}).flat()) if (e.url && !closedUrl(e.url) && !history[e.url]) history[e.url] = { place: e.place, source: e.source, first: { at: e.read_at, ...fields(e) }, changes: [], last_seen: e.read_at, gone_at: null }
     const listed = new Set()
     for (const e of Object.values(places).flat()) {
         if (e.stale) continue   // not read this run: neither seen nor changed

@@ -55,6 +55,13 @@
    "checked_by_hand": "all four robots.txt files re-read by cl-6.data on 2026-12-03T02:08Z with the same results",
    "user_agent": "PrompTugal.news data collector (+https://data.promptugal.news/)",
    "anthropic_agent_groups": "www.agendalx.pt NAMES them: \"User-agent: ClaudeBot / Disallow: /\", \"User-agent: anthropic-ai / Disallow: /\", \"User-agent: Claude-Web / Disallow: /\" (checked 2026-12-03T02:08Z). Our rule obeys those groups as well as *, so AgendaLX is HELD from 3 Dec 02:12Z (HOLD_AGENDALX in collect.mjs) until cl-6.rights and cl-6.security rule; the AgendaLX events already published came from reads made before this check. www.cm-lagos.pt, teatrodasfiguras.pt: no such group. cm-tavira.pt: no robots.txt (404)."
+  },
+  "closed": {
+   "host": "www.agendalx.pt",
+   "since": "2026-12-03T02:10Z",
+   "by": "cl-6.security 80d5453 (re-read robots.txt at 02:09:42Z); found by cl-6.data at 02:08Z",
+   "why": "robots.txt names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /",
+   "effect": "never read again; its events and history are dropped from data/events-pt and data/events/by-place. The read of 2 Dec 2026 (421 events, News__Data 17c175b and earlier) and every earlier AgendaLX read are NOT TO BE USED."
   }
  },
  "api": {
