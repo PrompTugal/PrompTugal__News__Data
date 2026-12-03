@@ -3,6 +3,32 @@
  "source": "base-gov-pt",
  "runs": [
   {
+   "at": "2026-12-03T03:02:25Z",
+   "finished": "2026-12-03T03:02:28Z",
+   "ok": 1,
+   "failed": 1,
+   "reads": [
+    {
+     "name": "robots",
+     "url": "https://dados.gov.pt/robots.txt",
+     "at": "2026-12-03T03:02:25Z",
+     "status": 500,
+     "bytes": 200629,
+     "sha256_prefix": "395bddfc137cff1c",
+     "changed": "first read"
+    },
+    {
+     "name": "dataset",
+     "url": "https://dados.gov.pt/api/1/datasets/66d72d488ca4b7cb2de28712/",
+     "at": "2026-12-03T03:02:28Z",
+     "status": 200,
+     "bytes": 46287,
+     "sha256_prefix": "f2fb358ddd5c0a69",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-02T18:04:01Z",
    "finished": "2026-12-02T18:04:05Z",
    "ok": 1,
