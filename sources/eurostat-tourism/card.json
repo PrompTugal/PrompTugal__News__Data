@@ -32,7 +32,18 @@
   "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged. The reuse policy of the European Commission is implemented by the Decision of 12 December 2011.",
   "quote_lang": "en",
   "republish": "yes, with the source acknowledged (\"Source: Eurostat\", dataset code and link)",
-  "open_question": "The page named in the brief (https://ec.europa.eu/eurostat/about-us/policies/copyright) answers 404 now; the notice was read at the address above. The notice says individual documents may carry their own conditions; none was seen on these tables. security@PrompTugal.dinis to review."
+  "open_question": "The page named in the brief (https://ec.europa.eu/eurostat/about-us/policies/copyright) answers 404 now; the notice was read at the address above. The notice says individual documents may carry their own conditions; none was seen on these tables. security@PrompTugal.dinis to review.",
+  "obtained": {
+   "host": "ec.europa.eu",
+   "paths": [
+    "/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nin2",
+    "/eurostat/api/dissemination/statistics/1.0/data/tour_occ_ninraw",
+    "/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nim"
+   ],
+   "how": "Eurostat dissemination API (documented, no key), 3 requests a read, at the 07:03 and 18:03 UTC wakes; last read 2026-12-02T18:04:42Z, all HTTP 200",
+   "robots": "ec.europa.eu/robots.txt HTTP 200 when checked by hand on 2026-12-03T02:08Z: the User-agent * group disallows several /eurostat/ paths (/eurostat/SDMX/diss-web/rest/, /eurostat/tgm/, /eurostat/search, /eurostat/fr/, /eurostat/de/ and others) but none matches /eurostat/api/dissemination/, so the paths read are allowed. The collector does not check robots.txt at each read; the check is by hand.",
+   "user_agent": "PrompTugal.news data collector (+https://data.promptugal.news/)"
+  }
  },
  "attribution": {
   "text": "Source: Eurostat",

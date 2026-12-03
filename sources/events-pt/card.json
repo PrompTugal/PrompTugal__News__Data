@@ -19,7 +19,42 @@
   "quote": "User-agent: * Content-Signal: search=yes,ai-train=no,use=reference Allow: /",
   "quote_lang": "en",
   "republish": "unclear: no licence found; reference use with attribution and a link to each event's page",
-  "open_question": "No reuse terms were found on agendalx.pt, lisboa.pt (403), cm-lagos.pt, teatrodasfiguras.pt or cm-tavira.pt. Dinis to decide whether to republish on this basis, or to ask the four publishers (Câmara Municipal de Lisboa, Câmara Municipal de Lagos, Teatro das Figuras, Câmara Municipal de Tavira). The Autódromo Internacional do Algarve terms forbid reuse, so it is not read."
+  "open_question": "No reuse terms were found on agendalx.pt, lisboa.pt (403), cm-lagos.pt, teatrodasfiguras.pt or cm-tavira.pt. Dinis to decide whether to republish on this basis, or to ask the four publishers (Câmara Municipal de Lisboa, Câmara Municipal de Lagos, Teatro das Figuras, Câmara Municipal de Tavira). The Autódromo Internacional do Algarve terms forbid reuse, so it is not read.",
+  "obtained": {
+   "hosts": {
+    "www.agendalx.pt": {
+     "paths": [
+      "/robots.txt",
+      "/wp-json/agendalx/v1/events?per_page=50&page=N"
+     ],
+     "robots": "checked by the collector at each read: HTTP 200, User-agent * Allow: /, Content-Signal search=yes, ai-train=no, use=reference; the stored * group sha256 prefix f6b987036873032e has not changed (last 2026-12-02T18:12:53Z)"
+    },
+    "www.cm-lagos.pt": {
+     "paths": [
+      "/robots.txt",
+      "/municipio/eventos"
+     ],
+     "robots": "checked by the collector at each read: HTTP 200; the * group disallows only Joomla system folders (/administrator/, /cache/, /tmp/ and others), not /municipio/eventos"
+    },
+    "teatrodasfiguras.pt": {
+     "paths": [
+      "/robots.txt",
+      "/agenda"
+     ],
+     "robots": "checked by the collector at each read: HTTP 200, User-Agent * Allow: /, Disallow: /private/ only"
+    },
+    "cm-tavira.pt": {
+     "paths": [
+      "/robots.txt",
+      "/site/wp-json/tribe/events/v1/events?per_page=50&page=N&start_date=..&end_date=.."
+     ],
+     "robots": "checked by the collector at each read: HTTP 404, so no rules are published (RFC 9309 section 2.3.1.3: the crawler may access any resource)"
+    }
+   },
+   "how": "at the 07:03 and 18:03 UTC wakes, AgendaLX at most twice a day (rights Addendum 2); last read 2026-12-02T18:12:53Z",
+   "checked_by_hand": "all four robots.txt files re-read by cl-6.data on 2026-12-03T02:08Z with the same results",
+   "user_agent": "PrompTugal.news data collector (+https://data.promptugal.news/)"
+  }
  },
  "api": {
   "latest": "https://data.promptugal.news/api/v1/events-pt/latest.json",

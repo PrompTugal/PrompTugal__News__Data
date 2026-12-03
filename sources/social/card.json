@@ -19,7 +19,18 @@
   "quote": "Crawling the public parts of the API is allowed. HTTP 429 (\"backoff\") status codes are used for rate-limiting. Up to a handful concurrent requests should be ok.",
   "quote_lang": "en",
   "republish": "links and metadata only, credited to the organisation, under the platform's terms; no post text or media republished",
-  "open_question": "Dinis to confirm the Bluesky terms (https://bsky.social/about/support/tos) are enough for links plus metadata, and which more organisation accounts to add (register/social-accounts.json notes)."
+  "open_question": "Dinis to confirm the Bluesky terms (https://bsky.social/about/support/tos) are enough for links plus metadata, and which more organisation accounts to add (register/social-accounts.json notes).",
+  "obtained": {
+   "host": "public.api.bsky.app",
+   "paths": [
+    "/xrpc/app.bsky.feed.getAuthorFeed?actor=<organisation handle>&filter=posts_no_replies&limit=30 (5 organisations)",
+    "/xrpc/app.bsky.feed.searchPosts?q=<keyword> (5 searches; all answer 403, respected and kept as gaps)"
+   ],
+   "how": "Bluesky public AppView API, no sign-in, at the 07:03 and 18:03 UTC wakes; last read 2026-12-02T18:05:29Z",
+   "robots": "public.api.bsky.app/robots.txt HTTP 200 when checked by hand on 2026-12-03T02:08Z: User-agent * Allow: / (\"Crawling the public parts of the API is allowed\"; 429 means back off). The collector does not check robots.txt at each read; the check is by hand. The 403 on searchPosts is treated as a refusal whatever robots.txt says.",
+   "mastodon": "no Mastodon account is read at present (0 posts)",
+   "user_agent": "PrompTugal.news data collector (+https://data.promptugal.news/)"
+  }
  },
  "api": {
   "latest": "https://data.promptugal.news/api/v1/social/latest.json",
