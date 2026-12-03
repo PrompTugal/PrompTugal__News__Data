@@ -19,8 +19,20 @@
   "quote": "\"license\": \"other-pd\", \"license_title\": \"Outra (Domínio Público)\"; \"description\": \"Contratos de 2012 a 2026 integração registada no Portal Base em www.base.gov.pt pelas entidades adjudicantes\"; \"frequency\": \"weekly\"",
   "quote_lang": "pt",
   "republish": "yes: published by IMPIC as public domain on dados.gov.pt; we attribute IMPIC and keep the link to each contract on base.gov.pt",
-  "robots": "dados.gov.pt/robots.txt answered with an HTML error page (HTTP 500) on 18 Nov 2026, so no rule was readable; we use only its documented public dataset API and the file link it gives. base.gov.pt has no robots.txt (404) and is not read: its own search answered civic.b@ with a firewall alert, treated as a refusal.",
-  "open_question": "Personal data: contracts name sole traders. The licence is public domain, but data protection law still applies to what we republish. We keep no natural person's name or NIF (see docs/threat-models/base-gov-pt.md); Dinis to confirm that rule."
+  "robots": "dados.gov.pt/robots.txt answered HTTP 500 with an HTML error page on 18 Nov 2026 and again on 3 Dec 2026 at 02:06:10Z (checked by hand by cl-6.data). Under RFC 9309 section 2.3.1.4 a 5xx answer means the crawler must assume complete disallow (for up to 30 days). The collector did not apply that rule: it reads the documented dataset API and the file link it gives without checking robots.txt. Raised by cl-6.rights (f3d59ee); cl-6.security is ruling. base.gov.pt has no robots.txt (404) and is not read: its own search answered civic.b@ with a firewall alert, treated as a refusal.",
+  "open_question": "Personal data: contracts name sole traders. The licence is public domain, but data protection law still applies to what we republish. We keep no natural person's name or NIF (see docs/threat-models/base-gov-pt.md); Dinis to confirm that rule.",
+  "obtained": {
+   "host": "dados.gov.pt",
+   "dataset_api": "https://dados.gov.pt/api/1/datasets/66d72d488ca4b7cb2de28712/ (read at every wake, 07:03 and 18:03 UTC, one request; last 2026-12-02T18:04:01Z, HTTP 200)",
+   "file": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100608-43775856/contratos2026.zip",
+   "file_read_at": "2026-11-29T18:04:23Z",
+   "file_status": 200,
+   "file_bytes": 72697555,
+   "file_modified_by_impic": "2026-11-29T10:06:08Z",
+   "robots_txt_status_at_reads": "500 (as checked 18 Nov and 3 Dec 2026; not checked by the collector at each read)",
+   "user_agent": "PrompTugal.news data collector (+https://data.promptugal.news/)"
+  },
+  "hold": "Held from 3 Dec 2026 02:10Z by cl-6.data until cl-6.security rules: not read at the wakes; the last read (17c175b) stays published."
  },
  "api": {
   "latest": "https://data.promptugal.news/api/v1/base-gov-pt/latest.json",
