@@ -260,18 +260,17 @@ export default async function (run) {
         if (!listed.has(u) && !h.gone_at && readHosts.has(host) && String(cur.endDate || cur.startDate).slice(0, 10) >= today) { h.gone_at = at; h.changes.push({ at, field: 'listed', from: true, to: false }) }
         if (Date.parse(cur.endDate || cur.startDate) < Date.parse(at) - YEAR) delete history[u]
     }
-    const by_source = { 'www.agendalx.pt': 0, 'www.cm-lagos.pt': 0, 'teatrodasfiguras.pt': 0, 'cm-tavira.pt': 0 }
+    const by_source = { 'www.cm-lagos.pt': 0, 'teatrodasfiguras.pt': 0, 'cm-tavira.pt': 0 }
     for (const e of all) if (seen.has(e.url)) by_source[new URL(e.url).host] = (by_source[new URL(e.url).host] || 0) + 1
     return { source: run.id, title: run.card.title, read_at: run.started,
-        provenance: run.prov({ source: AGENDALX, sources: [
+        provenance: run.prov({ source: LAGOS, sources: [
             { host: 'www.agendalx.pt', what: 'Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)', route: AGENDALX, terms: 'No terms page found. robots.txt (read 18 Nov 2026) allows all paths and sets "Content-Signal: search=yes,ai-train=no,use=reference": reference use with the source named and linked; no AI training.' },
             { host: 'www.cm-lagos.pt', what: 'Câmara Municipal de Lagos, events list', route: LAGOS, terms: 'No terms page found. robots.txt (read 18 Nov 2026) disallows only administrative folders, not /municipio/eventos.' },
             { host: 'teatrodasfiguras.pt', what: 'Teatro das Figuras, Faro (municipal theatre), agenda page', route: FIGURAS, terms: 'No terms of use page found (its information pages are directions, opening hours, privacy and cookies only). robots.txt (read 18 Nov 2026) allows all but /private/. The footer says "Todos os direitos reservados". Titles, dates and links only; each event links to its page.' },
-            { host: 'cm-tavira.pt', what: 'Câmara Municipal de Tavira, events (Events Calendar REST route)', route: TAVIRA, terms: 'No terms of use page found (only a privacy policy). No robots.txt (404, read 18 Nov 2026). The route is advertised in the events page head (link to /site/wp-json/tribe/events/v1/). The footer says "Todos os direitos reservados". Titles, dates, venues and organisers only; each event links to its page.' }] }),
+            { host: 'cm-tavira.pt', what: 'Câmara Municipal de Tavira, events (Events Calendar REST route)', route: TAVIRA, terms: 'No terms of use page found (only a privacy policy). No robots.txt (404, read 18 Nov 2026). The route is advertised in the events page head (link to /site/wp-json/tribe/events/v1/). The footer says "Todos os direitos reservados". Titles, dates, venues and organisers only; each event links to its page.' }].filter(x => !CLOSED.has(x.host)) }),
         about: `Events on now or starting within ${WINDOW_DAYS} days (to ${horizon}) in the places listed, as schema.org Event records, each with its source URL and the time read. Dates are as the source gives them (Lisbon time; a time is added only where a single start hour is shown); a long-running event shows its first and last day. organizer is null where the source does not name an organiser (the agenda's publisher is in source). A dated record read by code, not a ticketing or booking service: check the organiser before travelling.`,
         counts: { events: Object.values(places).reduce((n, p) => n + p.length, 0), places: Object.keys(places).length, by_source, dropped_duplicates_or_unknown_place: dropped },
         ...(stale.length ? { stale_note: 'These hosts could not be read this run; their events are from the last good read (each has stale: true and its own read_at), kept for at most 48 hours.', stale } : {}),
         history_rolling_starts: { marked: Object.values(history).reduce((n, h) => n + h.changes.filter(c => c.rolling).length, 0), about: 'Start-date changes marked rolling: true, where the source shows a running event as starting on the day it is read (the end unchanged). Kept as changes; not the organiser moving the event.' },
-        agendalx_robots: AGX_ROBOTS,
         places, gaps, history_from: (prev && prev.history_from) || (prev && prev.read_at) || at, history }
 }
