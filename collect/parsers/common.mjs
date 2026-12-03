@@ -46,15 +46,15 @@ export function decode(bytes, hint) {
 // cell by cell, in every kept text (cl-6.security 3415093): e-mail addresses and Portuguese phone numbers are replaced
 const EMAIL_G = /[\w.+-]+@[\w-]+\.[\w.-]+/g
 const PHONE_G = /(\+351\s?)?(?<!\d)[29]\d{2}\s?\d{3}\s?\d{3}(?!\d)/g
+const tidy = s => String(s ?? '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f]/g, ' ').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim()
 export function cleanText(s) {
-    const t = String(s ?? '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f]/g, ' ').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim()
-        .replace(EMAIL_G, '[e-mail removed]').replace(PHONE_G, '[phone removed]')
+    const t = tidy(s).replace(EMAIL_G, '[e-mail removed]').replace(PHONE_G, '[phone removed]')
     return t.length > MAX_TEXT ? t.slice(0, MAX_TEXT - 1).trimEnd() + '…' : t
 }
 
 /** A cell to a typed value: integer, decimal (dot or Portuguese comma), ISO date, dd/mm/yyyy date, boolean, or text. */
 export function typed(raw) {
-    const s = cleanText(raw)
+    const s = tidy(raw)   // numbers, dates and booleans are read before redaction; only text cells are redacted (cl-6.security 380cbb3)
     if (s === '') return { v: null, t: 'empty' }
     if (/^-?\d{1,15}$/.test(s) && !/^0\d/.test(s)) return { v: Number(s), t: 'integer' }
     if (/^-?\d{1,3}(\.\d{3})+,\d+$/.test(s)) return { v: Number(s.replace(/\./g, '').replace(',', '.')), t: 'number' }
@@ -63,7 +63,7 @@ export function typed(raw) {
     if (/^\d{4}-\d{2}-\d{2}([T ]\d{2}:\d{2}(:\d{2})?)?/.test(s)) return { v: s, t: 'date' }
     const m = s.match(/^(\d{2})[/-](\d{2})[/-](\d{4})$/); if (m && +m[2] <= 12 && +m[1] <= 31) return { v: `${m[3]}-${m[2]}-${m[1]}`, t: 'date' }
     if (/^(true|false|sim|não|nao|yes|no)$/i.test(s)) return { v: /^(true|sim|yes)$/i.test(s), t: 'boolean' }
-    return { v: s, t: 'text' }
+    return { v: cleanText(s), t: 'text' }
 }
 
 /** One column type from the cell types seen: the narrowest that fits every non-empty cell. */

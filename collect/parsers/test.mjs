@@ -51,4 +51,8 @@ ok('one e-mail anywhere in the column drops it', () => assert.ok(personalColumn(
 ok('e-mail and phone redacted cell by cell', () => { const b = Buffer.from('a,b\n"Ligue 912 345 678 ou +351 289000000",1\n'); const o = parseCsv(b, meta(b)); assert.equal(o.rows[0].a, 'Ligue [phone removed] ou [phone removed]') })
 for (const c of ['Morada', 'endereco_postal', 'Address Line', 'titular', 'Proprietario', 'requerente', 'responsavel', 'matricula', 'plate', 'IBAN', 'nib', 'nacionalidade', 'local_nascimento']) ok(`column ${c} dropped`, () => assert.ok(personalColumn(c, ['x'])))
 ok('geojson: object-valued property tested as JSON', () => { const b = Buffer.from(JSON.stringify({ type: 'FeatureCollection', features: [{ type: 'Feature', properties: { info: { contacto: 'a@b.pt' } }, geometry: null }] })); const o = parseGeoJson(b, meta(b)); assert.ok(!o.columns.some(c => c.name === 'info')); assert.ok(!JSON.stringify(o.rows).includes('a@b.pt')) })
+// cl-6.security 380cbb3
+ok('a 9-digit sum starting with 2 stays a number', () => assert.deepEqual(typed('245000000'), { v: 245000000, t: 'integer' }))
+ok('a sum with decimal comma stays a number', () => assert.deepEqual(typed('912345678,50'), { v: 912345678.5, t: 'number' }))
+ok('a phone in a text cell is still redacted', () => assert.deepEqual(typed('tel. 912 345 678'), { v: 'tel. [phone removed]', t: 'text' }))
 console.log(`OK (${n} cases)`)
