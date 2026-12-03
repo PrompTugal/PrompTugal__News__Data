@@ -24,7 +24,7 @@ const txt = (s, n) => typeof s === 'string' ? s.replace(/[\u0000-\u001f\u007f-\u
 // a field holding an em dash (which the site's wording check refuses) is dropped, never altered, and counted
 let droppedFields = 0
 const keep = (s, n) => { const t = txt(s, n); if (t && t.includes('—')) { droppedFields++; return null } return t }
-const iso = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}/.test(s) ? s.slice(0, 19) : null
+const iso = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?([+-]\d{2}:?\d{2}|Z)?$/.test(s) ? s : null   // keeps Eurostat's offset (e.g. +0100), cl-6.data 3 Dec 2026
 
 // JSON-stat 2.0: values sit at row-major positions over `id` and `size`; `value` is an object or an array; `status` holds flags
 function decode(j, set) {
