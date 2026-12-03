@@ -20,7 +20,19 @@ const PAGE = 'https://dados.gov.pt/pt/datasets/' + DATASET + '/'
 export const WINDOW_DAYS = 90
 const SHAPE = '2'   // 2: buyer_kind and the councils' municipal companies (18 Nov 2026)
 const MAX_UNZIPPED = 3 * 1024 ** 3   // zip bomb guard: stop after 3 GiB of JSON (the real file is about 0.6 GiB)
-const MAX_ZIP = 400 * 1024 ** 2      // the real file is about 70 MB; a response declared larger is not downloaded (it is held in memory)
+const MAX_ZIP = 100 * 1024 ** 2      // P59 (cl-6.abp, 3 Dec 2026): under 100 MB, declared and read (the real file is about 70 MB; it is held in memory)
+// P59 (cl-6.abp, drafted 3 Dec 2026; Dinis's record dados-gov-pt-use, 65a7e00): dados.gov.pt only, at most 3 data requests a run plus robots.txt, no redirects
+// followed, robots.txt read at most once a day. Stop on: any Disallow that covers the paths read; any group naming ClaudeBot, Claude-User,
+// Claude-Web, Claude-SearchBot or anthropic-ai; 403, 429, a challenge or any redirect. robots.txt answering 5xx: read on only once
+// cl-6.rights' register line exists (its record id goes in RIGHTS_5XX), else stop.
+const ROBOTS = 'https://dados.gov.pt/robots.txt'
+const RESOURCES = 'https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/'   // P59: the yearly file's URL must begin with this
+const RIGHTS_5XX = '6a3a19b'   // cl-6.rights, register/wikimedia-and-dados-robots.md Addendum 2, on Dinis's own word at 2026-12-03T02:58Z
+const MAX_REQUESTS = 3   // data requests a run (metadata and yearly files); the robots.txt read is apart (P59 v1.7.128)
+const CLAUDE = /claudebot|claude-user|claude-web|claude-searchbot|anthropic-ai/i
+const PATHS = [`/api/1/datasets/${DATASET}/`, '/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/', '/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/0/contratos2026.zip']   // the last stands for each yearly file
+// Object text can name officials or other people (cl-6.abp, P59): not published until cl-6.security passes a rule on it.
+const PUBLISH_OBJECT = false
 const MAX_OBJECT = 8 * 1024 ** 2     // one contract object larger than this is skipped, not parsed
 const DAY = 86400000
 
@@ -101,8 +113,13 @@ export function shape(r, placeId, readAt, windowStart) {
     const anyPerson = contractors.some(x => x.kind === 'a natural person')
     const text = clean(r.objectoContrato, 4000)
     const object = anyPerson || PERSONAL_TEXT.test(text) ? null : (text.length > 200 ? text.slice(0, 199).trimEnd() + '…' : text) || null   // free text may name the person: dropped, not edited
+    if (!PUBLISH_OBJECT) return shapeRest(r, id, placeId, readAt, published, contractors, null, text ? 'not published until cl-6.security passes a rule on names in contract text (P59)' : null)
+    return shapeRest(r, id, placeId, readAt, published, contractors, object, object === null && !!text ? (anyPerson ? 'a contractor is a natural person' : 'the text holds an e-mail address or a personal-looking number') : null)
+}
+
+function shapeRest(r, id, placeId, readAt, published, contractors, object, withheld) {
     const price = Number(r.precoContratual)
-    return { id, place: placeId, object, object_withheld: object === null && !!text ? (anyPerson ? 'a contractor is a natural person' : 'the text holds an e-mail address or a personal-looking number') : null,
+    return { id, place: placeId, object, object_withheld: withheld,
         ...buyer(r, placeId),
         contractors, price_eur: Number.isFinite(price) ? price : null, base_price_eur: Number.isFinite(Number(r.precoBaseProcedimento)) && Number(r.precoBaseProcedimento) > 0 ? Number(r.precoBaseProcedimento) : null,
         published, signed: date(r.dataCelebracaoContrato), decision: date(r.dataDecisaoAdjudicacao),
@@ -114,19 +131,71 @@ export function shape(r, placeId, readAt, windowStart) {
 
 const note = (run, name, url, r) => run.reads.push({ name, url, at: r.at, status: r.status, bytes: r.bytes.length, sha256: r.sha256, ...(r.error ? { error: r.error } : {}) })
 
+const stopRead = (run, name, url, why) => run.reads.push({ name, url, at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), status: 'stopped', error: why })
+
+/** robots.txt groups as [{ agents: [..], rules: [[allow|disallow, value], ..] }] */
+export function robotsGroups(text) {
+    const groups = []; let g = null, lastUA = false
+    for (const raw of String(text).split(/\r?\n/)) {
+        const line = raw.replace(/#.*/, '').trim(); const m = line.match(/^([A-Za-z-]+)\s*:\s*(.*)$/); if (!m) continue
+        const k = m[1].toLowerCase(), v = m[2].trim()
+        if (k === 'user-agent') { if (!lastUA || !g) { g = { agents: [], rules: [] }; groups.push(g) } g.agents.push(v); lastUA = true; continue }
+        lastUA = false
+        if (g && (k === 'allow' || k === 'disallow')) g.rules.push([k, v])
+    }
+    return groups
+}
+const ruleRe = v => new RegExp('^' + v.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\\$$/, '$'))
+/** RFC 9309: the longest matching rule wins; allow wins a tie; no match means allowed. */
+export function allowedBy(rules, p) {
+    let best = null
+    for (const [k, v] of rules) { if (k === 'disallow' && v === '') continue; if (ruleRe(v).test(p) && (!best || v.length > best[1].length || (v.length === best[1].length && k === 'allow'))) best = [k, v] }
+    return !best || best[0] === 'allow'
+}
+/** The verdict on dados.gov.pt/robots.txt: { ok, why } */
+export function robotsVerdict(status, text) {
+    if (status === 404) return { ok: true, why: 'no robots.txt (404): no rules published' }
+    if (typeof status === 'number' && status >= 500) return RIGHTS_5XX ? { ok: true, why: `robots.txt answered ${status}; read on under P59 and cl-6.rights ${RIGHTS_5XX}` } : { ok: false, why: `robots.txt answered ${status}: stopped until cl-6.rights' register line (P59)` }
+    if (status !== 200) return { ok: false, why: `robots.txt answered ${status}: stopped` }
+    if (/^\s*</.test(String(text)) || /<html|<body|<script/i.test(String(text))) return { ok: false, why: 'robots.txt answered 200 with an HTML page (a challenge or error page), not rules: treated as a refusal, stopped' }
+    const groups = robotsGroups(text)
+    const named = groups.filter(g => g.agents.some(a => CLAUDE.test(a)))
+    if (named.length) return { ok: false, why: `robots.txt names ${named.flatMap(g => g.agents.filter(a => CLAUDE.test(a))).join(', ')}: stopped (P59)` }
+    const star = groups.filter(g => g.agents.includes('*')).flatMap(g => g.rules)
+    for (const p of PATHS) if (!allowedBy(star, p)) return { ok: false, why: `robots.txt disallows ${p} for *: stopped` }
+    return { ok: true, why: 'robots.txt allows the paths read' }
+}
+
 export default async function (run) {
     const today = run.started.slice(0, 10), windowStart = new Date(+new Date(today) - WINDOW_DAYS * DAY).toISOString().slice(0, 10)
-    const ds = await get(API); note(run, 'dataset', API, ds)
+    const prev = readJson(path.join(ROOT, 'data', run.id, 'latest.json'))
+    let requests = 0
+    const fetchOne = async (name, url, opts = {}) => {   // P59: dados.gov.pt only, a request budget, no redirect followed, refusals stop the run
+        if (!/^https:\/\/dados\.gov\.pt\//.test(url)) { stopRead(run, name, url, 'not on dados.gov.pt: not requested (P59)'); return null }
+        if (requests >= MAX_REQUESTS) { stopRead(run, name, url, `request budget of ${MAX_REQUESTS} a run reached (P59): not requested`); return null }
+        requests++
+        const r = await get(url, { ...opts, redirect: 'manual', tries: 1 }); note(run, name, url, r)
+        if (typeof r.status === 'number' && r.status >= 300 && r.status < 400) { stopRead(run, name, url, `redirect (HTTP ${r.status}) not followed: stopped (P59)`); return null }
+        if (r.status === 403 || r.status === 429) { stopRead(run, name, url, `HTTP ${r.status}: refused, stopped (P59)`); return null }
+        return r
+    }
+    // robots.txt at most once a day: a verdict younger than 24 hours that allowed the read is reused
+    let robots = prev?.dados_robots && prev.dados_robots.ok && Date.parse(run.started) - Date.parse(prev.dados_robots.checked_at) < DAY ? prev.dados_robots : null
+    if (!robots) {
+        const rr = await get(ROBOTS, { redirect: 'manual', tries: 1 }); note(run, 'robots', ROBOTS, rr)   // not counted: P59 v1.7.128 allows 3 data requests plus robots.txt
+        robots = { checked_at: rr.at, status: rr.status, ...robotsVerdict(rr.status, rr.ok ? rr.bytes.toString('utf8') : '') }
+    }
+    if (!robots.ok) { stopRead(run, 'robots-verdict', ROBOTS, robots.why); return null }
+    const ds = await fetchOne('dataset', API); if (!ds) return null
     const meta = ds.ok ? ds.json() : null
-    if (!meta || !Array.isArray(meta.resources)) return null
+    if (!meta || !Array.isArray(meta.resources)) { stopRead(run, 'dataset-check', API, `HTTP ${ds.status} but not the dataset JSON (a challenge page?): treated as a refusal, stopped (P59)`); return null }
     const licence = meta.license || null
     if (licence !== 'other-pd') { run.reads.push({ name: 'licence-check', url: API, at: ds.at, status: 'error', error: `dataset licence is now ${String(licence).slice(0, 40)}, not other-pd: stopped, to be read by a person` }); return null }   // the terms we read on 2026-11-18 must still hold
     const years = [...new Set([+today.slice(0, 4), +windowStart.slice(0, 4)])]
-    const prev = readJson(path.join(ROOT, 'data', run.id, 'latest.json'))
     const files = [], contracts = []
     let unchanged = true
     for (const y of years) {
-        const res = meta.resources.find(x => x.title === `contratos${y}.zip` && x.format === 'zip' && /^https:\/\/dados\.gov\.pt\//.test(x.url))
+        const res = meta.resources.find(x => x.title === `contratos${y}.zip` && x.format === 'zip' && String(x.url).startsWith(RESOURCES))
         if (!res) continue
         if (!(res.filesize > 0 && res.filesize <= MAX_ZIP)) { run.reads.push({ name: 'size-check', url: res.url, at: ds.at, status: 'error', error: 'file size missing or over the limit: not downloaded' }); return null }
         const was = prev?.dataset?.files?.find(f => f.year === y)
@@ -138,12 +207,13 @@ export default async function (run) {
     const prevContracts = prev?.places ? Object.values(prev.places).flat() : null   // data.b@: the output keeps contracts by place
     if (unchanged && prevContracts && prev.shape === SHAPE) {   // a change of shape (e.g. buyer_kind) reads the file again
         // the weekly file has not changed since the last read: keep the contracts of that read that are still in the window
-        for (const c of prevContracts) if (c.published >= windowStart) contracts.push(c)
+        for (const c of prevContracts) if (c.published >= windowStart) contracts.push(PUBLISH_OBJECT || !c.object ? c : { ...c, object: null, object_withheld: 'not published until cl-6.security passes a rule on names in contract text (P59)' })
     } else {
         unchanged = false   // read again: the note and records_scanned must say so
         for (const f of files) {
-            const r = await get(f.resource, { timeout: 600000 }); note(run, f.file, f.resource, r)   // the file's bytes are not kept in the vault: 70 MB of other bodies' contracts
+            const r = await fetchOne(f.file, f.resource, { timeout: 600000, maxBytes: MAX_ZIP }); if (!r) return null   // the file's bytes are not kept in the vault: 70 MB of other bodies' contracts
             if (!r.ok) return null
+            if (r.bytes.length < 4 || r.bytes.readUInt32LE(0) !== 0x04034b50) { stopRead(run, 'zip-check', f.resource, `HTTP ${r.status} but not a zip file (a challenge page?): treated as a refusal, stopped (P59)`); return null }
             f.sha256_prefix = r.sha256.slice(0, 16); f.read_at = r.at
             try { for await (const x of contractsOf(r.bytes)) {
                 seen++
@@ -162,6 +232,7 @@ export default async function (run) {
     return { shape: SHAPE, source: run.id, title: run.card.title, read_at: run.started,
         provenance: run.prov({ source: PAGE, dataset: PAGE, terms_page: PAGE, how: `IMPIC's yearly file on dados.gov.pt (${files.map(f => f.file).join(', ')}), stream-parsed in memory, the approach of PrompTugal__News__Civic tools/extract-base.mjs` }),
         about: `Public contracts published on the Portal BASE in the last ${WINDOW_DAYS} days (from ${windowStart}) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as "a natural person", and the contract's object text is then left out. Our record, not an official one: each contract links its page on base.gov.pt.`,
+        dados_robots: robots,
         counts: { contracts: Object.values(byPlace).reduce((n, p) => n + p.length, 0), places: Object.keys(byPlace).length, by_place: Object.fromEntries(Object.keys(COUNCILS).map(p => [p, (byPlace[p] || []).length])), records_scanned: unchanged ? null : seen, window_days: WINDOW_DAYS, objects_withheld: contracts.filter(c => c.object_withheld).length },
         ...(unchanged ? { note: 'The dataset file had not changed since the last read, so it was not downloaded again; each contract keeps the time of the read that found it.' } : {}),
         dataset: sources, places: byPlace }

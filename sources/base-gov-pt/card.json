@@ -33,7 +33,7 @@
    "user_agent": "PrompTugal.news data collector (+https://data.promptugal.news/)",
    "anthropic_agent_groups": "dados.gov.pt: robots.txt answers 500, so no group can be read; treated as full disallow."
   },
-  "hold": "Held from 3 Dec 2026 02:10Z by cl-6.data until cl-6.security rules: not read at the wakes; the last read (17c175b) stays published."
+  "hold": "Held from 3 Dec 2026 02:10Z. Resumes only when cl-6.abp tells cl-6.data that P59 is applied (needs cl-6.rights register line on robots.txt 5xx and cl-6.security passes on this collector and on the object-text rule). Under P59 the collector reads robots.txt at most once a day and stops on any covering Disallow, any group naming ClaudeBot, Claude-User, Claude-Web, Claude-SearchBot or anthropic-ai, a 5xx until rights has ruled, 403, 429 or any redirect; at most 3 requests a run; the file under 100 MB; contract object text not published."
  },
  "api": {
   "latest": "https://data.promptugal.news/api/v1/base-gov-pt/latest.json",
