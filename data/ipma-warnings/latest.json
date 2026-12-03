@@ -1,31 +1,51 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "read_at": "2026-12-03T07:04:40Z",
+ "read_at": "2026-12-03T18:03:54Z",
  "provenance": {
   "source": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
-  "read_at": "2026-12-03T07:04:40Z",
+  "read_at": "2026-12-03T18:03:54Z",
   "by": "sources/ipma-warnings/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IPMA: free to copy and use for personal or public use if the use has no profit-making or offensive purpose; always name IPMA as the source."
  },
  "about": "IPMA's weather warnings, every area: the active ones (yellow, orange, red) in full, and a count of the rest. Times as IPMA gives them (Portugal local time). Not a warning service: follow IPMA and ANEPC.",
  "counts": {
-  "active": 2,
+  "active": 4,
   "by_level": {
-   "yellow": 2
+   "yellow": 4
   },
   "green": 200,
   "areas": 25
  },
  "active": [
   {
+   "area": "ACE",
+   "area_name": "Azores, central group",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-04T00:00:00",
+   "end": "2026-12-05T06:00:00",
+   "text": "Precipitação por vezes FORTE, podendo ser acompanhada por trovoada."
+  },
+  {
+   "area": "AOR",
+   "area_name": "Azores, eastern group",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-04T21:00:00",
+   "end": "2026-12-05T12:00:00",
+   "text": "Precipitação por vezes FORTE, podendo ser acompanhada por trovoada."
+  },
+  {
    "area": "BGC",
    "area_name": "Bragança",
    "type": "fog",
    "type_pt": "Nevoeiro",
    "level": "yellow",
-   "start": "2026-12-03T00:21:00",
+   "start": "2026-12-03T12:04:00",
    "end": "2026-12-04T12:00:00",
    "text": "Persistência superior a 48 horas."
   },
@@ -35,7 +55,7 @@
    "type": "fog",
    "type_pt": "Nevoeiro",
    "level": "yellow",
-   "start": "2026-12-03T00:21:00",
+   "start": "2026-12-03T12:04:00",
    "end": "2026-12-04T12:00:00",
    "text": "Persistência superior a 48 horas."
   }
