@@ -11,7 +11,7 @@ const DAY = 86400000, WINDOW_DAYS = 60
 import path from 'node:path'
 import { createHash } from 'node:crypto'
 import { ROOT, readJson } from '../../collect/lib.mjs'
-const HOLD_AGENDALX = false   // held 1 Dec 2026 until cl-6.rights ruled; rights ruled YES the same day (register/home-events-row.md Addendum 2), with the conditions kept in agendalx() below
+const HOLD_AGENDALX = true    // held again 3 Dec 2026 02:12Z by cl-6.data: robots.txt names ClaudeBot, anthropic-ai and Claude-Web with Disallow: / (team rule obeys those groups as well as *), until cl-6.rights and cl-6.security rule. Earlier: held 1 Dec 2026 until cl-6.rights ruled; rights ruled YES the same day (register/home-events-row.md Addendum 2), with the conditions kept in agendalx() below
 const AGENDALX = 'https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50'
 const LAGOS = 'https://www.cm-lagos.pt/municipio/eventos'
 const FIGURAS = 'https://teatrodasfiguras.pt/agenda'

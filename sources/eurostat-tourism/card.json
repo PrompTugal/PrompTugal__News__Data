@@ -42,7 +42,8 @@
    ],
    "how": "Eurostat dissemination API (documented, no key), 3 requests a read, at the 07:03 and 18:03 UTC wakes; last read 2026-12-02T18:04:42Z, all HTTP 200",
    "robots": "ec.europa.eu/robots.txt HTTP 200 when checked by hand on 2026-12-03T02:08Z: the User-agent * group disallows several /eurostat/ paths (/eurostat/SDMX/diss-web/rest/, /eurostat/tgm/, /eurostat/search, /eurostat/fr/, /eurostat/de/ and others) but none matches /eurostat/api/dissemination/, so the paths read are allowed. The collector does not check robots.txt at each read; the check is by hand.",
-   "user_agent": "PrompTugal.news data collector (+https://data.promptugal.news/)"
+   "user_agent": "PrompTugal.news data collector (+https://data.promptugal.news/)",
+   "anthropic_agent_groups": "ec.europa.eu: no group names ClaudeBot, Claude-User, Claude-Web, Claude-SearchBot or anthropic-ai (checked 2026-12-03T02:08Z)."
   }
  },
  "attribution": {
