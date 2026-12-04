@@ -32,4 +32,16 @@ const runWith = async (robots, rest) => { calls.length = 0; globalThis.fetch = a
   ok('a file URL outside the P59 prefix is not downloaded', () => { assert.equal(out, null); assert.equal(calls.length, 2) }) }
 { const { run } = await runWith(() => new Response(FILE + '\nDisallow: /x/\n', { status: 200 }), () => new Response('{}', { status: 200 }))
   ok('a changed file stops before any data request and says to tell abp and rights', () => { assert.equal(calls.length, 1); assert.ok(run.reads.some(r => r.status === 'stopped' && /tell cl-6.abp and cl-6.rights/.test(r.error))) }) }
+// P83 pacing: the yearly file waits at least 10 s after the dataset call (fetch replaced; the real gap is timed)
+const META = JSON.stringify({ license: 'other-pd', resources: [{ title: 'contratos2026.zip', format: 'zip', url: 'https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/x/contratos2026.zip', filesize: 1000, last_modified: 'new' }] })
+{ const stamps = []
+  globalThis.fetch = async (url, o) => { stamps.push([url, Date.now()]); if (url.endsWith('robots.txt')) return new Response(FILE, { status: 200 }); if (url.includes('/api/')) return new Response(META, { status: 200 }); return new Response('not a zip', { status: 200 }) }
+  await collect({ id: 'base-gov-pt-test', started: '2026-12-04T18:00:00Z', reads: [] })
+  const api = stamps.find(s => s[0].includes('/api/')), zip = stamps.find(s => s[0].endsWith('.zip'))
+  ok('the file waits at least 10 s after the dataset call', () => { assert.ok(api && zip); assert.ok(zip[1] - api[1] >= 10000, `gap ${zip[1] - api[1]} ms`) }) }
+// a 403 on the yearly file ends the run and records a stop (cl-6.security, 4 Dec 15:20Z)
+{ globalThis.fetch = async url => url.endsWith('robots.txt') ? new Response(FILE, { status: 200 }) : url.includes('/api/') ? new Response(META, { status: 200 }) : new Response('no', { status: 403 })
+  const run = { id: 'base-gov-pt-test', started: '2026-12-04T18:00:00Z', reads: [] }
+  const out = await collect(run)
+  ok('a 403 on the file returns null and records a stop', () => { assert.equal(out, null); assert.ok(run.reads.some(r => r.status === 'stopped' && /403/.test(r.error))) }) }
 console.log(`OK (${n} cases)`)

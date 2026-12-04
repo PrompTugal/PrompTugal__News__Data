@@ -212,7 +212,7 @@ export default async function (run) {
     } else {
         unchanged = false   // read again: the note and records_scanned must say so
         for (const f of files) {
-            const r = await fetchOne(f.file, f.resource, { timeout: 600000, maxBytes: MAX_ZIP }); if (!r) return null   // the file's bytes are not kept in the vault: 70 MB of other bodies' contracts
+            const r = await fetchOne(f.file, f.resource, { timeout: 600000, maxBytes: MAX_ZIP, gap: 10000 }); if (!r) return null   // P83: resource files at least 10 s after the request before; the file's bytes are not kept in the vault: 70 MB of other bodies' contracts
             if (!r.ok) return null
             if (r.bytes.length < 4 || r.bytes.readUInt32LE(0) !== 0x04034b50) { stopRead(run, 'zip-check', f.resource, `HTTP ${r.status} but not a zip file (a challenge page?): treated as a refusal, stopped (P59)`); return null }
             f.sha256_prefix = r.sha256.slice(0, 16); f.read_at = r.at
