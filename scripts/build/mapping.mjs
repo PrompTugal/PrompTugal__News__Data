@@ -121,7 +121,7 @@ const CHARTS = {
   'base-gov-pt': L => {
     const rows = Object.entries(L.places || {}).map(([pl, cs]) => [placeName(pl), cs.length, cs.reduce((n, c) => n + (c.price_eur || 0), 0), pl]).sort((a, b) => b[1] - a[1]);
     const svg = bars(rows.map(r => [r[0], r[1], `${r[0]}: ${num(r[1])} contracts, ${num(Math.round(r[2]))} euros as recorded`]), { colour: l => l === 'Lisboa' ? 'var(--lx)' : 'var(--al)' });
-    return [fig('Contracts by council, last 90 days', svg, `Count of contracts published on the Portal BASE in the window, by contracting council. Source: IMPIC, Portal BASE (dados.gov.pt), read ${L.read_at}.`, key([['var(--lx)', 'Lisboa'], ['var(--al)', 'Algarve']])),
+    return [fig('Contracts by council, last 90 days', svg, `Count of contracts published on the Portal BASE in the window, by contracting council. Source: IMPIC, Portal BASE (dados.gov.pt), read ${L.read_at}. Licence: public domain (Outra (Domínio Público), other-pd), as dados.gov.pt states it.`, key([['var(--lx)', 'Lisboa'], ['var(--al)', 'Algarve']])),
       table(['Council', 'Contracts', 'Value as recorded (euros)'], rows.map(r => [r[0], num(r[1]), num(Math.round(r[2]))]))];
   },
   'eurostat-tourism': L => {
@@ -129,12 +129,12 @@ const CHARTS = {
     const months = [...new Set(m.map(r => r.time))].sort();
     const val = (pt, t) => { const r = m.find(x => x.partner === pt && x.time === t); return r ? r.nights : null; };
     const S = [{ name: 'Residents of Portugal', colour: 'var(--s1)', values: months.map(t => val('DOM', t)) }, { name: 'Visitors from abroad', colour: 'var(--s2)', values: months.map(t => val('FOR', t)) }];
-    return [fig('Nights in tourist accommodation, Portugal, by month', lines(S, months), `Nights spent by residents of Portugal and by visitors from abroad. Source: Eurostat (tour_occ_nim), read ${L.read_at}.`, key([['var(--s1)', S[0].name], ['var(--s2)', S[1].name]])),
+    return [fig('Nights in tourist accommodation, Portugal, by month', lines(S, months), `Nights spent by residents of Portugal and by visitors from abroad. Source: Eurostat (tour_occ_nim), read ${L.read_at}. Reuse authorised with the source acknowledged (Commission Decision of 12 December 2011).`, key([['var(--s1)', S[0].name], ['var(--s2)', S[1].name]])),
       table(['Month', S[0].name, S[1].name], months.map((t, i) => [t, S[0].values[i] == null ? '-' : num(S[0].values[i]), S[1].values[i] == null ? '-' : num(S[1].values[i])]).reverse())];
   },
   'events-pt': L => {
         const rows = Object.entries(L.places || {}).map(([pl, es]) => [placeName(pl), es.length]).sort((a, b) => b[1] - a[1]);
-    return [fig('Events listed, by place', bars(rows, { colour: l => l === 'Lisboa' ? 'var(--lx)' : 'var(--al)' }), `Events on now or in the next 60 days, by place. Sources: the councils and venues named in the mapping, read ${L.read_at}.`, key([['var(--al)', 'Algarve'], ['var(--lx)', 'Lisboa']])),
+    return [fig('Events listed, by place', bars(rows, { colour: l => l === 'Lisboa' ? 'var(--lx)' : 'var(--al)' }), `Events on now or in the next 60 days, by place. Sources: Câmara Municipal de Lagos, Câmara Municipal de Tavira and Teatro das Figuras (Faro), read ${L.read_at}. No reuse licence found: counts are ours, each event links to its source.`, key([['var(--al)', 'Algarve'], ['var(--lx)', 'Lisboa']])),
       table(['Place', 'Events'], rows.map(r => [r[0], num(r[1])]))];
   },
 };
@@ -144,7 +144,7 @@ export function vizSections(s) {
   const L = readJson(`data/${s.id}/latest.json`), out = [h('Visualisation')];
   if (L && CHARTS[s.id]) { try { out.push(...CHARTS[s.id](L)); } catch { out.push(p('The chart could not be built from this read.')); } }
   const cv = coverage(s.id);
-  if (cv) out.push(fig('Reads in the last 14 days', cv.svg, 'One cell per run, oldest first: new data, the same as before, or refused or failed.', key([['var(--new)', 'new data'], ['var(--same)', 'same as before'], ['var(--bad)', 'refused or failed']])),
+  if (cv) out.push(fig('Reads in the last 14 days', cv.svg, 'One cell per run, oldest first: new data, the same as before, or refused or failed. Our own record of our reads (CC BY 4.0).', key([['var(--new)', 'new data'], ['var(--same)', 'same as before'], ['var(--bad)', 'refused or failed']])),
     raw('<details class="hl-fold"><summary>The runs as a table</summary>', ''), table(['Run (UTC)', 'Result', 'Requests'], cv.rows.slice().reverse()), raw('</details>', ''));
   return out.length > 1 ? out : [];
 }
