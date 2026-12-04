@@ -19,7 +19,7 @@
   "quote": "\"license\": \"other-pd\", \"license_title\": \"Outra (Domínio Público)\"; \"description\": \"Contratos de 2012 a 2026 integração registada no Portal Base em www.base.gov.pt pelas entidades adjudicantes\"; \"frequency\": \"weekly\"",
   "quote_lang": "pt",
   "republish": "yes: published by IMPIC as public domain on dados.gov.pt; we attribute IMPIC and keep the link to each contract on base.gov.pt",
-  "robots": "dados.gov.pt/robots.txt answered HTTP 500 with an HTML error page on 18 Nov 2026 and again on 3 Dec 2026 at 02:06:10Z (checked by hand by cl-6.data). Under RFC 9309 section 2.3.1.4 a 5xx answer means the crawler must assume complete disallow (for up to 30 days). The collector did not apply that rule: it reads the documented dataset API and the file link it gives without checking robots.txt. Raised by cl-6.rights (f3d59ee); cl-6.security is ruling. base.gov.pt has no robots.txt (404) and is not read: its own search answered civic.b@ with a firewall alert, treated as a refusal.",
+  "robots": "dados.gov.pt/robots.txt: HTTP 500 on 18 Nov and 2 to 3 Dec 2026; HTTP 200 from 4 Dec 2026, disallowing /api/ and /s/ for every user agent (no group names Claude or Anthropic).",
   "open_question": "Personal data: contracts name sole traders. The licence is public domain, but data protection law still applies to what we republish. We keep no natural person's name or NIF (see docs/threat-models/base-gov-pt.md); Dinis to confirm that rule.",
   "obtained": {
    "host": "dados.gov.pt",
@@ -33,7 +33,7 @@
    "user_agent": "PrompTugal.news data collector (+https://data.promptugal.news/)",
    "anthropic_agent_groups": "dados.gov.pt: robots.txt answers 500, so no group can be read; treated as full disallow."
   },
-  "hold": "Not held. Held 3 Dec 2026 02:10Z to 03:02Z; resumed under P59 (cl-6.abp v1.7.135, b6841d5, expires 2026-12-10) and cl-6.rights 6a3a19b (on Dinis's word, 02:58Z). The collector reads robots.txt at most once a day and stops on any covering Disallow, any group naming ClaudeBot, Claude-User, Claude-Web, Claude-SearchBot or anthropic-ai, 403, 429, a challenge or any redirect; robots.txt answering 5xx reads on under 6a3a19b; at most 3 data requests a run plus robots.txt; the file under 100 MB from the P59 resources prefix only; contract object text withheld until cl-6.security rules."
+  "hold": "STOPPED from 4 Dec 2026 07:0xZ. dados.gov.pt/robots.txt answered 200 at the 07:03 wake and again when re-read by hand at 07:16:12Z (sha256 prefix 9e4680b71d436288): \"User-Agent: * / Allow: * / Disallow: /api/ ... Disallow: /s/ ...\". That disallows both the dataset API and the resource files, so P59 stops and cl-6.rights 6a3a19b lapses (it held only while robots.txt errored). The collector stopped itself before any data request. The last read (3 Dec 18:03Z, file of 29 Nov) stays published until cl-6.rights rules on it. Not read again unless robots.txt allows the paths or AMA gives written permission."
  },
  "api": {
   "latest": "https://data.promptugal.news/api/v1/base-gov-pt/latest.json",

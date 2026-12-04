@@ -1,12 +1,12 @@
 {
  "source": "nvd-kev",
  "title": "NVD's record of every CVE on CISA's KEV list",
- "read_at": "2026-12-03T07:05:54Z",
+ "read_at": "2026-12-04T07:04:57Z",
  "notice": "This product uses the NVD API but is not endorsed or certified by the NVD.",
  "provenance": {
   "source": "https://nvd.nist.gov/",
   "page": "https://nvd.nist.gov/developers/vulnerabilities",
-  "read_at": "2026-12-03T07:05:54Z",
+  "read_at": "2026-12-04T07:04:57Z",
   "by": "sources/nvd-kev/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "NVD API Terms of Use: the API is for building a service to \"search, display, analyze, retrieve, view and otherwise get\" NVD data; asked to display \"This product uses the NVD API but is not endorsed or certified by the NVD.\"; the NVD name may identify the source but not imply endorsement; if you modify the content you may not attribute it to the NVD (our totals are ours, our per-CVE values are kept as served); public rate limit 5 requests in a rolling 30 seconds without a key (we use none, seven seconds apart); no more than once every two hours (we read every 6 hours). Not reviewed by a person.",
   "api": "https://services.nvd.nist.gov/rest/json/cves/2.0?hasKev",
@@ -14,10 +14,10 @@
  },
  "about": "NVD's record of every CVE on CISA's Known Exploited Vulnerabilities list, read once a day with the API's hasKev filter, in the same per-CVE shape as /api/v1/nvd-cve/latest.json (cves[]): CNA (domain only), status, CVSS, weakness types, vendors and products, published and lastModified, plus kev.added and kev.action_due as NVD serves them. Descriptions and references are not kept. Values are NVD's, as served.",
  "counts": {
-  "cves": 1810,
-  "nvd_total": 1810,
+  "cves": 1811,
+  "nvd_total": 1811,
   "pages_complete": true,
-  "with_products": 1810
+  "with_products": 1811
  },
  "cves": [
   {
@@ -27036,7 +27036,7 @@
   {
    "id": "CVE-2020-17144",
    "published": "2020-12-10T00:15:16.120",
-   "lastModified": "2026-06-17T02:58:45.903",
+   "lastModified": "2026-12-04T05:18:38.370",
    "vulnStatus": "Analyzed",
    "cna": "microsoft.com",
    "cvss": {
@@ -28512,7 +28512,7 @@
   {
    "id": "CVE-2020-3580",
    "published": "2020-10-21T19:15:18.607",
-   "lastModified": "2026-08-11T19:42:47.633",
+   "lastModified": "2026-12-04T05:18:39.053",
    "vulnStatus": "Analyzed",
    "cna": "cisco.com",
    "cvss": {
@@ -47459,7 +47459,7 @@
   {
    "id": "CVE-2023-25914",
    "published": "2023-08-21T21:15:08.970",
-   "lastModified": "2026-12-01T20:17:41.930",
+   "lastModified": "2026-12-03T21:17:45.977",
    "vulnStatus": "Analyzed",
    "cna": "divd.nl",
    "cvss": {
@@ -47488,7 +47488,7 @@
   {
    "id": "CVE-2023-25915",
    "published": "2023-08-21T21:15:09.170",
-   "lastModified": "2026-12-01T20:17:43.117",
+   "lastModified": "2026-12-03T21:17:47.557",
    "vulnStatus": "Analyzed",
    "cna": "divd.nl",
    "cvss": {
@@ -65325,7 +65325,7 @@
   {
    "id": "CVE-2025-41450",
    "published": "2025-05-08T10:15:18.380",
-   "lastModified": "2026-12-01T20:17:43.283",
+   "lastModified": "2026-12-03T20:17:31.983",
    "vulnStatus": "Analyzed",
    "cna": "d7ff35af-cf88-454c-bab9-af60602f10f8",
    "cvss": {
@@ -68973,7 +68973,7 @@
   {
    "id": "CVE-2026-111497",
    "published": "2026-10-22T14:17:37.190",
-   "lastModified": "2026-11-27T14:16:59.643",
+   "lastModified": "2026-12-03T21:17:53.297",
    "vulnStatus": "Analyzed",
    "cna": "google.com",
    "cvss": {
@@ -69898,7 +69898,7 @@
   {
    "id": "CVE-2026-133275",
    "published": "2026-11-19T16:21:31.033",
-   "lastModified": "2026-12-01T20:18:23.447",
+   "lastModified": "2026-12-03T21:17:57.343",
    "vulnStatus": "Analyzed",
    "cna": "mitre.org",
    "cvss": {
@@ -69927,7 +69927,7 @@
   {
    "id": "CVE-2026-133303",
    "published": "2026-11-19T17:18:51.670",
-   "lastModified": "2026-12-01T20:18:23.600",
+   "lastModified": "2026-12-03T21:17:57.667",
    "vulnStatus": "Analyzed",
    "cna": "mitre.org",
    "cvss": {
@@ -69956,7 +69956,7 @@
   {
    "id": "CVE-2026-133311",
    "published": "2026-11-19T17:18:52.740",
-   "lastModified": "2026-12-01T20:18:23.740",
+   "lastModified": "2026-12-03T21:17:58.030",
    "vulnStatus": "Analyzed",
    "cna": "mitre.org",
    "cvss": {
@@ -69985,7 +69985,7 @@
   {
    "id": "CVE-2026-133323",
    "published": "2026-11-19T17:18:52.880",
-   "lastModified": "2026-12-01T20:18:23.883",
+   "lastModified": "2026-12-03T21:17:58.523",
    "vulnStatus": "Analyzed",
    "cna": "mitre.org",
    "cvss": {
@@ -70014,7 +70014,7 @@
   {
    "id": "CVE-2026-133324",
    "published": "2026-11-19T17:18:53.017",
-   "lastModified": "2026-12-01T20:18:24.030",
+   "lastModified": "2026-12-03T21:17:58.867",
    "vulnStatus": "Analyzed",
    "cna": "mitre.org",
    "cvss": {
@@ -70043,7 +70043,7 @@
   {
    "id": "CVE-2026-133469",
    "published": "2026-11-23T17:17:31.780",
-   "lastModified": "2026-12-01T20:18:24.463",
+   "lastModified": "2026-12-03T20:17:36.720",
    "vulnStatus": "Analyzed",
    "cna": "github.com",
    "cvss": {
@@ -73936,7 +73936,7 @@
   {
    "id": "CVE-2026-48356",
    "published": "2026-07-14T20:17:08.437",
-   "lastModified": "2026-10-28T13:34:50.330",
+   "lastModified": "2026-12-03T21:18:14.100",
    "vulnStatus": "Analyzed",
    "cna": "adobe.com",
    "cvss": {
@@ -76268,6 +76268,35 @@
    "kev": {
     "added": "2026-09-16",
     "action_due": "2026-09-19"
+   }
+  },
+  {
+   "id": "CVE-2026-87887",
+   "published": "2026-12-03T15:17:16.633",
+   "lastModified": "2026-12-04T05:19:15.020",
+   "vulnStatus": "Analyzed",
+   "cna": "acronis.com",
+   "cvss": {
+    "version": "3.0",
+    "score": 7.5,
+    "severity": "HIGH",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-863"
+   ],
+   "products": [
+    {
+     "vendor": "acronis",
+     "product": "acronis_backup"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cpe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+   "kev": {
+    "added": "2026-12-03",
+    "action_due": "2026-12-17"
    }
   },
   {

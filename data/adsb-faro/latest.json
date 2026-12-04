@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-12-03T18:03:44Z",
+ "read_at": "2026-12-04T07:03:51Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-12-03T18:03:44Z",
+  "read_at": "2026-12-04T07:03:51Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,137 +18,13 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1796321022953,
+ "feed_time_ms": 1796367831501,
  "counts": {
-  "airline": 10,
+  "airline": 0,
   "other_aircraft": 0,
   "other_on_ground": 0,
-  "by_airline": {
-   "AFR": 1,
-   "EJU": 1,
-   "IBS": 1,
-   "NSZ": 1,
-   "RYR": 2,
-   "SVW": 1,
-   "TAP": 1,
-   "TVF": 2
-  },
-  "by_altitude_band": {
-   "30,000 ft and above": 8,
-   "5,000 to 15,000 ft": 1,
-   "below 5,000 ft": 1
-  }
+  "by_airline": {},
+  "by_altitude_band": {}
  },
- "airline": [
-  {
-   "callsign": "AFR36XY",
-   "airline_icao": "AFR",
-   "type": "A320",
-   "alt_ft": 35000,
-   "on_ground": false,
-   "ground_speed_kt": 434.7,
-   "track_deg": 186.34,
-   "lat": 36.84,
-   "lon": -7.76
-  },
-  {
-   "callsign": "EJU69GW",
-   "airline_icao": "EJU",
-   "type": "A20N",
-   "alt_ft": 38025,
-   "on_ground": false,
-   "ground_speed_kt": 453,
-   "track_deg": 40.97,
-   "lat": 36.79,
-   "lon": -7.65
-  },
-  {
-   "callsign": "IBS15BV",
-   "airline_icao": "IBS",
-   "type": "A21N",
-   "alt_ft": 36025,
-   "on_ground": false,
-   "ground_speed_kt": 457.1,
-   "track_deg": 41.19,
-   "lat": 36.94,
-   "lon": -7.49
-  },
-  {
-   "callsign": "NSZ4KR",
-   "airline_icao": "NSZ",
-   "type": "B38M",
-   "alt_ft": 37000,
-   "on_ground": false,
-   "ground_speed_kt": 451,
-   "track_deg": 192.68,
-   "lat": 37,
-   "lon": -8.03
-  },
-  {
-   "callsign": "RYR72MQ",
-   "airline_icao": "RYR",
-   "type": "B738",
-   "alt_ft": 34000,
-   "on_ground": false,
-   "ground_speed_kt": 448,
-   "track_deg": 5.38,
-   "lat": 36.49,
-   "lon": -7.81
-  },
-  {
-   "callsign": "RYR8WZ",
-   "airline_icao": "RYR",
-   "type": "B38M",
-   "alt_ft": 40000,
-   "on_ground": false,
-   "ground_speed_kt": 462.1,
-   "track_deg": 42.81,
-   "lat": 37.07,
-   "lon": -7.46
-  },
-  {
-   "callsign": "SVW22ES",
-   "airline_icao": "SVW",
-   "type": "F900",
-   "alt_ft": 40000,
-   "on_ground": false,
-   "ground_speed_kt": 465.1,
-   "track_deg": 27.12,
-   "lat": 37.19,
-   "lon": -8.59
-  },
-  {
-   "callsign": "TAP1717",
-   "airline_icao": "TAP",
-   "type": "E190",
-   "alt_ft": 5075,
-   "on_ground": false,
-   "ground_speed_kt": 269.6,
-   "track_deg": 73.85,
-   "lat": 37.03,
-   "lon": -8.39
-  },
-  {
-   "callsign": "TVF11SU",
-   "airline_icao": "TVF",
-   "type": "A20N",
-   "alt_ft": 1100,
-   "on_ground": false,
-   "ground_speed_kt": 151.1,
-   "track_deg": 99.52,
-   "lat": 37.03,
-   "lon": -8.08
-  },
-  {
-   "callsign": "TVF87GV",
-   "airline_icao": "TVF",
-   "type": "B738",
-   "alt_ft": 40000,
-   "on_ground": false,
-   "ground_speed_kt": 451.3,
-   "track_deg": 27.3,
-   "lat": 37.44,
-   "lon": -8.44
-  }
- ]
+ "airline": []
 }

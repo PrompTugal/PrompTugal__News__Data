@@ -3,6 +3,69 @@
  "source": "events-pt",
  "runs": [
   {
+   "at": "2026-12-04T07:05:38Z",
+   "finished": "2026-12-04T07:06:33Z",
+   "ok": 5,
+   "failed": 1,
+   "reads": [
+    {
+     "name": "lagos-robots",
+     "url": "https://www.cm-lagos.pt/robots.txt",
+     "at": "2026-12-04T07:05:40Z",
+     "status": 200,
+     "bytes": 285,
+     "sha256_prefix": "848b423d72457bb6",
+     "changed": false
+    },
+    {
+     "name": "lagos-eventos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos",
+     "at": "2026-12-04T07:06:18Z",
+     "status": 500,
+     "bytes": 31,
+     "sha256_prefix": "b239d6e385bdc32b",
+     "changed": true
+    },
+    {
+     "name": "figuras-robots",
+     "url": "https://teatrodasfiguras.pt/robots.txt",
+     "at": "2026-12-04T07:06:20Z",
+     "status": 200,
+     "bytes": 93,
+     "sha256_prefix": "7b51845953bb488e",
+     "changed": false
+    },
+    {
+     "name": "figuras-agenda",
+     "url": "https://teatrodasfiguras.pt/agenda",
+     "at": "2026-12-04T07:06:23Z",
+     "status": 200,
+     "bytes": 416201,
+     "sha256_prefix": "e09bb1d49b704328",
+     "changed": true
+    },
+    {
+     "name": "tavira-robots",
+     "url": "https://cm-tavira.pt/robots.txt",
+     "at": "2026-12-04T07:06:25Z",
+     "status": 404,
+     "bytes": 236,
+     "sha256_prefix": "9448f8a1159c9b14",
+     "changed": false,
+     "no_rules": true
+    },
+    {
+     "name": "tavira-events-p1",
+     "url": "https://cm-tavira.pt/site/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-04&end_date=2027-02-02",
+     "at": "2026-12-04T07:06:28Z",
+     "status": 200,
+     "bytes": 155842,
+     "sha256_prefix": "707a850a8b0329ef",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-03T18:05:45Z",
    "finished": "2026-12-03T18:06:04Z",
    "ok": 6,
