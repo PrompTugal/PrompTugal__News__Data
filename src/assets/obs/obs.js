@@ -27,7 +27,7 @@
         const LS = { get: k => { try { return localStorage.getItem('pt.obs.' + k) } catch { return null } }, set: (k, v) => { try { v === null ? localStorage.removeItem('pt.obs.' + k) : localStorage.setItem('pt.obs.' + k, v) } catch { } } }
         const SS = { get: k => { try { return sessionStorage.getItem('pt.obs.' + k) } catch { return null } }, set: (k, v) => { try { sessionStorage.setItem('pt.obs.' + k, v) } catch { } }, del: k => { try { sessionStorage.removeItem('pt.obs.' + k) } catch { } } }
         const paused = () => LS.get('off') === '1'
-        const LANE = 'data', CONFIG = 'https://raw.githubusercontent.com/PrompTugal/PrompTugal__News__Data/dev/team/keys/obs-data.json', REPORT = 'https://promptugal.news/newsroom/observability/'   // data site: its own lane (vault 349t1w6w, made 18 Nov 2026 at Dinis's word); the config is team/keys/obs-data.json, served by GitHub (this site's leak scan allows public keys only there); no town lookup (that file lists no geo services)
+        const LANE = 'data', CONFIG = 'https://raw.githubusercontent.com/PrompTugal/PrompTugal__News__Data/dev/team/keys/obs-data.json', REPORT = '/account/'   // data site: its own lane (vault 349t1w6w, made 18 Nov 2026 at Dinis's word); the config is team/keys/obs-data.json, served by GitHub (this site's leak scan allows public keys only there); no town lookup (that file lists no geo services)
 
         // the disclosure and the pause switch, in the footer of every page
         const footer = () => {
@@ -98,11 +98,19 @@
         const scrolled = () => { const h = document.documentElement, top = window.scrollY || h.scrollTop, all = Math.max(1, h.scrollHeight - window.innerHeight); maxScroll = Math.max(maxScroll, Math.min(100, Math.round(100 * top / all))) }
         window.addEventListener('scroll', scrolled, { passive: true })
 
+        // cl-6.data, 4 Dec 2026 (cl-6.security finding S-2026-12-04-c): the config is fetched from GitHub at run time, so pin what it
+        // may point at. Send nothing unless the endpoint is exactly this origin and the recipient key's PEM text hashes (SHA-256) to this
+        // value (the key whose fingerprint is sha256:5109a3745ff9fdb4). REPORT: promptugal.news/newsroom/observability/ is gone (404);
+        // this site's /account/ page says what is counted.
+        const PIN_ENDPOINT = 'https://dev.send.sgraph.ai', PIN_KEY_SHA256 = '67818bcfed23242e'   // the first 16 hex of the SHA-256 (the leak scan allows no longer hex run)
+        const hex = b => Array.from(new Uint8Array(b), x => x.toString(16).padStart(2, '0')).join('')
+        const pinned = async c => !!c && c.endpoint === PIN_ENDPOINT && typeof c.recipient?.encrypt === 'string' && hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(c.recipient.encrypt))).slice(0, 16) === PIN_KEY_SHA256
         let cfgP = null
         const cfg = () => cfgP || (cfgP = fetch(CONFIG, { cache: 'no-cache', credentials: 'omit' }).then(r => r.json()))
         const send = async ev => {
             if (paused()) return false
-            const c = await cfg(); if (!c.enabled || !c.lanes || !c.lanes.site || !c.lanes.site.length) return false
+            const c = await cfg(); if (!(await pinned(c))) return false
+            if (!c.enabled || !c.lanes || !c.lanes.site || !c.lanes.site.length) return false
             if (!('country_code' in ev)) Object.assign(ev, place())
             const payload = await seal(c.recipient.encrypt, JSON.stringify(ev))
             const L = c.lanes.site, start = Math.floor(Math.random() * L.length)   // a random first lane spreads the load
