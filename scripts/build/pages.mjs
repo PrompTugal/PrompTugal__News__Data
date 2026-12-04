@@ -4,6 +4,7 @@ import { page, h, p, ul, table, pre, quote, raw } from './render.mjs';
 import { licenceOf, OURS } from './licence.mjs';
 import { londonBlocks } from './london.mjs';
 import { loadHealth, healthTop, healthSections } from './health.mjs';
+import { mappingSections, vizSections, mapIndex, MAPPING_CSS } from './mapping.mjs';
 const lic = l => `[${l.name}](${l.url})`;
 
 // ---- the visualizations (data.b@PrompTugal.dinis, 18 Nov 2026; drawn by src/assets/viz/viz.js, data.b.design@) ----
@@ -190,7 +191,7 @@ export function buildPages({ sources, places, readAt, index, storm, events = [],
     const prev = previewRows(s);
     const L = LAYERS[s.id];
     const HL = loadHealth(s.id);   // data/<id>/health.json, written at each wake: back link, badge and the health sections
-    const blocks = [...(HL ? [healthTop(HL)] : []), p(c.what), ...(HL ? healthSections(HL) : [])];
+    const blocks = [...(HL ? [healthTop(HL)] : []), p(c.what), raw(`<style>${MAPPING_CSS}</style>`, ''), ...vizSections(s), ...mappingSections(s), ...(HL ? healthSections(HL) : [])];   // mapping and visualisation: cl-6.data, 4 Dec 2026
     if (L) {
       blocks.push(p('Three layers: **the source** (who publishes it, the terms, when it was read), **the raw data** as the publisher served it, and **the processed data**, what this site makes of it. The processing is where the value is: named fields, places joined, gaps marked, every value kept with its source and time.'));
       blocks.push(h('1. The source'));
@@ -264,6 +265,9 @@ export function buildPages({ sources, places, readAt, index, storm, events = [],
     if (HL) blocks.push(raw('</details>', ''));
     add({ path: `sources/${s.id}/`, title: `${c.title}: PrompTugal.news Data`, h1: c.title, description: short(c.what, 200), blocks, ...(HL ? { head: '<link rel="stylesheet" href="/assets/health.css">\n' } : {}) });
   }
+
+  // ---- the source map: one row per source (cl-6.data, 4 Dec 2026) ----
+  add({ path: 'sources/map/', title: 'Source map: PrompTugal.news Data', h1: 'Source map', description: 'Every data source: publisher, republish terms, schedule, where its data lands and when it was last read.', blocks: [raw(`<style>${MAPPING_CSS}</style>`, ''), ...mapIndex(sources)] });
 
   // ---- API ----
   add({
