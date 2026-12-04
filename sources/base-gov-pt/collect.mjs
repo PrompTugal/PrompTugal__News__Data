@@ -27,7 +27,12 @@ const MAX_ZIP = 100 * 1024 ** 2      // P59 (cl-6.abp, 3 Dec 2026): under 100 MB
 // cl-6.rights' register line exists (its record id goes in RIGHTS_5XX), else stop.
 const ROBOTS = 'https://dados.gov.pt/robots.txt'
 const RESOURCES = 'https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/'   // P59: the yearly file's URL must begin with this
-const RIGHTS_5XX = '6a3a19b'   // cl-6.rights, register/wikimedia-and-dados-robots.md Addendum 2, on Dinis's own word at 2026-12-03T02:58Z
+// P83 (cl-6.abp, drafted 4 Dec 2026, on Dinis's word at 15:08:19Z, decisions record 02da5cf part 6; cl-6.rights Addenda 8 and 9):
+// robots.txt is read first at every run. Read on only if it is byte for byte the file of 4 Dec 2026 (sha256 prefix below), whose
+// '*' group disallows /api/ and /s/. Any other answer stops the run, and cl-6.data tells cl-6.abp and cl-6.rights: a changed file,
+// any group naming Claude or Anthropic, a 4xx, a 5xx, a redirect or a challenge page.
+export const P83_SHA = '9e4680b71d436288'
+const RIGHTS_5XX = '6a3a19b'   // superseded by P83: a 5xx now stops like any other change. Was: cl-6.rights, register/wikimedia-and-dados-robots.md Addendum 2, on Dinis's own word at 2026-12-03T02:58Z
 const MAX_REQUESTS = 3   // data requests a run (metadata and yearly files); the robots.txt read is apart (P59 v1.7.128)
 const CLAUDE = /claudebot|claude-user|claude-web|claude-searchbot|anthropic-ai/i
 const PATHS = [`/api/1/datasets/${DATASET}/`, '/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/', '/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/0/contratos2026.zip']   // the last stands for each yearly file
@@ -153,17 +158,16 @@ export function allowedBy(rules, p) {
     return !best || best[0] === 'allow'
 }
 /** The verdict on dados.gov.pt/robots.txt: { ok, why } */
-export function robotsVerdict(status, text) {
-    if (status === 404) return { ok: true, why: 'no robots.txt (404): no rules published' }
-    if (typeof status === 'number' && status >= 500) return RIGHTS_5XX ? { ok: true, why: `robots.txt answered ${status}; read on under P59 and cl-6.rights ${RIGHTS_5XX}` } : { ok: false, why: `robots.txt answered ${status}: stopped until cl-6.rights' register line (P59)` }
-    if (status !== 200) return { ok: false, why: `robots.txt answered ${status}: stopped` }
+export function robotsVerdict(status, body) {
+    const text = Buffer.isBuffer(body) ? body.toString('utf8') : String(body ?? '')
+    const sha = sha256(Buffer.isBuffer(body) ? body : Buffer.from(text, 'utf8')).slice(0, 16)
+    if (status !== 200) return { ok: false, sha256_prefix: null, why: `robots.txt answered ${status}, not the file P83 allows: stopped; tell cl-6.abp and cl-6.rights (P83)` }
     if (/^\s*</.test(String(text)) || /<html|<body|<script/i.test(String(text))) return { ok: false, why: 'robots.txt answered 200 with an HTML page (a challenge or error page), not rules: treated as a refusal, stopped' }
     const groups = robotsGroups(text)
     const named = groups.filter(g => g.agents.some(a => CLAUDE.test(a)))
-    if (named.length) return { ok: false, why: `robots.txt names ${named.flatMap(g => g.agents.filter(a => CLAUDE.test(a))).join(', ')}: stopped (P59)` }
-    const star = groups.filter(g => g.agents.includes('*')).flatMap(g => g.rules)
-    for (const p of PATHS) if (!allowedBy(star, p)) return { ok: false, why: `robots.txt disallows ${p} for *: stopped` }
-    return { ok: true, why: 'robots.txt allows the paths read' }
+    if (named.length) return { ok: false, sha256_prefix: sha, why: `robots.txt names ${named.flatMap(g => g.agents.filter(a => CLAUDE.test(a))).join(', ')}: stopped; tell cl-6.abp and cl-6.rights (P83)` }
+    if (sha === P83_SHA) return { ok: true, sha256_prefix: sha, why: `robots.txt is the 4 Dec 2026 file (sha256 ${sha}); its '*' Disallow of /api/ and /s/ is read past under P83 (Dinis 15:08:19Z; cl-6.rights Addenda 8 and 9)` }
+    return { ok: false, sha256_prefix: sha, why: `robots.txt changed (sha256 ${sha}, P83 allows ${P83_SHA}): stopped; tell cl-6.abp and cl-6.rights (P83)` }
 }
 
 export default async function (run) {
@@ -179,12 +183,9 @@ export default async function (run) {
         if (r.status === 403 || r.status === 429) { stopRead(run, name, url, `HTTP ${r.status}: refused, stopped (P59)`); return null }
         return r
     }
-    // robots.txt at most once a day: a verdict younger than 24 hours that allowed the read is reused
-    let robots = prev?.dados_robots && prev.dados_robots.ok && Date.parse(run.started) - Date.parse(prev.dados_robots.checked_at) < DAY ? prev.dados_robots : null
-    if (!robots) {
-        const rr = await get(ROBOTS, { redirect: 'manual', tries: 1 }); note(run, 'robots', ROBOTS, rr)   // not counted: P59 v1.7.128 allows 3 data requests plus robots.txt
-        robots = { checked_at: rr.at, status: rr.status, ...robotsVerdict(rr.status, rr.ok ? rr.bytes.toString('utf8') : '') }
-    }
+    // P83: robots.txt first, at every run, compared with the file P83 allows (not counted: at most 3 data requests plus robots.txt)
+    const rr = await get(ROBOTS, { redirect: 'manual', tries: 1 }); note(run, 'robots', ROBOTS, rr)
+    const robots = { checked_at: rr.at, status: rr.status, ...robotsVerdict(rr.status, rr.status === 200 ? rr.bytes : Buffer.alloc(0)) }
     if (!robots.ok) { stopRead(run, 'robots-verdict', ROBOTS, robots.why); return null }
     const ds = await fetchOne('dataset', API); if (!ds) return null
     const meta = ds.ok ? ds.json() : null
