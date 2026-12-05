@@ -3,6 +3,32 @@
  "source": "carbon-intensity-london",
  "runs": [
   {
+   "at": "2026-12-05T07:04:54Z",
+   "finished": "2026-12-05T07:05:00Z",
+   "ok": 2,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "now",
+     "url": "https://api.carbonintensity.org.uk/regional/regionid/13",
+     "at": "2026-12-05T07:04:56Z",
+     "status": 200,
+     "bytes": 452,
+     "sha256_prefix": "b824339ee8287115",
+     "changed": true
+    },
+    {
+     "name": "forecast-48h",
+     "url": "https://api.carbonintensity.org.uk/regional/intensity/2026-12-05T07:00Z/fw48h/regionid/13",
+     "at": "2026-12-05T07:04:58Z",
+     "status": 200,
+     "bytes": 35739,
+     "sha256_prefix": "5a16c437c9702ecd",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-04T07:04:37Z",
    "finished": "2026-12-04T07:04:43Z",
    "ok": 2,

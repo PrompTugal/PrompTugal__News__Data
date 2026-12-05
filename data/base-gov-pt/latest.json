@@ -2,42 +2,42 @@
  "shape": "2",
  "source": "base-gov-pt",
  "title": "Public contracts (Portal BASE)",
- "read_at": "2026-12-04T18:04:07Z",
+ "read_at": "2026-12-05T07:04:38Z",
  "provenance": {
   "source": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "page": "https://www.base.gov.pt/",
-  "read_at": "2026-12-04T18:04:07Z",
+  "read_at": "2026-12-05T07:04:38Z",
   "by": "sources/base-gov-pt/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IMPIC publishes these contracts as open data on dados.gov.pt with the licence \"Outra (Domínio Público)\" (other-pd, public domain); we name IMPIC and the Portal BASE as the source and link each contract's page.",
   "dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "terms_page": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "how": "IMPIC's yearly file on dados.gov.pt (contratos2026.zip), stream-parsed in memory, the approach of PrompTugal__News__Civic tools/extract-base.mjs"
  },
- "about": "Public contracts published on the Portal BASE in the last 90 days (from 2026-09-05) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as \"a natural person\", and the contract's object text is then left out. Our record, not an official one: each contract links its page on base.gov.pt.",
+ "about": "Public contracts published on the Portal BASE in the last 90 days (from 2026-09-06) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as \"a natural person\", and the contract's object text is then left out. Our record, not an official one: each contract links its page on base.gov.pt.",
  "dados_robots": {
-  "checked_at": "2026-12-04T18:04:09Z",
+  "checked_at": "2026-12-05T07:04:41Z",
   "status": 200,
   "ok": true,
   "sha256_prefix": "9e4680b71d436288",
   "why": "robots.txt is the 4 Dec 2026 file (sha256 9e4680b71d436288); its '*' Disallow of /api/ and /s/ is read past under P83 (Dinis 15:08:19Z; cl-6.rights Addenda 8 and 9)"
  },
  "counts": {
-  "contracts": 1493,
+  "contracts": 1490,
   "places": 17,
   "by_place": {
    "lisboa": 323,
    "albufeira": 81,
    "alcoutim": 14,
    "aljezur": 43,
-   "castro-marim": 34,
-   "faro": 119,
+   "castro-marim": 33,
+   "faro": 118,
    "lagoa": 80,
    "lagos": 119,
    "loule": 197,
    "monchique": 20,
    "olhao": 66,
    "portimao": 131,
-   "sao-bras-de-alportel": 38,
+   "sao-bras-de-alportel": 37,
    "silves": 80,
    "tavira": 76,
    "vila-do-bispo": 21,
@@ -45,7 +45,7 @@
   },
   "records_scanned": null,
   "window_days": 90,
-  "objects_withheld": 1493
+  "objects_withheld": 1490
  },
  "note": "The dataset file had not changed since the last read, so it was not downloaded again; each contract keeps the time of the read that found it.",
  "dataset": {
@@ -23358,43 +23358,6 @@
      "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
     },
     "read_at": "2026-11-29T18:04:23Z"
-   },
-   {
-    "id": "15585869",
-    "place": "sao-bras-de-alportel",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de São Brás de Alportel",
-     "nif": "503219924"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "506871541",
-      "name": "Multitendas-Comércio e Aluguer de Tendas, S.A.",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 6399.75,
-    "base_price_eur": 7000,
-    "published": "2026-09-05",
-    "signed": "2026-09-02",
-    "decision": "2026-09-01",
-    "procedure": "Consulta Prévia",
-    "contract_types": [
-     "Locação de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15585869",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-11-29T18:04:23Z"
    }
   ],
   "loule": [
@@ -41458,43 +41421,6 @@
      "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
     },
     "read_at": "2026-11-29T18:04:23Z"
-   },
-   {
-    "id": "15585846",
-    "place": "faro",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Faro",
-     "nif": "506579425"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "508364434",
-      "name": "Metalofarense - Produtos Siderúrgicos, S.A.",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 11270.16,
-    "base_price_eur": 11270.16,
-    "published": "2026-09-05",
-    "signed": "2026-09-03",
-    "decision": "2026-08-25",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15585846",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-11-29T18:04:23Z"
    }
   ],
   "lagos": [
@@ -53507,43 +53433,6 @@
      "Aquisição de serviços"
     ],
     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15593499",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-11-29T18:04:23Z"
-   },
-   {
-    "id": "15585845",
-    "place": "castro-marim",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Castro Marim",
-     "nif": "506801969"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "504959239",
-      "name": "COTA 200, Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 19960,
-    "base_price_eur": 19960,
-    "published": "2026-09-05",
-    "signed": "2026-09-03",
-    "decision": "2026-08-06",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15585845",
     "license": {
      "name": "Outra (Domínio Público)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
