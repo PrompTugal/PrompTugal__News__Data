@@ -1,17 +1,17 @@
 {
  "source": "contracts-finder",
  "title": "London public contracts (Contracts Finder)",
- "read_at": "2026-12-05T07:05:43Z",
+ "read_at": "2026-12-05T18:05:07Z",
  "place": "london",
  "provenance": {
   "source": "https://www.contractsfinder.service.gov.uk/",
   "page": "https://www.contractsfinder.service.gov.uk/Search",
-  "read_at": "2026-12-05T07:05:43Z",
+  "read_at": "2026-12-05T18:05:07Z",
   "by": "sources/contracts-finder/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "Open Government Licence v3.0, Crown copyright (Crown Commercial Service); credit every value with: \"Contains public sector information licensed under the Open Government Licence v3.0.\" Every OCDS package carries the licence. robots.txt has no rules (page not found). The published search needs no token. Natural persons are not kept (suppliers can be sole traders). Not reviewed by a person.",
   "api": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search",
-  "window_from": "2026-12-04T07:05:43Z",
-  "window_to": "2026-12-05T07:05:43Z",
+  "window_from": "2026-12-04T18:05:07Z",
+  "window_to": "2026-12-05T18:05:07Z",
   "interface": "Contracts Finder published OCDS search (no key)",
   "robots": "https://www.contractsfinder.service.gov.uk/robots.txt answered page not found (no rules), 19 Nov 2026"
  },
@@ -25,213 +25,15 @@
  },
  "about": "Procurement notices that London public bodies published on Contracts Finder in the 24 hours before the read: each with its notice page, stage, title, buyer (as published: mostly public bodies, sometimes an agent publishing for one), the buyer's postcode district, value, award value and deadline, as published. London means the buyer's locality says London or its postcode area lies wholly inside Greater London (E, EC, N, NW, SE, SW, W, WC); bodies in the outer areas that straddle the boundary are not counted. When the locality says London it counts even if the postcode lies outside London: some national bodies publish a non-geographic postcode (HMRC uses SS99, Southend) with a London address. Suppliers and contacts are not kept. Source: Contracts Finder (Crown Commercial Service); OGL v3.0. A weak signal, not an audit.",
  "counts": {
-  "notices_in_window": 121,
-  "london_notices": 8,
+  "notices_in_window": 4,
+  "london_notices": 0,
   "windows_read": 6,
   "windows_full": 0,
   "complete": true,
-  "buyers": 6,
+  "buyers": 0,
   "fields_dropped_wording": 0,
-  "value_gbp_listed": 45205689
+  "value_gbp_listed": 0
  },
- "top_buyers": [
-  {
-   "buyer": "Department for Work and Pensions",
-   "notices": 2
-  },
-  {
-   "buyer": "Ferrovial BAM Rail Systems",
-   "notices": 2
-  },
-  {
-   "buyer": "H M REVENUE & CUSTOMS",
-   "notices": 1
-  },
-  {
-   "buyer": "Ministry of Justice",
-   "notices": 1
-  },
-  {
-   "buyer": "The Mayor's Office for Policing and Crime (MOPAC)",
-   "notices": 1
-  },
-  {
-   "buyer": "The Royal Free London NHS Foundation Trust",
-   "notices": 1
-  }
- ],
- "notices": [
-  {
-   "ocid": "ocds-b5fd17-f4340b48-2817-4940-9eeb-ac4e0bc514c8",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/35dc1379-970b-41a7-b893-9006f684ef3c",
-   "published": "2026-12-04T17:05:10Z",
-   "stage": [
-    "award"
-   ],
-   "title": "RFL - MAINT5013 - Anetic Aid Ltd equipment 3 year maintenance contract - Maintenance, Repair and Calibration of Medical Equipment - ref. 2021/S000-021535",
-   "buyer": "The Royal Free London NHS Foundation Trust",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "N19",
-   "status": "complete",
-   "value": {
-    "amount": 37236,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 37236,
-    "currency": "GBP"
-   },
-   "deadline": "2026-06-30T12:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-3636833f-5abb-4867-b283-91df33400314",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/55f5a4dc-bfea-4217-8a38-1fc2189501de",
-   "published": "2026-12-04T16:18:44Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Health Predictor Pilot - Academic Support for Development of an Evidence-Based Health Needs Assessment Framework",
-   "buyer": "Ministry of Justice",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "E14",
-   "status": "complete",
-   "value": {
-    "amount": 15628,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 15628,
-    "currency": "GBP"
-   },
-   "deadline": "2026-09-14T12:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-a80a5b6a-e97c-42f5-9bef-60620a942f8b",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/f272f218-af7d-4712-b09f-5d84dfb76b24",
-   "published": "2026-12-04T13:00:06Z",
-   "stage": [
-    "award"
-   ],
-   "title": "HMRC ECRM Implementation Partner",
-   "buyer": "H M REVENUE & CUSTOMS",
-   "buyer_locality": "LONDON",
-   "buyer_postcode_district": "SS99",
-   "status": "complete",
-   "value": {
-    "amount": 40000000,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 40000000,
-    "currency": "GBP"
-   },
-   "deadline": "2026-11-20T17:00:00Z",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-a725e638-23ce-4558-81ab-8b1641e6323f",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/34099329-5313-4e60-b080-ee7972b9b9ba",
-   "published": "2026-12-04T12:20:12Z",
-   "stage": [
-    "award"
-   ],
-   "title": "NCS MoG Level 4 Data Analyst Apprenticeship - ST0118",
-   "buyer": "Department for Work and Pensions",
-   "buyer_locality": "LONDON",
-   "buyer_postcode_district": "SW1H",
-   "status": "complete",
-   "value": null,
-   "award_value": {
-    "amount": 3000,
-    "currency": "GBP"
-   },
-   "deadline": "2026-09-30T17:00:00+01:00",
-   "procurement_method": "selective"
-  },
-  {
-   "ocid": "ocds-b5fd17-622e8365-f000-47c9-9f5a-5d7964534d9e",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/5b4bbbbe-9f8d-4b82-8273-91d0c9cf9263",
-   "published": "2026-12-04T12:00:56Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Office Relocation Furniture Services",
-   "buyer": "The Mayor's Office for Policing and Crime (MOPAC)",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SE1",
-   "status": "complete",
-   "value": {
-    "amount": 152824.86,
-    "currency": "GBP"
-   },
-   "award_value": {
-    "amount": 152824.86,
-    "currency": "GBP"
-   },
-   "deadline": "2026-12-03T00:00:00Z",
-   "procurement_method": null
-  },
-  {
-   "ocid": "ocds-b5fd17-4ca1458d-8619-4bd5-ac88-c9b136e67faa",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/85f490a7-dd51-4644-af82-e783d4fe2d4c",
-   "published": "2026-12-04T11:31:23Z",
-   "stage": [
-    "tender"
-   ],
-   "title": "Specialist Engineering Surveying Personnel",
-   "buyer": "Ferrovial BAM Rail Systems",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "NW1",
-   "status": "active",
-   "value": {
-    "amount": 2500000,
-    "currency": "GBP"
-   },
-   "award_value": null,
-   "deadline": "2026-12-18T18:49:00Z",
-   "procurement_method": null
-  },
-  {
-   "ocid": "ocds-b5fd17-d8811ecc-c10f-4d7d-a431-9329694f9653",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/da267db4-d324-48b9-a7a7-989c7564998a",
-   "published": "2026-12-04T11:31:12Z",
-   "stage": [
-    "tender"
-   ],
-   "title": "Specialist Engineering Surveying Equipment",
-   "buyer": "Ferrovial BAM Rail Systems",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "NW1",
-   "status": "active",
-   "value": {
-    "amount": 2500000,
-    "currency": "GBP"
-   },
-   "award_value": null,
-   "deadline": "2026-12-18T18:49:00Z",
-   "procurement_method": null
-  },
-  {
-   "ocid": "ocds-b5fd17-e8a77304-bd19-40fd-919f-f19d4d421bab",
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/c2eb14da-df05-4331-aeec-18138b32b597",
-   "published": "2026-12-04T10:16:41Z",
-   "stage": [
-    "award"
-   ],
-   "title": "T2G NCS MoG Award in Leadership & Management Level 5 Apprenticeship 8607-11",
-   "buyer": "Department for Work and Pensions",
-   "buyer_locality": "London",
-   "buyer_postcode_district": "SW1H",
-   "status": "complete",
-   "value": null,
-   "award_value": {
-    "amount": 3857,
-    "currency": "GBP"
-   },
-   "deadline": "2026-09-30T17:00:00+01:00",
-   "procurement_method": "selective"
-  }
- ]
+ "top_buyers": [],
+ "notices": []
 }

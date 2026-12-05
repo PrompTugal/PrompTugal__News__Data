@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-12-05T07:04:23Z",
+ "read_at": "2026-12-05T18:03:47Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-12-05T07:04:23Z",
+  "read_at": "2026-12-05T18:03:47Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,41 +18,42 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1796454266501,
+ "feed_time_ms": 1796493829502,
  "counts": {
   "airline": 2,
   "other_aircraft": 0,
   "other_on_ground": 0,
   "by_airline": {
-   "RYR": 1,
-   "VOE": 1
+   "EJU": 1,
+   "RUK": 1
   },
   "by_altitude_band": {
-   "30,000 ft and above": 2
+   "below 5,000 ft": 1,
+   "30,000 ft and above": 1
   }
  },
  "airline": [
   {
-   "callsign": "RYR72MQ",
-   "airline_icao": "RYR",
-   "type": "B738",
-   "alt_ft": 36000,
+   "callsign": "EJU68QY",
+   "airline_icao": "EJU",
+   "type": "A320",
+   "alt_ft": 3875,
    "on_ground": false,
-   "ground_speed_kt": 430.8,
-   "track_deg": 5.19,
-   "lat": 37.14,
-   "lon": -7.73
+   "ground_speed_kt": 228.1,
+   "track_deg": 100.87,
+   "lat": 37,
+   "lon": -7.84
   },
   {
-   "callsign": "VOE83LF",
-   "airline_icao": "VOE",
-   "type": "A319",
-   "alt_ft": 36975,
+   "callsign": "RUK77XW",
+   "airline_icao": "RUK",
+   "type": "B738",
+   "alt_ft": 41000,
    "on_ground": false,
-   "ground_speed_kt": 455.3,
-   "track_deg": 185.8,
-   "lat": 37.32,
-   "lon": -7.71
+   "ground_speed_kt": 468.5,
+   "track_deg": 185.88,
+   "lat": 36.43,
+   "lon": -7.83
   }
  ]
 }

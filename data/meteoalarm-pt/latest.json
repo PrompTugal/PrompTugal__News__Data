@@ -1,11 +1,11 @@
 {
  "source": "meteoalarm-pt",
  "title": "MeteoAlarm CAP feed for Portugal",
- "read_at": "2026-12-05T07:04:16Z",
+ "read_at": "2026-12-05T18:03:55Z",
  "provenance": {
   "source": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-portugal",
   "page": "https://www.meteoalarm.org/en/live/region/PT",
-  "read_at": "2026-12-05T07:04:16Z",
+  "read_at": "2026-12-05T18:03:55Z",
   "by": "sources/meteoalarm-pt/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "MeteoAlarm: re-users must name the national service (IPMA), keep the time of issue, link www.meteoalarm.org and publish MeteoAlarm's disclaimer. latest.json carries all four."
  },
@@ -15,20 +15,23 @@
   "meteoalarm": "https://www.meteoalarm.org/",
   "disclaimer": "Time delays between this website and the www.meteoalarm.org website are possible. For the most up-to-date awareness information as published by the participating National Meteorological and Hydrological Services, please refer to www.meteoalarm.org."
  },
- "sha256_prefix": "c2e9bd3b7db81467",
+ "sha256_prefix": "a651bb9d453e5f12",
  "bytes": 8949,
  "counts": {
   "messages": 5,
-  "not_expired": 4
+  "not_expired": 2
  },
  "changes": {
-  "since": "2026-12-04T18:04:15Z",
+  "since": "2026-12-05T07:04:16Z",
   "appeared": [
-   "2.49.0.0.620.0.PT.261205064908.AZ-10-678"
+   "2.49.0.0.620.0.PT.261205102839.PO-04-81",
+   "2.49.0.0.620.0.PT.261205102839.PO-04-82",
+   "2.49.0.0.620.0.PT.261205115157.AZ-10-679"
   ],
   "left": [
-   "2.49.0.0.620.0.PT.261129191435.AZ-10-673",
-   "2.49.0.0.620.0.PT.261129191435.AZ-10-674"
+   "2.49.0.0.620.0.PT.261203182406.PO-04-79",
+   "2.49.0.0.620.0.PT.261203182406.PO-04-80",
+   "2.49.0.0.620.0.PT.261204155718.AZ-10-677"
   ]
  },
  "messages": [
@@ -53,81 +56,6 @@
    "h": "560a640c50e1262e"
   },
   {
-   "id": "2.49.0.0.620.0.PT.261203182406.PO-04-79",
-   "sent_utc": "2026-12-03T18:24:06Z",
-   "msg_type": "Update",
-   "replaces": [
-    {
-     "id": "2.49.0.0.620.0.PT.261202110755.PO-04-77",
-     "sent_utc": "2026-12-02T11:07:55Z"
-    }
-   ],
-   "area": "Bragança",
-   "emma": "PT008",
-   "level": "yellow",
-   "hazard": "Fog",
-   "event": "Yellow Fog Warning",
-   "event_national": "Aviso Amarelo Nevoeiro",
-   "onset_utc": "2026-12-03T18:25:00Z",
-   "expires_utc": "2026-12-05T12:00:00Z",
-   "severity": "Moderate",
-   "certainty": "Likely",
-   "urgency": "Expected",
-   "text": "Persistence greater than 48 hours.",
-   "sender": "Instituto Português do Mar e da Atmosfera",
-   "h": "840b0e1b0e856aba"
-  },
-  {
-   "id": "2.49.0.0.620.0.PT.261203182406.PO-04-80",
-   "sent_utc": "2026-12-03T18:24:06Z",
-   "msg_type": "Update",
-   "replaces": [
-    {
-     "id": "2.49.0.0.620.0.PT.261202110755.PO-04-78",
-     "sent_utc": "2026-12-02T11:07:55Z"
-    }
-   ],
-   "area": "Guarda",
-   "emma": "PT012",
-   "level": "yellow",
-   "hazard": "Fog",
-   "event": "Yellow Fog Warning",
-   "event_national": "Aviso Amarelo Nevoeiro",
-   "onset_utc": "2026-12-03T18:25:00Z",
-   "expires_utc": "2026-12-05T12:00:00Z",
-   "severity": "Moderate",
-   "certainty": "Likely",
-   "urgency": "Expected",
-   "text": "Persistence greater than 48 hours.",
-   "sender": "Instituto Português do Mar e da Atmosfera",
-   "h": "6b163a4fdd8c1542"
-  },
-  {
-   "id": "2.49.0.0.620.0.PT.261204155718.AZ-10-677",
-   "sent_utc": "2026-12-04T15:57:18Z",
-   "msg_type": "Update",
-   "replaces": [
-    {
-     "id": "2.49.0.0.620.0.PT.261203092242.AZ-10-676",
-     "sent_utc": "2026-12-03T09:22:42Z"
-    }
-   ],
-   "area": "Açores - Grupo Oriental",
-   "emma": "PT003",
-   "level": "yellow",
-   "hazard": "Rain",
-   "event": "Yellow Rain Warning",
-   "event_national": "Aviso Amarelo Precipitação",
-   "onset_utc": "2026-12-04T17:00:00Z",
-   "expires_utc": "2026-12-05T12:00:00Z",
-   "severity": "Moderate",
-   "certainty": "Likely",
-   "urgency": "Expected",
-   "text": "Precipitation, at times HEAVY, potentially accompanied by thunderstorms.",
-   "sender": "Instituto Português do Mar e da Atmosfera",
-   "h": "ef8723dffdc31207"
-  },
-  {
    "id": "2.49.0.0.620.0.PT.261205064908.AZ-10-678",
    "sent_utc": "2026-12-05T06:49:08Z",
    "msg_type": "Alert",
@@ -146,6 +74,81 @@
    "text": "Precipitation sometimes STRONG, and may be accompanied by thunderstorm.",
    "sender": "Instituto Português do Mar e da Atmosfera",
    "h": "d6042a596500a337"
+  },
+  {
+   "id": "2.49.0.0.620.0.PT.261205102839.PO-04-81",
+   "sent_utc": "2026-12-05T10:28:39Z",
+   "msg_type": "Update",
+   "replaces": [
+    {
+     "id": "2.49.0.0.620.0.PT.261203182406.PO-04-79",
+     "sent_utc": "2026-12-03T18:24:06Z"
+    }
+   ],
+   "area": "Bragança",
+   "emma": "PT008",
+   "level": "yellow",
+   "hazard": "Fog",
+   "event": "Yellow Fog Warning",
+   "event_national": "Aviso Amarelo Nevoeiro",
+   "onset_utc": "2026-12-05T10:29:00Z",
+   "expires_utc": "2026-12-06T12:00:00Z",
+   "severity": "Moderate",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "text": "Persistence greater than 48 hours.",
+   "sender": "Instituto Português do Mar e da Atmosfera",
+   "h": "ca8c2c41834ab12e"
+  },
+  {
+   "id": "2.49.0.0.620.0.PT.261205102839.PO-04-82",
+   "sent_utc": "2026-12-05T10:28:39Z",
+   "msg_type": "Update",
+   "replaces": [
+    {
+     "id": "2.49.0.0.620.0.PT.261203182406.PO-04-80",
+     "sent_utc": "2026-12-03T18:24:06Z"
+    }
+   ],
+   "area": "Guarda",
+   "emma": "PT012",
+   "level": "yellow",
+   "hazard": "Fog",
+   "event": "Yellow Fog Warning",
+   "event_national": "Aviso Amarelo Nevoeiro",
+   "onset_utc": "2026-12-05T10:29:00Z",
+   "expires_utc": "2026-12-06T12:00:00Z",
+   "severity": "Moderate",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "text": "Persistence greater than 48 hours.",
+   "sender": "Instituto Português do Mar e da Atmosfera",
+   "h": "8ad6159d6f0ad51c"
+  },
+  {
+   "id": "2.49.0.0.620.0.PT.261205115157.AZ-10-679",
+   "sent_utc": "2026-12-05T11:51:57Z",
+   "msg_type": "Update",
+   "replaces": [
+    {
+     "id": "2.49.0.0.620.0.PT.261204155718.AZ-10-677",
+     "sent_utc": "2026-12-04T15:57:18Z"
+    }
+   ],
+   "area": "Açores - Grupo Oriental",
+   "emma": "PT003",
+   "level": "yellow",
+   "hazard": "Rain",
+   "event": "Yellow Rain Warning",
+   "event_national": "Aviso Amarelo Precipitação",
+   "onset_utc": "2026-12-05T11:52:00Z",
+   "expires_utc": "2026-12-05T18:00:00Z",
+   "severity": "Moderate",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "text": "Precipitation, at times HEAVY, potentially accompanied by thunderstorms.",
+   "sender": "Instituto Português do Mar e da Atmosfera",
+   "h": "a0508556e62230e4"
   }
  ]
 }
