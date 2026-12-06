@@ -3,6 +3,132 @@
  "source": "euvd",
  "runs": [
   {
+   "at": "2026-12-06T18:11:02Z",
+   "finished": "2026-12-06T18:13:08Z",
+   "ok": 13,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "robots-euvd",
+     "url": "https://euvd.enisa.europa.eu/robots.txt",
+     "at": "2026-12-06T18:11:07Z",
+     "status": 200,
+     "bytes": 67,
+     "sha256_prefix": "90d24bc3bf698ac1",
+     "changed": false
+    },
+    {
+     "name": "robots-services",
+     "url": "https://euvdservices.enisa.europa.eu/robots.txt",
+     "at": "2026-12-06T18:11:17Z",
+     "status": 404,
+     "bytes": 196,
+     "sha256_prefix": "80c3fe2ae1062abf",
+     "changed": false,
+     "no_rules": true
+    },
+    {
+     "name": "latest",
+     "url": "https://euvdservices.enisa.europa.eu/api/lastvulnerabilities",
+     "at": "2026-12-06T18:11:27Z",
+     "status": 200,
+     "bytes": 12477,
+     "sha256_prefix": "9c852c1ff725b8ea",
+     "changed": false
+    },
+    {
+     "name": "exploited",
+     "url": "https://euvdservices.enisa.europa.eu/api/exploitedvulnerabilities",
+     "at": "2026-12-06T18:11:37Z",
+     "status": 200,
+     "bytes": 9129,
+     "sha256_prefix": "f458a81658f40cb7",
+     "changed": false
+    },
+    {
+     "name": "exploited-total",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?exploited=true&size=1&page=0",
+     "at": "2026-12-06T18:11:47Z",
+     "status": 200,
+     "bytes": 2139,
+     "sha256_prefix": "4ed264fecb77b5c7",
+     "changed": false
+    },
+    {
+     "name": "updated-0",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-05&toUpdatedDate=2026-12-06&size=100&page=0",
+     "at": "2026-12-06T18:11:57Z",
+     "status": 200,
+     "bytes": 149412,
+     "sha256_prefix": "0db7dc312c8cf5b4",
+     "changed": true
+    },
+    {
+     "name": "updated-1",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-05&toUpdatedDate=2026-12-06&size=100&page=1",
+     "at": "2026-12-06T18:12:07Z",
+     "status": 200,
+     "bytes": 274529,
+     "sha256_prefix": "9243308a419cd1b5",
+     "changed": true
+    },
+    {
+     "name": "updated-2",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-05&toUpdatedDate=2026-12-06&size=100&page=2",
+     "at": "2026-12-06T18:12:17Z",
+     "status": 200,
+     "bytes": 460550,
+     "sha256_prefix": "8fd24a6050fe9f27",
+     "changed": true
+    },
+    {
+     "name": "updated-3",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-05&toUpdatedDate=2026-12-06&size=100&page=3",
+     "at": "2026-12-06T18:12:27Z",
+     "status": 200,
+     "bytes": 508086,
+     "sha256_prefix": "daa24dd1c5890e02",
+     "changed": true
+    },
+    {
+     "name": "updated-4",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-05&toUpdatedDate=2026-12-06&size=100&page=4",
+     "at": "2026-12-06T18:12:37Z",
+     "status": 200,
+     "bytes": 461234,
+     "sha256_prefix": "f92d042fd5af3c9c",
+     "changed": true
+    },
+    {
+     "name": "updated-5",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-05&toUpdatedDate=2026-12-06&size=100&page=5",
+     "at": "2026-12-06T18:12:47Z",
+     "status": 200,
+     "bytes": 451476,
+     "sha256_prefix": "c98d42981f0f4f0d",
+     "changed": true
+    },
+    {
+     "name": "updated-6",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-05&toUpdatedDate=2026-12-06&size=100&page=6",
+     "at": "2026-12-06T18:12:57Z",
+     "status": 200,
+     "bytes": 236135,
+     "sha256_prefix": "f55e27fd353d6eec",
+     "changed": true
+    },
+    {
+     "name": "updated-7",
+     "url": "https://euvdservices.enisa.europa.eu/api/search?fromUpdatedDate=2026-12-05&toUpdatedDate=2026-12-06&size=100&page=7",
+     "at": "2026-12-06T18:13:07Z",
+     "status": 200,
+     "bytes": 152625,
+     "sha256_prefix": "2c6feb3cd6612059",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-06T07:11:03Z",
    "finished": "2026-12-06T07:13:53Z",
    "ok": 17,

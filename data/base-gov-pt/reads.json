@@ -3,6 +3,41 @@
  "source": "base-gov-pt",
  "runs": [
   {
+   "at": "2026-12-06T18:05:17Z",
+   "finished": "2026-12-06T18:05:56Z",
+   "ok": 3,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "robots",
+     "url": "https://dados.gov.pt/robots.txt",
+     "at": "2026-12-06T18:05:19Z",
+     "status": 200,
+     "bytes": 526,
+     "sha256_prefix": "9e4680b71d436288",
+     "changed": false
+    },
+    {
+     "name": "dataset",
+     "url": "https://dados.gov.pt/api/1/datasets/66d72d488ca4b7cb2de28712/",
+     "at": "2026-12-06T18:05:22Z",
+     "status": 200,
+     "bytes": 45563,
+     "sha256_prefix": "b92ecc403af49ac2",
+     "changed": true
+    },
+    {
+     "name": "contratos2026.zip",
+     "url": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261206-100633-954b5d3b/contratos2026.zip",
+     "at": "2026-12-06T18:05:32Z",
+     "status": 200,
+     "bytes": 74126687,
+     "sha256_prefix": "2edb6ed79edf11bc",
+     "changed": "first read"
+    }
+   ]
+  },
+  {
    "at": "2026-12-06T07:04:11Z",
    "finished": "2026-12-06T07:04:16Z",
    "ok": 2,
