@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-12-05T18:03:47Z",
+ "read_at": "2026-12-06T07:03:59Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-12-05T18:03:47Z",
+  "read_at": "2026-12-06T07:03:59Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,42 +18,52 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1796493829502,
+ "feed_time_ms": 1796540642001,
  "counts": {
-  "airline": 2,
+  "airline": 3,
   "other_aircraft": 0,
   "other_on_ground": 0,
   "by_airline": {
-   "EJU": 1,
-   "RUK": 1
+   "RYR": 2,
+   "TVF": 1
   },
   "by_altitude_band": {
-   "below 5,000 ft": 1,
-   "30,000 ft and above": 1
+   "30,000 ft and above": 3
   }
  },
  "airline": [
   {
-   "callsign": "EJU68QY",
-   "airline_icao": "EJU",
-   "type": "A320",
-   "alt_ft": 3875,
+   "callsign": "RYR25AG",
+   "airline_icao": "RYR",
+   "type": "B738",
+   "alt_ft": 36000,
    "on_ground": false,
-   "ground_speed_kt": 228.1,
-   "track_deg": 100.87,
-   "lat": 37,
-   "lon": -7.84
+   "ground_speed_kt": 410.7,
+   "track_deg": 14.81,
+   "lat": 36.99,
+   "lon": -7.98
   },
   {
-   "callsign": "RUK77XW",
-   "airline_icao": "RUK",
+   "callsign": "RYR6WG",
+   "airline_icao": "RYR",
    "type": "B738",
-   "alt_ft": 41000,
+   "alt_ft": 36000,
    "on_ground": false,
-   "ground_speed_kt": 468.5,
-   "track_deg": 185.88,
-   "lat": 36.43,
-   "lon": -7.83
+   "ground_speed_kt": 407.2,
+   "track_deg": 14.65,
+   "lat": 36.41,
+   "lon": -8.17
+  },
+  {
+   "callsign": "TVF79EW",
+   "airline_icao": "TVF",
+   "type": "B738",
+   "alt_ft": 39000,
+   "on_ground": false,
+   "ground_speed_kt": 464.7,
+   "track_deg": 207.56,
+   "lat": 37.11,
+   "lon": -8.64
   }
  ]
 }

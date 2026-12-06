@@ -1,11 +1,11 @@
 {
  "source": "tfl-status",
  "title": "London line status (TfL)",
- "read_at": "2026-12-05T07:05:40Z",
+ "read_at": "2026-12-06T07:04:09Z",
  "provenance": {
   "source": "https://api.tfl.gov.uk/",
   "page": "https://api-portal.tfl.gov.uk/",
-  "read_at": "2026-12-05T07:05:40Z",
+  "read_at": "2026-12-06T07:04:09Z",
   "by": "sources/tfl-status/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "TfL's Transport Data Service terms (based on the Open Government Licence v2.0 with TfL amendments): free to copy, publish, distribute, transmit and adapt the information and to exploit it commercially and non-commercially; credit \"Powered by TfL Open Data\"; at most 500 calls a minute per feed; no implied endorsement.",
   "api": "https://api.tfl.gov.uk/Line/Mode/tube,overground,elizabeth-line,dlr,tram/Status"
@@ -20,8 +20,8 @@
  "attribution": "Powered by TfL Open Data",
  "counts": {
   "lines": 20,
-  "good_service": 17,
-  "not_good": 3,
+  "good_service": 12,
+  "not_good": 8,
   "fields_dropped_wording": 0
  },
  "lines": [
@@ -45,11 +45,11 @@
    "mode": "elizabeth-line",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 5,
+     "status": "Part Closure",
+     "reason": "ELIZABETH LINE: Sunday 6 December, until 0900, no service between West Drayton and Slough. Replacement bus service W1 operates between Hayes & Harlington and Slough via West Drayton and Langley (not serving Iver).",
+     "from": "2026-12-06T04:30:00Z",
+     "to": "2026-12-06T09:00:00Z"
     }
    ]
   },
@@ -73,11 +73,25 @@
    "mode": "overground",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 7,
+     "status": "Reduced Service",
+     "reason": "LIONESS LINE: Sunday 6 December, a reduced service will operate between Euston and South Hampstead, and the 2359 last train from Euston to Willesden Junction will not run.",
+     "from": "2026-12-06T04:30:00Z",
+     "to": "2026-12-07T01:29:00Z"
+    },
+    {
+     "severity": 7,
+     "status": "Reduced Service",
+     "reason": "LIONESS LINE: Sunday 6 December, a reduced service operates between Harrow & Wealdstone and Watford Junction.",
+     "from": "2026-12-06T04:30:00Z",
+     "to": "2026-12-07T01:29:00Z"
+    },
+    {
+     "severity": 5,
+     "status": "Part Closure",
+     "reason": "LIONESS LINE: Sunday 6 December, no service between Willesden Junction and Harrow & Wealdstone. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+     "from": "2026-12-06T04:30:00Z",
+     "to": "2026-12-07T01:29:00Z"
     }
    ]
   },
@@ -87,11 +101,18 @@
    "mode": "overground",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 7,
+     "status": "Reduced Service",
+     "reason": "MILDMAY LINE: Sunday 6 December, a reduced service will operate between Camden Road and Willesden Junction (via West Hampstead). Some trains will be diverted after Camden Road to/from Willesden Junction (Low Level) via South Hampstead, Kilburn High Road, Queens Park and Kensal Green.",
+     "from": "2026-12-06T04:30:00Z",
+     "to": "2026-12-07T01:29:00Z"
+    },
+    {
+     "severity": 5,
+     "status": "Part Closure",
+     "reason": "MILDMAY LINE: Sunday 6 December, no service between Willesden Junction and Richmond. There will also be no DISTRICT LINE service between Turnham Green and Richmond. Replacement bus service DL3 operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+     "from": "2026-12-06T04:30:00Z",
+     "to": "2026-12-07T01:29:00Z"
     }
    ]
   },
@@ -164,11 +185,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 5,
+     "status": "Part Closure",
+     "reason": "BAKERLOO LINE: Sunday 6 December, no service between Queens Park and Harrow & Wealdstone. There will also be no LIONESS LINE service between Willesden Junction and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+     "from": "2026-12-06T04:30:00Z",
+     "to": "2026-12-07T01:29:00Z"
     }
    ]
   },
@@ -206,11 +227,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 5,
+     "status": "Part Closure",
+     "reason": "DISTRICT LINE: Sunday 6 December, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between Willesden Junction and Richmond. Replacement bus service R operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+     "from": "2026-12-06T04:30:00Z",
+     "to": "2026-12-07T01:29:00Z"
     }
    ]
   },
@@ -262,11 +283,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 9,
+     "status": "Minor Delays",
+     "reason": "Northern Line: Minor delays due to an earlier fire alert at Tooting Broadway.",
+     "from": "2026-12-06T06:59:09Z",
+     "to": "2026-12-07T01:29:00Z"
     }
    ]
   },
@@ -276,11 +297,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 3,
-     "status": "Part Suspended",
-     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
-     "from": "2026-12-05T04:23:56Z",
-     "to": "2026-12-05T10:03:35Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
@@ -307,15 +328,8 @@
      "severity": 4,
      "status": "Planned Closure",
      "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
-     "from": "2026-12-05T04:15:00Z",
-     "to": "2026-12-05T23:59:00Z"
-    },
-    {
-     "severity": 20,
-     "status": "Service Closed",
-     "reason": "Waterloo and City Line: Service will resume at 06:00 on Monday.",
-     "from": "2026-12-05T00:44:13Z",
-     "to": "2026-12-05T10:03:35Z"
+     "from": "2026-12-06T04:15:00Z",
+     "to": "2026-12-06T23:59:00Z"
     }
    ]
   }
