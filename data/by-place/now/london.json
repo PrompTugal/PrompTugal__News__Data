@@ -1,7 +1,7 @@
 {
  "place": "london",
  "country": "GB",
- "read_at": "2026-12-07T07:11:51Z",
+ "read_at": "2026-12-07T18:13:01Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "coords": {
   "lat": 51.50722,
@@ -23,27 +23,27 @@
   "days": [
    {
     "date": "2026-12-07",
-    "t_min_c": 7.2,
-    "t_max_c": 8.5,
+    "t_min_c": 7.3,
+    "t_max_c": 9.1,
     "rain_mm": 0,
     "weather_code": 3
    },
    {
     "date": "2026-12-08",
-    "t_min_c": 7,
-    "t_max_c": 10,
-    "rain_mm": 0,
-    "weather_code": 3
+    "t_min_c": 7.1,
+    "t_max_c": 9.7,
+    "rain_mm": 2.1,
+    "weather_code": 53
    },
    {
     "date": "2026-12-09",
-    "t_min_c": 8.2,
-    "t_max_c": 11.8,
-    "rain_mm": 0.35,
-    "weather_code": 51
+    "t_min_c": 9.7,
+    "t_max_c": 12.6,
+    "rain_mm": 0,
+    "weather_code": 3
    }
   ],
-  "at": "2026-12-07T07:03:59Z",
+  "at": "2026-12-07T18:03:55Z",
   "expected_cadence": {
    "name": "twice a day",
    "seconds": 43200,
@@ -61,13 +61,13 @@
   "warnings": [
    {
     "id": "061WAF29Chertsey",
-    "severity": "Flood alert",
+    "severity": "Warning no longer in force",
     "area": "Chertsey Bourne",
     "url": "https://check-for-flooding.service.gov.uk/target-area/061WAF29Chertsey"
    }
   ],
   "stations": 10,
-  "at": "2026-12-07T07:08:36Z",
+  "at": "2026-12-07T18:06:15Z",
   "source": "https://data.promptugal.news/api/v1/ea-flood/latest.json",
   "attribution": "this uses Environment Agency flood and river level data from the real-time data API (Beta)",
   "license": {
@@ -78,11 +78,11 @@
  "reads": {
   "ea-flood": {
    "url": "https://data.promptugal.news/api/v1/ea-flood/latest.json",
-   "at": "2026-12-07T07:08:36Z"
+   "at": "2026-12-07T18:06:15Z"
   },
   "open-meteo-london": {
    "url": "https://data.promptugal.news/api/v1/open-meteo-london/latest.json",
-   "at": "2026-12-07T07:03:59Z"
+   "at": "2026-12-07T18:03:55Z"
   }
  }
 }
