@@ -2,51 +2,52 @@
  "shape": "2",
  "source": "base-gov-pt",
  "title": "Public contracts (Portal BASE)",
- "read_at": "2026-12-06T18:05:17Z",
+ "read_at": "2026-12-07T07:06:29Z",
  "provenance": {
   "source": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "page": "https://www.base.gov.pt/",
-  "read_at": "2026-12-06T18:05:17Z",
+  "read_at": "2026-12-07T07:06:29Z",
   "by": "sources/base-gov-pt/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IMPIC publishes these contracts as open data on dados.gov.pt with the licence \"Outra (Domínio Público)\" (other-pd, public domain); we name IMPIC and the Portal BASE as the source and link each contract's page.",
   "dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "terms_page": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "how": "IMPIC's yearly file on dados.gov.pt (contratos2026.zip), stream-parsed in memory, the approach of PrompTugal__News__Civic tools/extract-base.mjs"
  },
- "about": "Public contracts published on the Portal BASE in the last 90 days (from 2026-09-07) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as \"a natural person\", and the contract's object text is then left out. Our record, not an official one: each contract links its page on base.gov.pt.",
+ "about": "Public contracts published on the Portal BASE in the last 90 days (from 2026-09-08) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as \"a natural person\", and the contract's object text is then left out. Our record, not an official one: each contract links its page on base.gov.pt.",
  "dados_robots": {
-  "checked_at": "2026-12-06T18:05:19Z",
+  "checked_at": "2026-12-07T07:06:29Z",
   "status": 200,
   "ok": true,
   "sha256_prefix": "9e4680b71d436288",
   "why": "robots.txt is the 4 Dec 2026 file (sha256 9e4680b71d436288); its '*' Disallow of /api/ and /s/ is read past under P83 (Dinis 15:08:19Z; cl-6.rights Addenda 8 and 9)"
  },
  "counts": {
-  "contracts": 1618,
+  "contracts": 1596,
   "places": 17,
   "by_place": {
-   "lisboa": 373,
-   "albufeira": 91,
+   "lisboa": 368,
+   "albufeira": 90,
    "alcoutim": 15,
    "aljezur": 48,
    "castro-marim": 35,
    "faro": 122,
-   "lagoa": 81,
+   "lagoa": 79,
    "lagos": 127,
-   "loule": 216,
-   "monchique": 20,
+   "loule": 214,
+   "monchique": 18,
    "olhao": 72,
-   "portimao": 138,
+   "portimao": 135,
    "sao-bras-de-alportel": 37,
-   "silves": 88,
-   "tavira": 79,
-   "vila-do-bispo": 23,
-   "vila-real-de-santo-antonio": 53
+   "silves": 85,
+   "tavira": 78,
+   "vila-do-bispo": 22,
+   "vila-real-de-santo-antonio": 51
   },
-  "records_scanned": 226842,
+  "records_scanned": null,
   "window_days": 90,
-  "objects_withheld": 1618
+  "objects_withheld": 1596
  },
+ "note": "The dataset file had not changed since the last read, so it was not downloaded again; each contract keeps the time of the read that found it.",
  "dataset": {
   "name": "Contratos Públicos - Portal Base - IMPIC (open data on dados.gov.pt)",
   "dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
@@ -58,8 +59,7 @@
     "resource": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261206-100633-954b5d3b/contratos2026.zip",
     "resource_modified": "2026-12-06T10:06:33.109000+00:00",
     "bytes": 74126687,
-    "read_at": "2026-12-06T18:05:32Z",
-    "sha256_prefix": "2edb6ed79edf11bc"
+    "read_at": "2026-12-06T18:05:32Z"
    }
   ]
  },
@@ -6467,80 +6467,6 @@
      "Aquisição de serviços"
     ],
     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15591057",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15589080",
-    "place": "vila-real-de-santo-antonio",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Vila Real de Santo António",
-     "nif": "506833224"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "517899515",
-      "name": "Notaria Alice Conde. SP Unipessoal, Lda.",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 5150,
-    "base_price_eur": 5150,
-    "published": "2026-09-07",
-    "signed": "2026-08-26",
-    "decision": "2026-08-26",
-    "procedure": "Contratação excluída II",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589080",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15589198",
-    "place": "vila-real-de-santo-antonio",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Vila Real de Santo António",
-     "nif": "506833224"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "515170020",
-      "name": "Pedalar Sem Idade - Associação de Apoio à 3.ª Idade",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 11891.9,
-    "base_price_eur": 11891.9,
-    "published": "2026-09-07",
-    "signed": "2026-06-12",
-    "decision": "2026-06-12",
-    "procedure": "Contratação excluída II",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589198",
     "license": {
      "name": "Outra (Domínio Público)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
@@ -14460,78 +14386,6 @@
      "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
     },
     "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15586460",
-    "place": "loule",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "municipal company",
-    "contracting_entity": {
-     "name": "Loulé Concelho Global, EM, Unipessoal, SA",
-     "nif": "505493870",
-     "council": "loule"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "502420227",
-      "name": "ALGARDATA - Sistemas Informaticos, S.A.",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 8673.2,
-    "base_price_eur": 8673.2,
-    "published": "2026-09-07",
-    "signed": "2026-08-26",
-    "decision": "2026-08-21",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15586460",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15589653",
-    "place": "loule",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Loulé",
-     "nif": "502098139"
-    },
-    "contractors": [
-     {
-      "kind": "a natural person"
-     }
-    ],
-    "price_eur": 14000,
-    "base_price_eur": 14400,
-    "published": "2026-09-07",
-    "signed": "2026-09-07",
-    "decision": "2026-08-25",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589653",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
    }
   ],
   "lagos": [
@@ -22337,117 +22191,6 @@
      "Aquisição de bens móveis"
     ],
     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15594626",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15587246",
-    "place": "silves",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Silves",
-     "nif": "506818837"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "513138188",
-      "name": "Sincelo, Sistemas de Informação, Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 25692.62,
-    "base_price_eur": 25692.62,
-    "published": "2026-09-07",
-    "signed": "2026-08-11",
-    "decision": "2026-07-30",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15587246",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15588405",
-    "place": "silves",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Silves",
-     "nif": "506818837"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "506455874",
-      "name": "Pro-Gótica , Arquitetura e Engenharia, Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 39980,
-    "base_price_eur": 42500,
-    "published": "2026-09-07",
-    "signed": "2026-09-02",
-    "decision": "2026-08-06",
-    "procedure": "Consulta Prévia",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15588405",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15589066",
-    "place": "silves",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Silves",
-     "nif": "506818837"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "506555658",
-      "name": "VESTIPROTEGE, LDA.",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 19995,
-    "base_price_eur": 19995,
-    "published": "2026-09-07",
-    "signed": "2026-09-02",
-    "decision": "2026-08-20",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589066",
     "license": {
      "name": "Outra (Domínio Público)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
@@ -35969,191 +35712,6 @@
      "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
     },
     "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15586295",
-    "place": "lisboa",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Lisboa",
-     "nif": "500051070"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "503304450",
-      "name": "3LM Publicidade e Imagem Uni. Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 5767.72,
-    "base_price_eur": 5767.72,
-    "published": "2026-09-07",
-    "signed": "2026-09-01",
-    "decision": "2026-08-25",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15586295",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15587929",
-    "place": "lisboa",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Lisboa",
-     "nif": "500051070"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "503432350",
-      "name": "Autoengenhocas - Reparações de Automóveis, Limitada",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 19923,
-    "base_price_eur": 19950,
-    "published": "2026-09-07",
-    "signed": "2026-08-24",
-    "decision": "2026-07-24",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15587929",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15588844",
-    "place": "lisboa",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Lisboa",
-     "nif": "500051070"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "501379754",
-      "name": "MANUEL GOMES DE ALMEIDA & FILHO, LDA",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 143245.46,
-    "base_price_eur": 149870.61,
-    "published": "2026-09-07",
-    "signed": "2026-08-06",
-    "decision": "2026-07-21",
-    "procedure": "Concurso público",
-    "contract_types": [
-     "Empreitadas de obras públicas"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15588844",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15589079",
-    "place": "lisboa",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Lisboa",
-     "nif": "500051070"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "503961132",
-      "name": "AMOP - Artefactos de Cimento Moldados Pré-Fabricados, Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 63755,
-    "base_price_eur": 63775,
-    "published": "2026-09-07",
-    "signed": "2026-09-01",
-    "decision": "2026-08-17",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589079",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15589712",
-    "place": "lisboa",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Lisboa",
-     "nif": "500051070"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "505254913",
-      "name": "Interdima Comércio de Materiais para Construção Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 10777,
-    "base_price_eur": 10777,
-    "published": "2026-09-07",
-    "signed": "2026-09-03",
-    "decision": "2026-08-13",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589712",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
    }
   ],
   "olhao": [
@@ -41668,77 +41226,6 @@
      "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
     },
     "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15588271",
-    "place": "lagoa",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Lagoa",
-     "nif": "506804240"
-    },
-    "contractors": [
-     {
-      "kind": "a natural person"
-     }
-    ],
-    "price_eur": 14175,
-    "base_price_eur": 14175,
-    "published": "2026-09-07",
-    "signed": "2026-09-03",
-    "decision": "2026-08-03",
-    "procedure": "Contratação excluída II",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15588271",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15588582",
-    "place": "lagoa",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Lagoa",
-     "nif": "506804240"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "505506386",
-      "name": "Domingo no Mundo - Soc. Entretenimento lda.",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 70830,
-    "base_price_eur": 70830,
-    "published": "2026-09-07",
-    "signed": "2026-09-07",
-    "decision": "2026-09-04",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15588582",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
    }
   ],
   "vila-do-bispo": [
@@ -42547,43 +42034,6 @@
      "Aquisição de bens móveis"
     ],
     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15624098",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15586479",
-    "place": "vila-do-bispo",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Vila do Bispo",
-     "nif": "506730573"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "501111727",
-      "name": "Pontautos - Comércio de Automóveis,Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 149000,
-    "base_price_eur": 149000,
-    "published": "2026-09-07",
-    "signed": "2026-09-02",
-    "decision": "2026-08-24",
-    "procedure": "Concurso público",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15586479",
     "license": {
      "name": "Outra (Domínio Público)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
@@ -45895,43 +45345,6 @@
      "Aquisição de serviços"
     ],
     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15593286",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15588668",
-    "place": "albufeira",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Albufeira",
-     "nif": "503539473"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "510183930",
-      "name": "Hermínia Pires, Decorações, Lda.",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 12831,
-    "base_price_eur": 12831,
-    "published": "2026-09-07",
-    "signed": "2026-09-07",
-    "decision": "2026-08-28",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15588668",
     "license": {
      "name": "Outra (Domínio Público)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
@@ -54529,114 +53942,6 @@
      "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
     },
     "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15588934",
-    "place": "portimao",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Portimão",
-     "nif": "505309939"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "501745068",
-      "name": "VIANAS, SA",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 180848.75,
-    "base_price_eur": 180850,
-    "published": "2026-09-07",
-    "signed": "2026-09-04",
-    "decision": "2026-08-05",
-    "procedure": "Concurso público",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15588934",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15589741",
-    "place": "portimao",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Portimão",
-     "nif": "505309939"
-    },
-    "contractors": [
-     {
-      "kind": "a natural person"
-     }
-    ],
-    "price_eur": 14120,
-    "base_price_eur": 14120,
-    "published": "2026-09-07",
-    "signed": "2026-09-07",
-    "decision": "2026-08-12",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589741",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15589746",
-    "place": "portimao",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Portimão",
-     "nif": "505309939"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "502381973",
-      "name": "Data Juris - Direito e Informática, Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 14340,
-    "base_price_eur": 14340,
-    "published": "2026-09-07",
-    "signed": "2026-09-07",
-    "decision": "2026-08-19",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589746",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
    }
   ],
   "tavira": [
@@ -57545,44 +56850,6 @@
      "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
     },
     "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15589210",
-    "place": "tavira",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "municipal company",
-    "contracting_entity": {
-     "name": "Taviraverde - Empresa Municipal de Ambiente, EM",
-     "nif": "507236335",
-     "council": "tavira"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "507838653",
-      "name": "ADESUS, Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 3800,
-    "base_price_eur": 3800,
-    "published": "2026-09-07",
-    "signed": "2026-08-14",
-    "decision": "2026-08-14",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15589210",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
    }
   ],
   "sao-bras-de-alportel": [
@@ -59600,77 +58867,6 @@
      "Aquisição de serviços"
     ],
     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15607470",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15588440",
-    "place": "monchique",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Monchique",
-     "nif": "506826961"
-    },
-    "contractors": [
-     {
-      "kind": "a natural person"
-     }
-    ],
-    "price_eur": 22554.16,
-    "base_price_eur": 23000,
-    "published": "2026-09-07",
-    "signed": "2026-09-07",
-    "decision": "2026-09-03",
-    "procedure": "Consulta Prévia",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15588440",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-06T18:05:32Z"
-   },
-   {
-    "id": "15588814",
-    "place": "monchique",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Monchique",
-     "nif": "506826961"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "505223732",
-      "name": "Gestinvento - Energias e Representações de Equipamentos, Unip., Lda",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 9625,
-    "base_price_eur": 9625,
-    "published": "2026-09-07",
-    "signed": "2026-09-04",
-    "decision": "2026-08-26",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de bens móveis"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15588814",
     "license": {
      "name": "Outra (Domínio Público)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",

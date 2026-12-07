@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-12-06T18:05:04Z",
+ "read_at": "2026-12-07T07:04:06Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-12-06T18:05:04Z",
+  "read_at": "2026-12-07T07:04:06Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,42 +18,41 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1796580306016,
+ "feed_time_ms": 1796627048636,
  "counts": {
   "airline": 2,
   "other_aircraft": 0,
   "other_on_ground": 0,
   "by_airline": {
-   "IBS": 1,
-   "VLG": 1
+   "RYR": 2
   },
   "by_altitude_band": {
-   "15,000 to 30,000 ft": 1,
-   "30,000 ft and above": 1
+   "30,000 ft and above": 1,
+   "5,000 to 15,000 ft": 1
   }
  },
  "airline": [
   {
-   "callsign": "IBS15BV",
-   "airline_icao": "IBS",
-   "type": "A21N",
-   "alt_ft": 37975,
+   "callsign": "RYR24GK",
+   "airline_icao": "RYR",
+   "type": "B738",
+   "alt_ft": 36000,
    "on_ground": false,
-   "ground_speed_kt": 403.1,
-   "track_deg": 41.48,
-   "lat": 37.21,
-   "lon": -7.19
+   "ground_speed_kt": 410.4,
+   "track_deg": 14.68,
+   "lat": 37.03,
+   "lon": -7.97
   },
   {
-   "callsign": "VLG81WX",
-   "airline_icao": "VLG",
-   "type": "A321",
-   "alt_ft": 26000,
+   "callsign": "RYR48SG",
+   "airline_icao": "RYR",
+   "type": "B38M",
+   "alt_ft": 6975,
    "on_ground": false,
-   "ground_speed_kt": 380.3,
-   "track_deg": 49.69,
-   "lat": 36.99,
-   "lon": -7.45
+   "ground_speed_kt": 291.5,
+   "track_deg": 55.76,
+   "lat": 37.05,
+   "lon": -7.7
   }
  ]
 }
