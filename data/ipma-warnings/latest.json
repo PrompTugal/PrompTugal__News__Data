@@ -1,20 +1,20 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "read_at": "2026-12-08T07:03:54Z",
+ "read_at": "2026-12-08T18:03:43Z",
  "provenance": {
   "source": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
-  "read_at": "2026-12-08T07:03:54Z",
+  "read_at": "2026-12-08T18:03:43Z",
   "by": "sources/ipma-warnings/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IPMA: free to copy and use for personal or public use if the use has no profit-making or offensive purpose; always name IPMA as the source."
  },
  "about": "IPMA's weather warnings, every area: the active ones (yellow, orange, red) in full, and a count of the rest. Times as IPMA gives them (Portugal local time). Not a warning service: follow IPMA and ANEPC.",
  "counts": {
-  "active": 3,
+  "active": 4,
   "by_level": {
-   "yellow": 2,
-   "orange": 1
+   "orange": 2,
+   "yellow": 2
   },
   "green": 200,
   "areas": 25
@@ -25,10 +25,20 @@
    "area_name": "Azores, central group",
    "type": "rain",
    "type_pt": "Precipitação",
+   "level": "orange",
+   "start": "2026-12-08T08:15:00",
+   "end": "2026-12-08T18:00:00",
+   "text": "Precipitação FORTE, podendo ser acompanhada por trovoada."
+  },
+  {
+   "area": "ACE",
+   "area_name": "Azores, central group",
+   "type": "rain",
+   "type_pt": "Precipitação",
    "level": "yellow",
-   "start": "2026-12-08T00:00:00",
+   "start": "2026-12-08T18:00:00",
    "end": "2026-12-09T00:00:00",
-   "text": "Precipitação por vezes FORTE."
+   "text": "Precipitação por vezes FORTE, podendo ser acompanhada por trovoada."
   },
   {
    "area": "AOC",
@@ -36,8 +46,8 @@
    "type": "rain",
    "type_pt": "Precipitação",
    "level": "orange",
-   "start": "2026-12-08T06:00:00",
-   "end": "2026-12-08T15:00:00",
+   "start": "2026-12-08T08:15:00",
+   "end": "2026-12-08T18:00:00",
    "text": "Precipitação FORTE, podendo ser acompanhada de trovoada."
   },
   {
@@ -46,9 +56,9 @@
    "type": "rain",
    "type_pt": "Precipitação",
    "level": "yellow",
-   "start": "2026-12-08T15:00:00",
-   "end": "2026-12-08T21:00:00",
-   "text": "Precipitação por vezes FORTE, podendo ser acompanhada de trovoada."
+   "start": "2026-12-08T18:00:00",
+   "end": "2026-12-09T00:00:00",
+   "text": "Precipitação por vezes FORTE, podendo ser acompanhada por trovoada."
   }
  ]
 }
