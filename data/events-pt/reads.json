@@ -3,6 +3,78 @@
  "source": "events-pt",
  "runs": [
   {
+   "at": "2026-12-08T07:05:53Z",
+   "finished": "2026-12-08T07:06:18Z",
+   "ok": 7,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "lagos-robots",
+     "url": "https://www.cm-lagos.pt/robots.txt",
+     "at": "2026-12-08T07:05:55Z",
+     "status": 200,
+     "bytes": 285,
+     "sha256_prefix": "848b423d72457bb6",
+     "changed": false
+    },
+    {
+     "name": "lagos-eventos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos",
+     "at": "2026-12-08T07:05:58Z",
+     "status": 200,
+     "bytes": 157289,
+     "sha256_prefix": "1245802bd4891213",
+     "changed": true
+    },
+    {
+     "name": "figuras-robots",
+     "url": "https://teatrodasfiguras.pt/robots.txt",
+     "at": "2026-12-08T07:06:00Z",
+     "status": 200,
+     "bytes": 93,
+     "sha256_prefix": "7b51845953bb488e",
+     "changed": false
+    },
+    {
+     "name": "figuras-agenda",
+     "url": "https://teatrodasfiguras.pt/agenda",
+     "at": "2026-12-08T07:06:03Z",
+     "status": 200,
+     "bytes": 409757,
+     "sha256_prefix": "d6c6fee972fee85c",
+     "changed": false
+    },
+    {
+     "name": "tavira-robots",
+     "url": "https://cm-tavira.pt/robots.txt",
+     "at": "2026-12-08T07:06:05Z",
+     "status": 404,
+     "bytes": 236,
+     "sha256_prefix": "9448f8a1159c9b14",
+     "changed": false,
+     "no_rules": true
+    },
+    {
+     "name": "tavira-events-p1",
+     "url": "https://cm-tavira.pt/site/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-08&end_date=2027-02-06",
+     "at": "2026-12-08T07:06:08Z",
+     "status": 200,
+     "bytes": 184791,
+     "sha256_prefix": "938748b306bf73be",
+     "changed": true
+    },
+    {
+     "name": "tavira-events-p2",
+     "url": "https://cm-tavira.pt/site/wp-json/tribe/events/v1/events?per_page=50&page=2&start_date=2026-12-08&end_date=2027-02-06",
+     "at": "2026-12-08T07:06:13Z",
+     "status": 200,
+     "bytes": 72250,
+     "sha256_prefix": "2764329fdb8a7563",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-07T18:05:26Z",
    "finished": "2026-12-07T18:05:53Z",
    "ok": 7,

@@ -1,12 +1,12 @@
 {
  "source": "nvd-kev",
  "title": "NVD's record of every CVE on CISA's KEV list",
- "read_at": "2026-12-07T07:05:18Z",
+ "read_at": "2026-12-08T07:04:49Z",
  "notice": "This product uses the NVD API but is not endorsed or certified by the NVD.",
  "provenance": {
   "source": "https://nvd.nist.gov/",
   "page": "https://nvd.nist.gov/developers/vulnerabilities",
-  "read_at": "2026-12-07T07:05:18Z",
+  "read_at": "2026-12-08T07:04:49Z",
   "by": "sources/nvd-kev/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "NVD API Terms of Use: the API is for building a service to \"search, display, analyze, retrieve, view and otherwise get\" NVD data; asked to display \"This product uses the NVD API but is not endorsed or certified by the NVD.\"; the NVD name may identify the source but not imply endorsement; if you modify the content you may not attribute it to the NVD (our totals are ours, our per-CVE values are kept as served); public rate limit 5 requests in a rolling 30 seconds without a key (we use none, seven seconds apart); no more than once every two hours (we read every 6 hours). Not reviewed by a person.",
   "api": "https://services.nvd.nist.gov/rest/json/cves/2.0?hasKev",
@@ -14,10 +14,10 @@
  },
  "about": "NVD's record of every CVE on CISA's Known Exploited Vulnerabilities list, read once a day with the API's hasKev filter, in the same per-CVE shape as /api/v1/nvd-cve/latest.json (cves[]): CNA (domain only), status, CVSS, weakness types, vendors and products, published and lastModified, plus kev.added and kev.action_due as NVD serves them. Descriptions and references are not kept. Values are NVD's, as served.",
  "counts": {
-  "cves": 1814,
-  "nvd_total": 1814,
+  "cves": 1815,
+  "nvd_total": 1815,
   "pages_complete": true,
-  "with_products": 1814
+  "with_products": 1815
  },
  "cves": [
   {
@@ -70217,6 +70217,39 @@
    "kev": {
     "added": "2026-12-04",
     "action_due": "2026-12-07"
+   }
+  },
+  {
+   "id": "CVE-2026-145693",
+   "published": "2026-12-07T19:17:39.013",
+   "lastModified": "2026-12-08T05:18:57.293",
+   "vulnStatus": "Analyzed",
+   "cna": "microsoft.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 9.3,
+    "severity": "CRITICAL",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-79"
+   ],
+   "products": [
+    {
+     "vendor": "microsoft",
+     "product": "exchange_server"
+    },
+    {
+     "vendor": "microsoft",
+     "product": "exchange_server_subscription_edition"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cpe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+   "kev": {
+    "added": "2026-12-07",
+    "action_due": "2026-12-10"
    }
   },
   {
