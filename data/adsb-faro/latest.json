@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-12-08T18:03:40Z",
+ "read_at": "2026-12-09T07:03:59Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-12-08T18:03:40Z",
+  "read_at": "2026-12-09T07:03:59Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,29 +18,13 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1796753023000,
+ "feed_time_ms": 1796799842500,
  "counts": {
-  "airline": 1,
+  "airline": 0,
   "other_aircraft": 0,
   "other_on_ground": 0,
-  "by_airline": {
-   "IBS": 1
-  },
-  "by_altitude_band": {
-   "30,000 ft and above": 1
-  }
+  "by_airline": {},
+  "by_altitude_band": {}
  },
- "airline": [
-  {
-   "callsign": "IBS15BV",
-   "airline_icao": "IBS",
-   "type": "A21N",
-   "alt_ft": 35975,
-   "on_ground": false,
-   "ground_speed_kt": 398.5,
-   "track_deg": 49.27,
-   "lat": 36.83,
-   "lon": -7.68
-  }
- ]
+ "airline": []
 }

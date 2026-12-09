@@ -1,11 +1,11 @@
 {
  "source": "tfl-status",
  "title": "London line status (TfL)",
- "read_at": "2026-12-08T07:03:46Z",
+ "read_at": "2026-12-09T07:04:10Z",
  "provenance": {
   "source": "https://api.tfl.gov.uk/",
   "page": "https://api-portal.tfl.gov.uk/",
-  "read_at": "2026-12-08T07:03:46Z",
+  "read_at": "2026-12-09T07:04:10Z",
   "by": "sources/tfl-status/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "TfL's Transport Data Service terms (based on the Open Government Licence v2.0 with TfL amendments): free to copy, publish, distribute, transmit and adapt the information and to exploit it commercially and non-commercially; credit \"Powered by TfL Open Data\"; at most 500 calls a minute per feed; no implied endorsement.",
   "api": "https://api.tfl.gov.uk/Line/Mode/tube,overground,elizabeth-line,dlr,tram/Status"
@@ -20,8 +20,8 @@
  "attribution": "Powered by TfL Open Data",
  "counts": {
   "lines": 20,
-  "good_service": 17,
-  "not_good": 3,
+  "good_service": 16,
+  "not_good": 4,
   "fields_dropped_wording": 0
  },
  "lines": [
@@ -90,8 +90,8 @@
      "severity": 7,
      "status": "Reduced Service",
      "reason": "MILDMAY LINE: Tuesday 8 and Wednesday 9 December, the 0558 first train from Richmond to Stratford will not run. Customers from Richmond should use the next train at 0608. The 0705 train from Stratford to Richmond will start from Dalston Kingsland at 0718",
-     "from": "2026-12-08T05:55:00Z",
-     "to": "2026-12-08T07:20:00Z"
+     "from": "2026-12-09T05:55:00Z",
+     "to": "2026-12-09T07:20:00Z"
     }
    ]
   },
@@ -129,11 +129,11 @@
    "mode": "overground",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 6,
+     "status": "Severe Delays",
+     "reason": "Windrush Line: Severe delays between Sydenham and West Croydon due to an earlier customer incident. GOOD SERVICE on the rest of the line",
+     "from": "2026-12-09T06:46:33Z",
+     "to": "2026-12-10T01:29:00Z"
     }
    ]
   },
@@ -185,11 +185,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 9,
+     "status": "Minor Delays",
+     "reason": "Circle Line: Minor delays clockwise only due to an earlier faulty train at Embankment. GOOD SERVICE anticlockwise.",
+     "from": "2026-12-09T06:28:49Z",
+     "to": "2026-12-10T01:29:00Z"
     }
    ]
   },
@@ -227,11 +227,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 6,
-     "status": "Severe Delays",
-     "reason": "Jubilee Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses and Thameslink, Mildmay line, Elizabeth line, C2C and DLR.",
-     "from": "2026-12-08T06:37:37Z",
-     "to": "2026-12-09T01:29:00Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
@@ -241,11 +241,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 6,
-     "status": "Severe Delays",
-     "reason": "Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier points failure at Neasden. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway, Chiltern Railway and Thameslink. GOOD SERVICE on the rest of the line.",
-     "from": "2026-12-08T06:56:08Z",
-     "to": "2026-12-09T01:29:00Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
@@ -269,11 +269,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 3,
+     "status": "Part Suspended",
+     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
+     "from": "2026-12-09T04:25:38Z",
+     "to": "2026-12-09T10:03:26Z"
     }
    ]
   },

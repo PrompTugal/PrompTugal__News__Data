@@ -1,6 +1,6 @@
 {
  "place": "aljezur",
- "read_at": "2026-12-08T18:14:59Z",
+ "read_at": "2026-12-09T07:17:34Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "coords": {
   "lat": 37.31778,
@@ -23,14 +23,14 @@
   "id": 1210789,
   "km": 0,
   "reading": {
-   "at": "2026-12-08T17:00:00Z",
-   "temp_c": 17.7,
-   "humidity_pct": 69,
-   "wind_kmh": 9.7,
-   "wind_dir_id": 8,
+   "at": "2026-12-09T06:00:00Z",
+   "temp_c": -0.1,
+   "humidity_pct": 99,
+   "wind_kmh": 0.4,
+   "wind_dir_id": 3,
    "rain_mm": 0,
    "pressure_hpa": null,
-   "radiation_kj_m2": 260.5
+   "radiation_kj_m2": 0
   },
   "page": "https://www.ipma.pt/en/otempo/obs.superficie/",
   "source": "https://api.ipma.pt/open-data/observation/meteorology/stations/observations.json"
@@ -42,39 +42,39 @@
   "page": "https://www.ipma.pt/en/otempo/prev.localidade.hora/",
   "days": [
    {
-    "date": "2026-12-08",
-    "t_min_c": 9.2,
-    "t_max_c": 20,
-    "rain_prob_pct": 0,
-    "weather_type": 1
-   },
-   {
     "date": "2026-12-09",
     "t_min_c": 8.1,
-    "t_max_c": 19.2,
+    "t_max_c": 19,
     "rain_prob_pct": 0,
     "weather_type": 1
    },
    {
     "date": "2026-12-10",
-    "t_min_c": 6.4,
-    "t_max_c": 17.9,
+    "t_min_c": 6.6,
+    "t_max_c": 17.6,
     "rain_prob_pct": 0,
     "weather_type": 1
    },
    {
     "date": "2026-12-11",
-    "t_min_c": 4.6,
-    "t_max_c": 18,
+    "t_min_c": 5.5,
+    "t_max_c": 17.7,
     "rain_prob_pct": 0,
     "weather_type": 1
    },
    {
     "date": "2026-12-12",
-    "t_min_c": 5.7,
-    "t_max_c": 16.4,
+    "t_min_c": 6.4,
+    "t_max_c": 17,
     "rain_prob_pct": 0,
-    "weather_type": 1
+    "weather_type": 2
+   },
+   {
+    "date": "2026-12-13",
+    "t_min_c": 6.6,
+    "t_max_c": 18.2,
+    "rain_prob_pct": 0,
+    "weather_type": 2
    }
   ],
   "source": "https://api.ipma.pt/open-data/forecast/meteorology/cities/daily/1081100.json"
@@ -89,15 +89,15 @@
   "municipality": "0803",
   "days": [
    {
-    "date": "2026-12-08",
-    "level": "low"
-   },
-   {
     "date": "2026-12-09",
     "level": "moderate"
    },
    {
     "date": "2026-12-10",
+    "level": "moderate"
+   },
+   {
+    "date": "2026-12-11",
     "level": "moderate"
    }
   ],
@@ -113,10 +113,10 @@
  },
  "sea": {
   "coast": "Sagres coast",
-  "date": "2026-12-08",
-  "waves_max_m": 1,
+  "date": "2026-12-09",
+  "waves_max_m": 1.2,
   "sea_max_m": 1,
-  "sea_temp_max_c": 18.2,
+  "sea_temp_max_c": 18.1,
   "page": "https://www.ipma.pt/en/maritima/costeira/",
   "source": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day0.json"
  },
@@ -124,37 +124,37 @@
  "reads": {
   "observations": {
    "url": "https://data.promptugal.news/api/v1/ipma-observations/latest.json",
-   "at": "2026-12-08T18:03:48Z",
+   "at": "2026-12-09T07:04:23Z",
    "status": 200
   },
   "warnings": {
    "url": "https://data.promptugal.news/api/v1/ipma-warnings/latest.json",
-   "at": "2026-12-08T18:03:43Z",
+   "at": "2026-12-09T07:04:04Z",
    "status": 200
   },
   "forecasts": {
    "url": "https://data.promptugal.news/api/v1/ipma-city-forecasts/latest.json",
-   "at": "2026-12-08T18:06:00Z",
+   "at": "2026-12-09T07:07:41Z",
    "status": 200
   },
   "fire-risk": {
    "url": "https://data.promptugal.news/api/v1/ipma-fire-risk/latest.json",
-   "at": "2026-12-08T18:04:08Z",
+   "at": "2026-12-09T07:04:38Z",
    "status": 200
   },
   "uv": {
    "url": "https://data.promptugal.news/api/v1/ipma-uv/latest.json",
-   "at": "2026-12-08T18:04:03Z",
+   "at": "2026-12-09T07:04:27Z",
    "status": 200
   },
   "sea": {
    "url": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
-   "at": "2026-12-08T18:04:47Z",
+   "at": "2026-12-09T07:05:09Z",
    "status": 200
   },
   "adsb": {
    "url": "https://data.promptugal.news/api/v1/adsb-faro/latest.json",
-   "at": "2026-12-08T18:03:40Z",
+   "at": "2026-12-09T07:03:59Z",
    "status": 200
   }
  }
