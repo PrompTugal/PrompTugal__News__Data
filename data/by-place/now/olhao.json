@@ -1,6 +1,6 @@
 {
  "place": "olhao",
- "read_at": "2026-12-09T07:17:34Z",
+ "read_at": "2026-12-09T18:15:44Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "coords": {
   "lat": 37.02778,
@@ -23,13 +23,13 @@
   "id": 1210881,
   "km": 2,
   "reading": {
-   "at": "2026-12-09T06:00:00Z",
-   "temp_c": 11.3,
-   "humidity_pct": 72,
-   "wind_kmh": 6.1,
-   "wind_dir_id": 9,
+   "at": "2026-12-09T17:00:00Z",
+   "temp_c": 18.9,
+   "humidity_pct": 58,
+   "wind_kmh": 2.5,
+   "wind_dir_id": 4,
    "rain_mm": 0,
-   "pressure_hpa": 1030.9,
+   "pressure_hpa": 1027.7,
    "radiation_kj_m2": null
   },
   "page": "https://www.ipma.pt/en/otempo/obs.superficie/",
@@ -44,37 +44,37 @@
    {
     "date": "2026-12-09",
     "t_min_c": 6.9,
-    "t_max_c": 18.6,
+    "t_max_c": 18.7,
     "rain_prob_pct": 0,
     "weather_type": 1
    },
    {
     "date": "2026-12-10",
-    "t_min_c": 5.9,
+    "t_min_c": 6.5,
     "t_max_c": 18,
     "rain_prob_pct": 0,
     "weather_type": 1
    },
    {
     "date": "2026-12-11",
-    "t_min_c": 5.4,
-    "t_max_c": 17.7,
+    "t_min_c": 4.5,
+    "t_max_c": 17.6,
     "rain_prob_pct": 0,
     "weather_type": 1
    },
    {
     "date": "2026-12-12",
-    "t_min_c": 5.5,
-    "t_max_c": 17.7,
+    "t_min_c": 5.2,
+    "t_max_c": 16.4,
     "rain_prob_pct": 0,
-    "weather_type": 1
+    "weather_type": 2
    },
    {
     "date": "2026-12-13",
-    "t_min_c": 6.3,
-    "t_max_c": 18.2,
+    "t_min_c": 6,
+    "t_max_c": 17.1,
     "rain_prob_pct": 0,
-    "weather_type": 2
+    "weather_type": 1
    }
   ],
   "source": "https://api.ipma.pt/open-data/forecast/meteorology/cities/daily/1080500.json"
@@ -106,7 +106,7 @@
  },
  "uv": {
   "place": "Faro",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "index": 2.1,
   "page": "https://www.ipma.pt/en/otempo/prev.uv/",
   "source": "https://api.ipma.pt/open-data/forecast/meteorology/uv/uv.json"
@@ -114,9 +114,9 @@
  "sea": {
   "coast": "Faro coast",
   "date": "2026-12-09",
-  "waves_max_m": 0.6,
+  "waves_max_m": 0.7,
   "sea_max_m": 0.5,
-  "sea_temp_max_c": 18.7,
+  "sea_temp_max_c": 18.8,
   "page": "https://www.ipma.pt/en/maritima/costeira/",
   "source": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day0.json"
  },
@@ -124,8 +124,25 @@
   "icao": "LPFR",
   "name": "Faro airport",
   "within_nm": 40,
-  "at": "2026-12-09T07:03:59Z",
-  "airline": [],
+  "at": "2026-12-09T18:03:53Z",
+  "airline": [
+   {
+    "callsign": "EWG72L",
+    "airline": "EWG",
+    "type": "A320",
+    "alt_ft": 36025,
+    "on_ground": false,
+    "ground_speed_kt": 432.1
+   },
+   {
+    "callsign": "TAP282",
+    "airline": "TAP",
+    "type": "A339",
+    "alt_ft": 27025,
+    "on_ground": false,
+    "ground_speed_kt": 427.8
+   }
+  ],
   "other_aircraft": 0,
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
   "source": "https://api.adsb.lol/",
@@ -134,37 +151,37 @@
  "reads": {
   "observations": {
    "url": "https://data.promptugal.news/api/v1/ipma-observations/latest.json",
-   "at": "2026-12-09T07:04:23Z",
+   "at": "2026-12-09T18:03:56Z",
    "status": 200
   },
   "warnings": {
    "url": "https://data.promptugal.news/api/v1/ipma-warnings/latest.json",
-   "at": "2026-12-09T07:04:04Z",
+   "at": "2026-12-09T18:04:01Z",
    "status": 200
   },
   "forecasts": {
    "url": "https://data.promptugal.news/api/v1/ipma-city-forecasts/latest.json",
-   "at": "2026-12-09T07:07:41Z",
+   "at": "2026-12-09T18:06:30Z",
    "status": 200
   },
   "fire-risk": {
    "url": "https://data.promptugal.news/api/v1/ipma-fire-risk/latest.json",
-   "at": "2026-12-09T07:04:38Z",
+   "at": "2026-12-09T18:04:19Z",
    "status": 200
   },
   "uv": {
    "url": "https://data.promptugal.news/api/v1/ipma-uv/latest.json",
-   "at": "2026-12-09T07:04:27Z",
+   "at": "2026-12-09T18:04:08Z",
    "status": 200
   },
   "sea": {
    "url": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
-   "at": "2026-12-09T07:05:09Z",
+   "at": "2026-12-09T18:04:43Z",
    "status": 200
   },
   "adsb": {
    "url": "https://data.promptugal.news/api/v1/adsb-faro/latest.json",
-   "at": "2026-12-09T07:03:59Z",
+   "at": "2026-12-09T18:03:53Z",
    "status": 200
   }
  }

@@ -3,6 +3,32 @@
  "source": "ipma-observations",
  "runs": [
   {
+   "at": "2026-12-09T18:03:56Z",
+   "finished": "2026-12-09T18:04:00Z",
+   "ok": 2,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "stations",
+     "url": "https://api.ipma.pt/open-data/observation/meteorology/stations/stations.json",
+     "at": "2026-12-09T18:03:58Z",
+     "status": 200,
+     "bytes": 49864,
+     "sha256_prefix": "2d539b3686cc2c49",
+     "changed": false
+    },
+    {
+     "name": "observations",
+     "url": "https://api.ipma.pt/open-data/observation/meteorology/stations/observations.json",
+     "at": "2026-12-09T18:04:00Z",
+     "status": 200,
+     "bytes": 1061218,
+     "sha256_prefix": "374d7002dde244ae",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-09T07:04:23Z",
    "finished": "2026-12-09T07:04:27Z",
    "ok": 2,
