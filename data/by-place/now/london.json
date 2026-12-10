@@ -1,7 +1,7 @@
 {
  "place": "london",
  "country": "GB",
- "read_at": "2026-12-10T07:17:19Z",
+ "read_at": "2026-12-10T18:13:59Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "coords": {
   "lat": 51.50722,
@@ -23,27 +23,27 @@
   "days": [
    {
     "date": "2026-12-10",
-    "t_min_c": 8.9,
-    "t_max_c": 12.1,
-    "rain_mm": 3.4,
-    "weather_code": 55
+    "t_min_c": 10.3,
+    "t_max_c": 12.3,
+    "rain_mm": 2.7,
+    "weather_code": 53
    },
    {
     "date": "2026-12-11",
-    "t_min_c": 3.1,
-    "t_max_c": 8.9,
-    "rain_mm": 0.2,
-    "weather_code": 51
+    "t_min_c": 2.8,
+    "t_max_c": 10.3,
+    "rain_mm": 1.2,
+    "weather_code": 53
    },
    {
     "date": "2026-12-12",
-    "t_min_c": 0,
-    "t_max_c": 11.4,
-    "rain_mm": 2.9,
-    "weather_code": 53
+    "t_min_c": 0.9,
+    "t_max_c": 10.3,
+    "rain_mm": 0,
+    "weather_code": 3
    }
   ],
-  "at": "2026-12-10T07:03:38Z",
+  "at": "2026-12-10T18:05:10Z",
   "expected_cadence": {
    "name": "twice a day",
    "seconds": 43200,
@@ -58,9 +58,16 @@
   }
  },
  "floods": {
-  "warnings": [],
+  "warnings": [
+   {
+    "id": "063WAT23West",
+    "severity": "Flood alert",
+    "area": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
+    "url": "https://check-for-flooding.service.gov.uk/target-area/063WAT23West"
+   }
+  ],
   "stations": 10,
-  "at": "2026-12-10T07:09:02Z",
+  "at": "2026-12-10T18:07:44Z",
   "source": "https://data.promptugal.news/api/v1/ea-flood/latest.json",
   "attribution": "this uses Environment Agency flood and river level data from the real-time data API (Beta)",
   "license": {
@@ -71,11 +78,11 @@
  "reads": {
   "ea-flood": {
    "url": "https://data.promptugal.news/api/v1/ea-flood/latest.json",
-   "at": "2026-12-10T07:09:02Z"
+   "at": "2026-12-10T18:07:44Z"
   },
   "open-meteo-london": {
    "url": "https://data.promptugal.news/api/v1/open-meteo-london/latest.json",
-   "at": "2026-12-10T07:03:38Z"
+   "at": "2026-12-10T18:05:10Z"
   }
  }
 }

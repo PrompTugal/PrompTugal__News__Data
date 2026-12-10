@@ -1,11 +1,11 @@
 {
  "source": "meteoalarm-pt",
  "title": "MeteoAlarm CAP feed for Portugal",
- "read_at": "2026-12-10T07:04:12Z",
+ "read_at": "2026-12-10T18:03:44Z",
  "provenance": {
   "source": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-portugal",
   "page": "https://www.meteoalarm.org/en/live/region/PT",
-  "read_at": "2026-12-10T07:04:12Z",
+  "read_at": "2026-12-10T18:03:44Z",
   "by": "sources/meteoalarm-pt/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "MeteoAlarm: re-users must name the national service (IPMA), keep the time of issue, link www.meteoalarm.org and publish MeteoAlarm's disclaimer. latest.json carries all four."
  },
@@ -15,18 +15,16 @@
   "meteoalarm": "https://www.meteoalarm.org/",
   "disclaimer": "Time delays between this website and the www.meteoalarm.org website are possible. For the most up-to-date awareness information as published by the participating National Meteorological and Hydrological Services, please refer to www.meteoalarm.org."
  },
- "sha256_prefix": "a433191397e3ac7a",
- "bytes": 30544,
+ "sha256_prefix": "2afa0b78e597bf74",
+ "bytes": 32258,
  "counts": {
-  "messages": 17,
+  "messages": 18,
   "not_expired": 3
  },
  "changes": {
-  "since": "2026-12-09T18:03:45Z",
+  "since": "2026-12-10T07:04:12Z",
   "appeared": [
-   "2.49.0.0.620.0.PT.261210001350.AZ-10-6",
-   "2.49.0.0.620.0.PT.261210001350.AZ-10-7",
-   "2.49.0.0.620.0.PT.261210001350.AZ-10-8"
+   "2.49.0.0.620.0.PT.261210084343.AZ-10-9"
   ],
   "left": []
  },
@@ -395,6 +393,26 @@
    "text": "Precipitation is sometimes HEAVY, and may be accompanied by thunderstorms.",
    "sender": "Instituto Português do Mar e da Atmosfera",
    "h": "2d7754d2d678f58f"
+  },
+  {
+   "id": "2.49.0.0.620.0.PT.261210084343.AZ-10-9",
+   "sent_utc": "2026-12-10T08:43:43Z",
+   "msg_type": "Alert",
+   "replaces": null,
+   "area": "Açores - Grupo Oriental",
+   "emma": "PT003",
+   "level": "yellow",
+   "hazard": "Rain",
+   "event": "Yellow Rain Warning",
+   "event_national": "Aviso Amarelo Precipitação",
+   "onset_utc": "2026-12-10T09:00:00Z",
+   "expires_utc": "2026-12-10T15:00:00Z",
+   "severity": "Moderate",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "text": "Precipitation is sometimes HEAVY.",
+   "sender": "Instituto Português do Mar e da Atmosfera",
+   "h": "b958bcd8ff609053"
   }
  ]
 }

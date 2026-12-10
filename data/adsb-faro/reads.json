@@ -3,6 +3,23 @@
  "source": "adsb-faro",
  "runs": [
   {
+   "at": "2026-12-10T18:03:39Z",
+   "finished": "2026-12-10T18:03:42Z",
+   "ok": 0,
+   "failed": 1,
+   "reads": [
+    {
+     "name": "point-lpfr",
+     "url": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
+     "at": "2026-12-10T18:03:41Z",
+     "status": 429,
+     "bytes": 20,
+     "sha256_prefix": "026716b5915619c4",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-10T07:04:00Z",
    "finished": "2026-12-10T07:04:02Z",
    "ok": 1,
