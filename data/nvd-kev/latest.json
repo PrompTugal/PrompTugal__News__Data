@@ -1,12 +1,12 @@
 {
  "source": "nvd-kev",
  "title": "NVD's record of every CVE on CISA's KEV list",
- "read_at": "2026-12-09T07:04:52Z",
+ "read_at": "2026-12-10T07:04:49Z",
  "notice": "This product uses the NVD API but is not endorsed or certified by the NVD.",
  "provenance": {
   "source": "https://nvd.nist.gov/",
   "page": "https://nvd.nist.gov/developers/vulnerabilities",
-  "read_at": "2026-12-09T07:04:52Z",
+  "read_at": "2026-12-10T07:04:49Z",
   "by": "sources/nvd-kev/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "NVD API Terms of Use: the API is for building a service to \"search, display, analyze, retrieve, view and otherwise get\" NVD data; asked to display \"This product uses the NVD API but is not endorsed or certified by the NVD.\"; the NVD name may identify the source but not imply endorsement; if you modify the content you may not attribute it to the NVD (our totals are ours, our per-CVE values are kept as served); public rate limit 5 requests in a rolling 30 seconds without a key (we use none, seven seconds apart); no more than once every two hours (we read every 6 hours). Not reviewed by a person.",
   "api": "https://services.nvd.nist.gov/rest/json/cves/2.0?hasKev",
@@ -14,10 +14,10 @@
  },
  "about": "NVD's record of every CVE on CISA's Known Exploited Vulnerabilities list, read once a day with the API's hasKev filter, in the same per-CVE shape as /api/v1/nvd-cve/latest.json (cves[]): CNA (domain only), status, CVSS, weakness types, vendors and products, published and lastModified, plus kev.added and kev.action_due as NVD serves them. Descriptions and references are not kept. Values are NVD's, as served.",
  "counts": {
-  "cves": 1815,
-  "nvd_total": 1815,
+  "cves": 1821,
+  "nvd_total": 1821,
   "pages_complete": true,
-  "with_products": 1815
+  "with_products": 1821
  },
  "cves": [
   {
@@ -15082,7 +15082,7 @@
   {
    "id": "CVE-2017-8540",
    "published": "2017-05-26T20:29:00.427",
-   "lastModified": "2026-06-17T01:26:32.713",
+   "lastModified": "2026-12-09T20:33:23.130",
    "vulnStatus": "Analyzed",
    "cna": "microsoft.com",
    "cvss": {
@@ -15129,7 +15129,7 @@
     },
     {
      "vendor": "microsoft",
-     "product": "windows_defender"
+     "product": "windows_defender_engine"
     }
    ],
    "products_more": 0,
@@ -30487,7 +30487,7 @@
   {
    "id": "CVE-2021-1647",
    "published": "2021-01-12T20:15:30.727",
-   "lastModified": "2026-06-17T03:32:13.953",
+   "lastModified": "2026-12-09T20:33:23.130",
    "vulnStatus": "Analyzed",
    "cna": "microsoft.com",
    "cvss": {
@@ -30508,7 +30508,7 @@
     },
     {
      "vendor": "microsoft",
-     "product": "windows_defender"
+     "product": "windows_defender_engine"
     }
    ],
    "products_more": 0,
@@ -68973,7 +68973,7 @@
   {
    "id": "CVE-2026-111497",
    "published": "2026-10-22T14:17:37.190",
-   "lastModified": "2026-12-03T21:17:53.297",
+   "lastModified": "2026-12-09T15:03:42.080",
    "vulnStatus": "Analyzed",
    "cna": "google.com",
    "cvss": {
@@ -68988,8 +68988,8 @@
    ],
    "products": [
     {
-     "vendor": "7-zip",
-     "product": "p7zip"
+     "vendor": "7-zip-project",
+     "product": "p7zip-zstd"
     },
     {
      "vendor": "andybalholm",
@@ -69809,6 +69809,35 @@
    }
   },
   {
+   "id": "CVE-2026-131530",
+   "published": "2026-12-09T20:23:35.390",
+   "lastModified": "2026-12-10T05:19:34.913",
+   "vulnStatus": "Analyzed",
+   "cna": "cisco.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-95"
+   ],
+   "products": [
+    {
+     "vendor": "cisco",
+     "product": "asyncos"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cpe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+   "kev": {
+    "added": "2026-12-09",
+    "action_due": "2026-12-12"
+   }
+  },
+  {
    "id": "CVE-2026-131914",
    "published": "2026-11-19T02:17:20.360",
    "lastModified": "2026-11-25T05:18:30.107",
@@ -70220,6 +70249,68 @@
    }
   },
   {
+   "id": "CVE-2026-142748",
+   "published": "2026-12-08T18:23:30.160",
+   "lastModified": "2026-12-10T05:19:50.167",
+   "vulnStatus": "Analyzed",
+   "cna": "microsoft.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-94"
+   ],
+   "products": [
+    {
+     "vendor": "microsoft",
+     "product": ".net_framework"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cpe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "kev": {
+    "added": "2026-12-09",
+    "action_due": "2026-12-12"
+   }
+  },
+  {
+   "id": "CVE-2026-144435",
+   "published": "2026-12-09T15:56:15.900",
+   "lastModified": "2026-12-10T05:19:50.920",
+   "vulnStatus": "Analyzed",
+   "cna": "f5.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-918"
+   ],
+   "products": [
+    {
+     "vendor": "f5",
+     "product": "ai_guardrails"
+    },
+    {
+     "vendor": "f5",
+     "product": "ai_red_team"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cpe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+   "kev": {
+    "added": "2026-12-09",
+    "action_due": "2026-12-23"
+   }
+  },
+  {
    "id": "CVE-2026-145693",
    "published": "2026-12-07T19:17:39.013",
    "lastModified": "2026-12-08T05:18:57.293",
@@ -70250,6 +70341,35 @@
    "kev": {
     "added": "2026-12-07",
     "action_due": "2026-12-10"
+   }
+  },
+  {
+   "id": "CVE-2026-145717",
+   "published": "2026-12-09T15:56:16.117",
+   "lastModified": "2026-12-10T05:19:51.443",
+   "vulnStatus": "Modified",
+   "cna": "f5.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-95"
+   ],
+   "products": [
+    {
+     "vendor": "f5",
+     "product": "big-ip_access_policy_manager"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cpe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+   "kev": {
+    "added": "2026-12-09",
+    "action_due": "2026-12-12"
    }
   },
   {
@@ -71985,6 +72105,39 @@
    "kev": {
     "added": "2026-01-26",
     "action_due": "2026-02-16"
+   }
+  },
+  {
+   "id": "CVE-2026-23871",
+   "published": "2026-11-20T17:18:25.933",
+   "lastModified": "2026-12-10T05:20:09.790",
+   "vulnStatus": "Modified",
+   "cna": "fb.com",
+   "cvss": {
+    "version": "3.1",
+    "score": 3.5,
+    "severity": "LOW",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-918"
+   ],
+   "products": [
+    {
+     "vendor": "whatsapp",
+     "product": "whatsapp"
+    },
+    {
+     "vendor": "whatsapp",
+     "product": "whatsapp_business"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cpe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+   "kev": {
+    "added": "2026-12-09",
+    "action_due": "2026-12-23"
    }
   },
   {
@@ -74334,6 +74487,38 @@
    }
   },
   {
+   "id": "CVE-2026-52910",
+   "published": "2026-06-19T15:16:35.487",
+   "lastModified": "2026-12-10T05:20:10.040",
+   "vulnStatus": "Modified",
+   "cna": "416baaa9-dc9f-4396-8d5f-8c081fb06d67",
+   "cvss": {
+    "version": "3.1",
+    "score": 7.8,
+    "severity": "HIGH",
+    "scored_by": "cna"
+   },
+   "cwes": [
+    "CWE-125",
+    "CWE-362",
+    "CWE-364",
+    "CWE-416"
+   ],
+   "products": [
+    {
+     "vendor": "linux",
+     "product": "linux_kernel"
+    }
+   ],
+   "products_more": 0,
+   "products_from": "cpe",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+   "kev": {
+    "added": "2026-12-09",
+    "action_due": "2026-12-12"
+   }
+  },
+  {
    "id": "CVE-2026-53266",
    "published": "2026-06-25T09:16:44.643",
    "lastModified": "2026-09-19T04:17:53.580",
@@ -75374,7 +75559,7 @@
   {
    "id": "CVE-2026-72898",
    "published": "2026-08-10T18:18:53.300",
-   "lastModified": "2026-08-12T15:18:30.347",
+   "lastModified": "2026-12-09T07:23:43.323",
    "vulnStatus": "Analyzed",
    "cna": "9119a7d8-5eab-497f-8521-727c672e3725",
    "cvss": {

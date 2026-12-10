@@ -1,24 +1,24 @@
 {
  "source": "cisa-kev",
  "title": "Known exploited vulnerabilities (CISA KEV)",
- "read_at": "2026-12-09T18:03:43Z",
+ "read_at": "2026-12-10T07:03:51Z",
  "provenance": {
   "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "page": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "read_at": "2026-12-09T18:03:43Z",
+  "read_at": "2026-12-10T07:03:51Z",
   "by": "sources/cisa-kev/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "CC0 1.0: \"You may use this data in any legal manner\"; third-party links keep their own terms; no use of the CISA logo or DHS seal, no endorsement implied. Not reviewed by a person.",
   "feed": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
   "catalog_version": "2026.12.09",
-  "date_released": "2026-12-09T17:20:06.1523Z"
+  "date_released": "2026-12-09T20:16:27.4496Z"
  },
  "about": "CISA's catalogue of vulnerabilities known to be exploited, as read: each CVE with its vendor, product, the day CISA added it and whether it is known to be used in ransomware campaigns; and totals per week and per vendor. Vulnerabilities in products, never a victim, host or address. A weak signal, not an audit.",
  "counts": {
-  "vulnerabilities": 1819,
-  "published_count": 1819,
+  "vulnerabilities": 1821,
+  "published_count": 1821,
   "vendors": 305,
   "fields_dropped_em_dash": 0,
-  "added_last_7_days": 9
+  "added_last_7_days": 10
  },
  "weekly": [
   {
@@ -979,7 +979,7 @@
   },
   {
    "week_starting": "2026-12-07",
-   "added": 5
+   "added": 7
   }
  ],
  "top_vendors": [
@@ -1016,11 +1016,11 @@
    "vulnerabilities": 38
   },
   {
-   "vendor": "Fortinet",
-   "vulnerabilities": 32
+   "vendor": "Linux",
+   "vulnerabilities": 33
   },
   {
-   "vendor": "Linux",
+   "vendor": "Fortinet",
    "vulnerabilities": 32
   },
   {
@@ -1136,6 +1136,32 @@
     "CWE-95"
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+  },
+  {
+   "cveID": "CVE-2026-23871",
+   "vendorProject": "Meta Platforms",
+   "product": "WhatsApp",
+   "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-23",
+   "knownRansomwareCampaignUse": "Unknown",
+   "cwes": [
+    "CWE-20"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+  },
+  {
+   "cveID": "CVE-2026-52910",
+   "vendorProject": "Linux",
+   "product": "Kernel",
+   "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "dateAdded": "2026-12-09",
+   "dueDate": "2026-12-12",
+   "knownRansomwareCampaignUse": "Unknown",
+   "cwes": [
+    "CWE-362"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
   },
   {
    "cveID": "CVE-2026-145693",

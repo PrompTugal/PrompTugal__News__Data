@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-12-09T18:03:53Z",
+ "read_at": "2026-12-10T07:04:00Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-12-09T18:03:53Z",
+  "read_at": "2026-12-10T07:04:00Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,42 +18,63 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1796839435500,
+ "feed_time_ms": 1796886242016,
  "counts": {
-  "airline": 2,
+  "airline": 4,
   "other_aircraft": 0,
   "other_on_ground": 0,
   "by_airline": {
-   "EWG": 1,
-   "TAP": 1
+   "RYR": 3,
+   "VLG": 1
   },
   "by_altitude_band": {
-   "30,000 ft and above": 1,
-   "15,000 to 30,000 ft": 1
+   "30,000 ft and above": 4
   }
  },
  "airline": [
   {
-   "callsign": "EWG72L",
-   "airline_icao": "EWG",
-   "type": "A320",
-   "alt_ft": 36025,
+   "callsign": "RYR14UW",
+   "airline_icao": "RYR",
+   "type": "B738",
+   "alt_ft": 38000,
    "on_ground": false,
-   "ground_speed_kt": 432.1,
-   "track_deg": 23.6,
-   "lat": 37.64,
-   "lon": -8.11
+   "ground_speed_kt": 434.1,
+   "track_deg": 1.06,
+   "lat": 37.13,
+   "lon": -7.64
   },
   {
-   "callsign": "TAP282",
-   "airline_icao": "TAP",
-   "type": "A339",
-   "alt_ft": 27025,
+   "callsign": "RYR24GK",
+   "airline_icao": "RYR",
+   "type": "B738",
+   "alt_ft": 36000,
    "on_ground": false,
-   "ground_speed_kt": 427.8,
-   "track_deg": 314.53,
-   "lat": 37.52,
-   "lon": -7.85
+   "ground_speed_kt": 439.5,
+   "track_deg": 14.76,
+   "lat": 37.22,
+   "lon": -7.91
+  },
+  {
+   "callsign": "RYR35SF",
+   "airline_icao": "RYR",
+   "type": "B738",
+   "alt_ft": 36000,
+   "on_ground": false,
+   "ground_speed_kt": 440.3,
+   "track_deg": 2.08,
+   "lat": 37.47,
+   "lon": -7.64
+  },
+  {
+   "callsign": "VLG5MR",
+   "airline_icao": "VLG",
+   "type": "A320",
+   "alt_ft": 35050,
+   "on_ground": false,
+   "ground_speed_kt": 442.4,
+   "track_deg": 207.61,
+   "lat": 37.25,
+   "lon": -8.55
   }
  ]
 }

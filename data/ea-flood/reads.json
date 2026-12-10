@@ -3,6 +3,221 @@
  "source": "ea-flood",
  "runs": [
   {
+   "at": "2026-12-10T07:09:02Z",
+   "finished": "2026-12-10T07:11:28Z",
+   "ok": 23,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "floods",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/floods?lat=51.5074&long=-0.1278&dist=30",
+     "at": "2026-12-10T07:09:05Z",
+     "status": 200,
+     "bytes": 835,
+     "sha256_prefix": "4b57eeae23d652ec",
+     "changed": false
+    },
+    {
+     "name": "stations",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations?lat=51.5074&long=-0.1278&dist=15&parameter=level",
+     "at": "2026-12-10T07:09:09Z",
+     "status": 200,
+     "bytes": 99748,
+     "sha256_prefix": "5fce9b4bcac33fd5",
+     "changed": false
+    },
+    {
+     "name": "readings-0001",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0001/readings?latest",
+     "at": "2026-12-10T07:09:16Z",
+     "status": 200,
+     "bytes": 1118,
+     "sha256_prefix": "9831c4257b9d4f1f",
+     "changed": true
+    },
+    {
+     "name": "readings-0003",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0003/readings?latest",
+     "at": "2026-12-10T07:09:18Z",
+     "status": 200,
+     "bytes": 1120,
+     "sha256_prefix": "5c33b0b55b3d973d",
+     "changed": true
+    },
+    {
+     "name": "readings-0006",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0006/readings?latest",
+     "at": "2026-12-10T07:09:21Z",
+     "status": 200,
+     "bytes": 1120,
+     "sha256_prefix": "2060d9099ea0459f",
+     "changed": true
+    },
+    {
+     "name": "readings-0007",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0007/readings?latest",
+     "at": "2026-12-10T07:09:27Z",
+     "status": 200,
+     "bytes": 1120,
+     "sha256_prefix": "08701311850a8a20",
+     "changed": true
+    },
+    {
+     "name": "readings-0009",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0009/readings?latest",
+     "at": "2026-12-10T07:09:39Z",
+     "status": 200,
+     "bytes": 1119,
+     "sha256_prefix": "7ed99fd8b32c77f9",
+     "changed": true
+    },
+    {
+     "name": "readings-0010",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/0010/readings?latest",
+     "at": "2026-12-10T07:09:42Z",
+     "status": 200,
+     "bytes": 795,
+     "sha256_prefix": "d8f0dfc44f264c31",
+     "changed": false
+    },
+    {
+     "name": "readings-3104TH",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/3104TH/readings?latest",
+     "at": "2026-12-10T07:09:44Z",
+     "status": 200,
+     "bytes": 1119,
+     "sha256_prefix": "7d674df0516b124b",
+     "changed": true
+    },
+    {
+     "name": "readings-3400TH",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/3400TH/readings?latest",
+     "at": "2026-12-10T07:09:48Z",
+     "status": 200,
+     "bytes": 1435,
+     "sha256_prefix": "5d884c5d3b4c36b4",
+     "changed": true
+    },
+    {
+     "name": "readings-3401TH",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/3401TH/readings?latest",
+     "at": "2026-12-10T07:09:54Z",
+     "status": 200,
+     "bytes": 1445,
+     "sha256_prefix": "e929eb89e4734954",
+     "changed": true
+    },
+    {
+     "name": "readings-3404TH",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/3404TH/readings?latest",
+     "at": "2026-12-10T07:10:06Z",
+     "status": 200,
+     "bytes": 1119,
+     "sha256_prefix": "f0fa3b87a79794cd",
+     "changed": true
+    },
+    {
+     "name": "rain-stations",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations?lat=51.5074&long=-0.1278&dist=15&parameter=rainfall",
+     "at": "2026-12-10T07:10:09Z",
+     "status": 200,
+     "bytes": 10264,
+     "sha256_prefix": "53899def93f61725",
+     "changed": false
+    },
+    {
+     "name": "rain-246424TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/246424TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:10:18Z",
+     "status": 200,
+     "bytes": 45249,
+     "sha256_prefix": "6b440ab9662d1750",
+     "changed": true
+    },
+    {
+     "name": "rain-289102TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/289102TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:10:23Z",
+     "status": 200,
+     "bytes": 971,
+     "sha256_prefix": "81e49eb68063c54d",
+     "changed": true
+    },
+    {
+     "name": "rain-245176TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/245176TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:10:26Z",
+     "status": 200,
+     "bytes": 45249,
+     "sha256_prefix": "b8074ebcffedd474",
+     "changed": true
+    },
+    {
+     "name": "rain-287283TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/287283TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:10:28Z",
+     "status": 200,
+     "bytes": 971,
+     "sha256_prefix": "5370292b525fa3b6",
+     "changed": true
+    },
+    {
+     "name": "rain-288092TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/288092TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:10:31Z",
+     "status": 200,
+     "bytes": 45277,
+     "sha256_prefix": "17e665197a928e90",
+     "changed": true
+    },
+    {
+     "name": "rain-287946TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/287946TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:10:46Z",
+     "status": 200,
+     "bytes": 45275,
+     "sha256_prefix": "6738ac29d828cd91",
+     "changed": true
+    },
+    {
+     "name": "rain-246847TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/246847TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:11:05Z",
+     "status": 200,
+     "bytes": 971,
+     "sha256_prefix": "684d4afec51bc16a",
+     "changed": true
+    },
+    {
+     "name": "rain-380002TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/380002TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:11:07Z",
+     "status": 200,
+     "bytes": 45249,
+     "sha256_prefix": "a0007ddde8370e4c",
+     "changed": true
+    },
+    {
+     "name": "rain-239374TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/239374TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:11:10Z",
+     "status": 200,
+     "bytes": 44889,
+     "sha256_prefix": "67f006ed60506580",
+     "changed": true
+    },
+    {
+     "name": "rain-287864TP",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/287864TP/readings?since=2026-12-09T00:00:00Z&_limit=500",
+     "at": "2026-12-10T07:11:28Z",
+     "status": 200,
+     "bytes": 45268,
+     "sha256_prefix": "fbb6923eac392861",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-09T18:07:56Z",
    "finished": "2026-12-09T18:09:57Z",
    "ok": 23,

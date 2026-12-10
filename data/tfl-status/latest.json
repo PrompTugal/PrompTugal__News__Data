@@ -1,11 +1,11 @@
 {
  "source": "tfl-status",
  "title": "London line status (TfL)",
- "read_at": "2026-12-09T07:04:10Z",
+ "read_at": "2026-12-10T07:03:57Z",
  "provenance": {
   "source": "https://api.tfl.gov.uk/",
   "page": "https://api-portal.tfl.gov.uk/",
-  "read_at": "2026-12-09T07:04:10Z",
+  "read_at": "2026-12-10T07:03:57Z",
   "by": "sources/tfl-status/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "TfL's Transport Data Service terms (based on the Open Government Licence v2.0 with TfL amendments): free to copy, publish, distribute, transmit and adapt the information and to exploit it commercially and non-commercially; credit \"Powered by TfL Open Data\"; at most 500 calls a minute per feed; no implied endorsement.",
   "api": "https://api.tfl.gov.uk/Line/Mode/tube,overground,elizabeth-line,dlr,tram/Status"
@@ -45,11 +45,11 @@
    "mode": "elizabeth-line",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 6,
+     "status": "Severe Delays",
+     "reason": "Severe delays between Whitechapel and Shenfield due to a late finish of engineering works in the Ilford area. GOOD SERVICE on the rest of the line.",
+     "from": "2026-12-10T06:31:03Z",
+     "to": "2026-12-11T01:29:00Z"
     }
    ]
   },
@@ -87,11 +87,11 @@
    "mode": "overground",
    "statuses": [
     {
-     "severity": 7,
-     "status": "Reduced Service",
-     "reason": "MILDMAY LINE: Tuesday 8 and Wednesday 9 December, the 0558 first train from Richmond to Stratford will not run. Customers from Richmond should use the next train at 0608. The 0705 train from Stratford to Richmond will start from Dalston Kingsland at 0718",
-     "from": "2026-12-09T05:55:00Z",
-     "to": "2026-12-09T07:20:00Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
@@ -129,11 +129,11 @@
    "mode": "overground",
    "statuses": [
     {
-     "severity": 6,
-     "status": "Severe Delays",
-     "reason": "Windrush Line: Severe delays between Sydenham and West Croydon due to an earlier customer incident. GOOD SERVICE on the rest of the line",
-     "from": "2026-12-09T06:46:33Z",
-     "to": "2026-12-10T01:29:00Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
@@ -185,11 +185,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 9,
-     "status": "Minor Delays",
-     "reason": "Circle Line: Minor delays clockwise only due to an earlier faulty train at Embankment. GOOD SERVICE anticlockwise.",
-     "from": "2026-12-09T06:28:49Z",
-     "to": "2026-12-10T01:29:00Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
@@ -199,11 +199,18 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 6,
+     "status": "Severe Delays",
+     "reason": "District Line: No service between Wimbledon and Wimbledon Park, and SEVERE DELAYS between Earl's Court and Wimbledon Park while we fix a signal failure at Wimbledon. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, and Mildmay Line.",
+     "from": "2026-12-10T07:01:17Z",
+     "to": "2026-12-11T01:29:00Z"
+    },
+    {
+     "severity": 3,
+     "status": "Part Suspended",
+     "reason": "District Line: No service between Wimbledon and Wimbledon Park, and SEVERE DELAYS between Earl's Court and Wimbledon Park while we fix a signal failure at Wimbledon. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, and Mildmay Line.",
+     "from": "2026-12-10T07:01:17Z",
+     "to": "2026-12-10T10:02:54Z"
     }
    ]
   },
@@ -241,11 +248,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 9,
+     "status": "Minor Delays",
+     "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
+     "from": "2026-12-10T06:36:22Z",
+     "to": "2026-12-11T01:29:00Z"
     }
    ]
   },
@@ -272,8 +279,8 @@
      "severity": 3,
      "status": "Part Suspended",
      "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
-     "from": "2026-12-09T04:25:38Z",
-     "to": "2026-12-09T10:03:26Z"
+     "from": "2026-12-10T06:47:33Z",
+     "to": "2026-12-10T10:02:54Z"
     }
    ]
   },
