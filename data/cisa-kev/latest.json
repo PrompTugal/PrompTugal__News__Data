@@ -1,24 +1,24 @@
 {
  "source": "cisa-kev",
  "title": "Known exploited vulnerabilities (CISA KEV)",
- "read_at": "2026-12-10T18:03:34Z",
+ "read_at": "2026-12-11T07:03:36Z",
  "provenance": {
   "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "page": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "read_at": "2026-12-10T18:03:34Z",
+  "read_at": "2026-12-11T07:03:36Z",
   "by": "sources/cisa-kev/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "CC0 1.0: \"You may use this data in any legal manner\"; third-party links keep their own terms; no use of the CISA logo or DHS seal, no endorsement implied. Not reviewed by a person.",
   "feed": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
   "catalog_version": "2026.12.10",
-  "date_released": "2026-12-10T17:25:26.4772Z"
+  "date_released": "2026-12-10T20:48:33.5411Z"
  },
  "about": "CISA's catalogue of vulnerabilities known to be exploited, as read: each CVE with its vendor, product, the day CISA added it and whether it is known to be used in ransomware campaigns; and totals per week and per vendor. Vulnerabilities in products, never a victim, host or address. A weak signal, not an audit.",
  "counts": {
-  "vulnerabilities": 1824,
-  "published_count": 1824,
+  "vulnerabilities": 1825,
+  "published_count": 1825,
   "vendors": 305,
   "fields_dropped_em_dash": 0,
-  "added_last_7_days": 13
+  "added_last_7_days": 11
  },
  "weekly": [
   {
@@ -979,13 +979,13 @@
   },
   {
    "week_starting": "2026-12-07",
-   "added": 10
+   "added": 11
   }
  ],
  "top_vendors": [
   {
    "vendor": "Microsoft",
-   "vulnerabilities": 394
+   "vulnerabilities": 395
   },
   {
    "vendor": "Cisco",
@@ -1099,6 +1099,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
   },
   {
+   "cveID": "CVE-2026-105519",
+   "vendorProject": "Microsoft",
+   "product": "Windows",
+   "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "dateAdded": "2026-12-10",
+   "dueDate": "2026-12-13",
+   "knownRansomwareCampaignUse": "Unknown",
+   "cwes": [
+    "CWE-41"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+  },
+  {
    "cveID": "CVE-2026-136858",
    "vendorProject": "JetBrains",
    "product": "TeamCity",
@@ -1144,7 +1157,7 @@
    "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
    "dateAdded": "2026-12-09",
    "dueDate": "2026-12-12",
-   "knownRansomwareCampaignUse": "Unknown",
+   "knownRansomwareCampaignUse": "Known",
    "cwes": [
     "CWE-94"
    ],

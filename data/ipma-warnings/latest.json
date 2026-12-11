@@ -1,19 +1,19 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "read_at": "2026-12-10T18:03:42Z",
+ "read_at": "2026-12-11T07:03:37Z",
  "provenance": {
   "source": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
-  "read_at": "2026-12-10T18:03:42Z",
+  "read_at": "2026-12-11T07:03:37Z",
   "by": "sources/ipma-warnings/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IPMA: free to copy and use for personal or public use if the use has no profit-making or offensive purpose; always name IPMA as the source."
  },
  "about": "IPMA's weather warnings, every area: the active ones (yellow, orange, red) in full, and a count of the rest. Times as IPMA gives them (Portugal local time). Not a warning service: follow IPMA and ANEPC.",
  "counts": {
-  "active": 3,
+  "active": 5,
   "by_level": {
-   "yellow": 3
+   "yellow": 5
   },
   "green": 200,
   "areas": 25
@@ -35,7 +35,7 @@
    "type": "rain",
    "type_pt": "Precipitação",
    "level": "yellow",
-   "start": "2026-12-10T12:00:00",
+   "start": "2026-12-10T20:02:00",
    "end": "2026-12-11T12:00:00",
    "text": "Precipitação por vezes FORTE, podendo ser acompanhada por trovoada."
   },
@@ -48,6 +48,26 @@
    "start": "2026-12-11T21:00:00",
    "end": "2026-12-12T18:00:00",
    "text": "Precipitação por vezes FORTE, podendo ser acompanhada por trovoada."
+  },
+  {
+   "area": "BGC",
+   "area_name": "Bragança",
+   "type": "fog",
+   "type_pt": "Nevoeiro",
+   "level": "yellow",
+   "start": "2026-12-11T00:07:00",
+   "end": "2026-12-13T12:00:00",
+   "text": "Persistência superior a 48 horas."
+  },
+  {
+   "area": "GDA",
+   "area_name": "Guarda",
+   "type": "fog",
+   "type_pt": "Nevoeiro",
+   "level": "yellow",
+   "start": "2026-12-11T00:07:00",
+   "end": "2026-12-13T12:00:00",
+   "text": "Persistência superior a 48 horas."
   }
  ]
 }

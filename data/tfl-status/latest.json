@@ -1,11 +1,11 @@
 {
  "source": "tfl-status",
  "title": "London line status (TfL)",
- "read_at": "2026-12-10T07:03:57Z",
+ "read_at": "2026-12-11T07:03:42Z",
  "provenance": {
   "source": "https://api.tfl.gov.uk/",
   "page": "https://api-portal.tfl.gov.uk/",
-  "read_at": "2026-12-10T07:03:57Z",
+  "read_at": "2026-12-11T07:03:42Z",
   "by": "sources/tfl-status/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "TfL's Transport Data Service terms (based on the Open Government Licence v2.0 with TfL amendments): free to copy, publish, distribute, transmit and adapt the information and to exploit it commercially and non-commercially; credit \"Powered by TfL Open Data\"; at most 500 calls a minute per feed; no implied endorsement.",
   "api": "https://api.tfl.gov.uk/Line/Mode/tube,overground,elizabeth-line,dlr,tram/Status"
@@ -20,8 +20,8 @@
  "attribution": "Powered by TfL Open Data",
  "counts": {
   "lines": 20,
-  "good_service": 16,
-  "not_good": 4,
+  "good_service": 17,
+  "not_good": 3,
   "fields_dropped_wording": 0
  },
  "lines": [
@@ -45,11 +45,11 @@
    "mode": "elizabeth-line",
    "statuses": [
     {
-     "severity": 6,
-     "status": "Severe Delays",
-     "reason": "Severe delays between Whitechapel and Shenfield due to a late finish of engineering works in the Ilford area. GOOD SERVICE on the rest of the line.",
-     "from": "2026-12-10T06:31:03Z",
-     "to": "2026-12-11T01:29:00Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
@@ -87,11 +87,11 @@
    "mode": "overground",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 9,
+     "status": "Minor Delays",
+     "reason": "Mildmay Line: Minor delays between Clapham Junction and Stratford due to train cancellations. GOOD SERVICE on the rest of the line.",
+     "from": "2026-12-11T06:00:38Z",
+     "to": "2026-12-12T01:29:00Z"
     }
    ]
   },
@@ -171,11 +171,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 10,
-     "status": "Good Service",
-     "reason": null,
-     "from": null,
-     "to": null
+     "severity": 9,
+     "status": "Minor Delays",
+     "reason": "Central Line: Minor delays due to train cancellations.",
+     "from": "2026-12-11T06:47:12Z",
+     "to": "2026-12-12T01:29:00Z"
     }
    ]
   },
@@ -199,18 +199,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 6,
-     "status": "Severe Delays",
-     "reason": "District Line: No service between Wimbledon and Wimbledon Park, and SEVERE DELAYS between Earl's Court and Wimbledon Park while we fix a signal failure at Wimbledon. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, and Mildmay Line.",
-     "from": "2026-12-10T07:01:17Z",
-     "to": "2026-12-11T01:29:00Z"
-    },
-    {
-     "severity": 3,
-     "status": "Part Suspended",
-     "reason": "District Line: No service between Wimbledon and Wimbledon Park, and SEVERE DELAYS between Earl's Court and Wimbledon Park while we fix a signal failure at Wimbledon. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, and Mildmay Line.",
-     "from": "2026-12-10T07:01:17Z",
-     "to": "2026-12-10T10:02:54Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
@@ -251,8 +244,8 @@
      "severity": 9,
      "status": "Minor Delays",
      "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.",
-     "from": "2026-12-10T06:36:22Z",
-     "to": "2026-12-11T01:29:00Z"
+     "from": "2026-12-11T06:40:38Z",
+     "to": "2026-12-12T01:29:00Z"
     }
    ]
   },
@@ -276,11 +269,11 @@
    "mode": "tube",
    "statuses": [
     {
-     "severity": 3,
-     "status": "Part Suspended",
-     "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.",
-     "from": "2026-12-10T06:47:33Z",
-     "to": "2026-12-10T10:02:54Z"
+     "severity": 10,
+     "status": "Good Service",
+     "reason": null,
+     "from": null,
+     "to": null
     }
    ]
   },
