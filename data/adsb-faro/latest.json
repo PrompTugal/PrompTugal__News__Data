@@ -1,11 +1,11 @@
 {
  "source": "adsb-faro",
  "title": "Flights around Faro airport",
- "read_at": "2026-12-11T07:03:46Z",
+ "read_at": "2026-12-11T18:03:52Z",
  "provenance": {
   "source": "https://api.adsb.lol/v2/point/37.0144/-7.9659/40",
   "page": "https://globe.adsb.lol/?lat=37.014&lon=-7.966&zoom=9",
-  "read_at": "2026-12-11T07:03:46Z",
+  "read_at": "2026-12-11T18:03:52Z",
   "by": "sources/adsb-faro/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "adsb.lol: its API data is licensed under the Open Database License (ODbL 1.0): share-alike, with attribution; no key needed up to 500 requests a day per address.",
   "licence": "ODbL 1.0 (adsb.lol)"
@@ -18,29 +18,42 @@
   "lon": -7.9659,
   "within_nm": 40
  },
- "feed_time_ms": 1796972629500,
+ "feed_time_ms": 1797012234001,
  "counts": {
-  "airline": 1,
-  "other_aircraft": 0,
+  "airline": 2,
+  "other_aircraft": 1,
   "other_on_ground": 0,
   "by_airline": {
-   "RYR": 1
+   "BAW": 1,
+   "IBS": 1
   },
   "by_altitude_band": {
-   "30,000 ft and above": 1
+   "5,000 to 15,000 ft": 1,
+   "30,000 ft and above": 2
   }
  },
  "airline": [
   {
-   "callsign": "RYR7DU",
-   "airline_icao": "RYR",
-   "type": "B738",
-   "alt_ft": 37000,
+   "callsign": "BAW669",
+   "airline_icao": "BAW",
+   "type": "A320",
+   "alt_ft": 38000,
    "on_ground": false,
-   "ground_speed_kt": 454,
-   "track_deg": 207.41,
-   "lat": 36.95,
-   "lon": -8.74
+   "ground_speed_kt": 465.4,
+   "track_deg": 5.8,
+   "lat": 37.37,
+   "lon": -7.71
+  },
+  {
+   "callsign": "IBS15BV",
+   "airline_icao": "IBS",
+   "type": "A21N",
+   "alt_ft": 36025,
+   "on_ground": false,
+   "ground_speed_kt": 438.6,
+   "track_deg": 41.39,
+   "lat": 37.07,
+   "lon": -7.35
   }
  ]
 }

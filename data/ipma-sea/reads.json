@@ -3,6 +3,50 @@
  "source": "ipma-sea",
  "runs": [
   {
+   "at": "2026-12-11T18:04:48Z",
+   "finished": "2026-12-11T18:04:57Z",
+   "ok": 4,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "sea-locations",
+     "url": "https://api.ipma.pt/open-data/sea-locations.json",
+     "at": "2026-12-11T18:04:50Z",
+     "status": 200,
+     "bytes": 2268,
+     "sha256_prefix": "fe0ffd2801bb8620",
+     "changed": false
+    },
+    {
+     "name": "sea-day0",
+     "url": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day0.json",
+     "at": "2026-12-11T18:04:52Z",
+     "status": 200,
+     "bytes": 3280,
+     "sha256_prefix": "4eff65a81e1ed2ac",
+     "changed": true
+    },
+    {
+     "name": "sea-day1",
+     "url": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day1.json",
+     "at": "2026-12-11T18:04:55Z",
+     "status": 200,
+     "bytes": 3281,
+     "sha256_prefix": "57b000ead14dba2c",
+     "changed": true
+    },
+    {
+     "name": "sea-day2",
+     "url": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day2.json",
+     "at": "2026-12-11T18:04:57Z",
+     "status": 200,
+     "bytes": 3282,
+     "sha256_prefix": "68b32deb5ffc74f1",
+     "changed": true
+    }
+   ]
+  },
+  {
    "at": "2026-12-11T07:04:42Z",
    "finished": "2026-12-11T07:04:52Z",
    "ok": 4,
