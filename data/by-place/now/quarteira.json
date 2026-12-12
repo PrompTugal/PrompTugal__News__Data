@@ -1,6 +1,6 @@
 {
  "place": "quarteira",
- "read_at": "2026-12-12T01:57:27Z",
+ "read_at": "2026-12-12T07:07:35Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "coords": {
   "lat": 37.06946,
@@ -23,13 +23,13 @@
   "id": 6210872,
   "km": 7,
   "reading": {
-   "at": "2026-12-11T17:00:00Z",
-   "temp_c": 15.5,
-   "humidity_pct": 60,
-   "wind_kmh": 3.2,
-   "wind_dir_id": 7,
+   "at": "2026-12-12T06:00:00Z",
+   "temp_c": 1,
+   "humidity_pct": 98,
+   "wind_kmh": 1.4,
+   "wind_dir_id": 2,
    "rain_mm": 0,
-   "pressure_hpa": 1024.3,
+   "pressure_hpa": 1024.2,
    "radiation_kj_m2": null
   },
   "page": "https://www.ipma.pt/en/otempo/obs.superficie/",
@@ -42,39 +42,39 @@
   "page": "https://www.ipma.pt/en/otempo/prev.localidade.hora/",
   "days": [
    {
-    "date": "2026-12-11",
-    "t_min_c": 5.4,
-    "t_max_c": 17.4,
-    "rain_prob_pct": 0,
-    "weather_type": 1
-   },
-   {
     "date": "2026-12-12",
-    "t_min_c": 5.4,
-    "t_max_c": 16.6,
+    "t_min_c": 4.9,
+    "t_max_c": 16.3,
     "rain_prob_pct": 0,
-    "weather_type": 1
+    "weather_type": 2
    },
    {
     "date": "2026-12-13",
-    "t_min_c": 6.7,
-    "t_max_c": 17.1,
+    "t_min_c": 4.3,
+    "t_max_c": 16.9,
     "rain_prob_pct": 0,
     "weather_type": 2
    },
    {
     "date": "2026-12-14",
     "t_min_c": 5.9,
-    "t_max_c": 19.3,
+    "t_max_c": 18.1,
     "rain_prob_pct": 0,
     "weather_type": 2
    },
    {
     "date": "2026-12-15",
-    "t_min_c": 8.6,
-    "t_max_c": 17.4,
-    "rain_prob_pct": 0,
+    "t_min_c": 7.9,
+    "t_max_c": 16.4,
+    "rain_prob_pct": 2,
     "weather_type": 3
+   },
+   {
+    "date": "2026-12-16",
+    "t_min_c": 8.1,
+    "t_max_c": 16.9,
+    "rain_prob_pct": 76,
+    "weather_type": 9
    }
   ],
   "source": "https://api.ipma.pt/open-data/forecast/meteorology/cities/daily/1080800.json"
@@ -89,15 +89,15 @@
   "municipality": "0808",
   "days": [
    {
-    "date": "2026-12-11",
-    "level": "moderate"
-   },
-   {
     "date": "2026-12-12",
     "level": "low"
    },
    {
     "date": "2026-12-13",
+    "level": "low"
+   },
+   {
+    "date": "2026-12-14",
     "level": "low"
    }
   ],
@@ -113,10 +113,10 @@
  },
  "sea": {
   "coast": "Faro coast",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "waves_max_m": 0.5,
   "sea_max_m": 0.5,
-  "sea_temp_max_c": 18.8,
+  "sea_temp_max_c": 18.4,
   "page": "https://www.ipma.pt/en/maritima/costeira/",
   "source": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day0.json"
  },
@@ -124,32 +124,32 @@
  "reads": {
   "observations": {
    "url": "https://data.promptugal.news/api/v1/ipma-observations/latest.json",
-   "at": "2026-12-11T18:04:22Z",
+   "at": "2026-12-12T07:07:15Z",
    "status": 200
   },
   "warnings": {
    "url": "https://data.promptugal.news/api/v1/ipma-warnings/latest.json",
-   "at": "2026-12-11T18:03:47Z",
+   "at": "2026-12-12T07:07:33Z",
    "status": 200
   },
   "forecasts": {
    "url": "https://data.promptugal.news/api/v1/ipma-city-forecasts/latest.json",
-   "at": "2026-12-11T18:06:14Z",
+   "at": "2026-12-12T07:05:40Z",
    "status": 200
   },
   "fire-risk": {
    "url": "https://data.promptugal.news/api/v1/ipma-fire-risk/latest.json",
-   "at": "2026-12-11T18:04:30Z",
+   "at": "2026-12-12T07:07:08Z",
    "status": 200
   },
   "uv": {
    "url": "https://data.promptugal.news/api/v1/ipma-uv/latest.json",
-   "at": "2026-12-11T18:04:10Z",
+   "at": "2026-12-12T07:07:30Z",
    "status": 200
   },
   "sea": {
    "url": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
-   "at": "2026-12-11T18:04:48Z",
+   "at": "2026-12-12T07:07:21Z",
    "status": 200
   },
   "adsb": {
