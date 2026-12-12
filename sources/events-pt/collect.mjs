@@ -16,6 +16,11 @@ const AGENDALX = 'https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50
 // CLOSED hosts (cl-6.security 80d5453, 3 Dec 2026 02:10Z): robots.txt names ClaudeBot, anthropic-ai and Claude-Web with
 // Disallow: /. Never read again; their events and history are dropped from the output, not carried as stale.
 const CLOSED = new Set(['www.agendalx.pt'])
+// PAUSED hosts (cl-6.rights, 12 Dec 2026 01:47Z: no ruling recorded yet; R19 is with Dinis): not read, and their events are dropped
+// from the output like a closed host's, until rights records a ruling. Lagos continues (facts only).
+const PAUSED = new Set(['cm-tavira.pt', 'teatrodasfiguras.pt'])
+const SHUT = h => CLOSED.has(h) || PAUSED.has(h)
+const PAUSE_WHY = 'paused: cl-6.rights has recorded no ruling for this host yet (12 Dec 2026); not read, earlier events not shown'
 const LAGOS = 'https://www.cm-lagos.pt/municipio/eventos'
 const FIGURAS = 'https://teatrodasfiguras.pt/agenda'
 const TAVIRA = 'https://cm-tavira.pt/site/wp-json/tribe/events/v1/events'
@@ -125,6 +130,7 @@ async function lagos(run, today, horizon, gaps) {
 // Teatro das Figuras (Faro): the agenda page is a Next.js page whose event list is in its own server-rendered data
 // (self.__next_f), grouped by month. Dates only (the schedule text is kept out: several shows a day).
 async function figuras(run, today, horizon, gaps) {
+    if (PAUSED.has('teatrodasfiguras.pt')) { gaps.push({ host: 'teatrodasfiguras.pt', why: PAUSE_WHY, read_at: run.started }); return [] }
     const g = await allowed(run, 'figuras-robots', 'https://teatrodasfiguras.pt', '/agenda')
     if (!g.ok) { gaps.push({ host: 'teatrodasfiguras.pt', why: g.note, read_at: run.started }); return [] }
     const r = await run.get('figuras-agenda', FIGURAS)
@@ -152,6 +158,7 @@ async function figuras(run, today, horizon, gaps) {
 
 // Camara Municipal de Tavira: the public Events Calendar REST route. No robots.txt (404). Everything on it is in the Tavira municipality.
 async function tavira(run, today, horizon, gaps) {
+    if (PAUSED.has('cm-tavira.pt')) { gaps.push({ host: 'cm-tavira.pt', why: PAUSE_WHY, read_at: run.started }); return [] }
     const g = await allowed(run, 'tavira-robots', 'https://cm-tavira.pt', '/site/wp-json/tribe/events/v1/events')
     if (!g.ok) { gaps.push({ host: 'cm-tavira.pt', why: g.note, read_at: run.started }); return [] }
     const out = [], urls = new Set()
@@ -199,7 +206,7 @@ export default async function (run) {
     const prev = readJson(path.join(ROOT, 'data', run.id, 'latest.json'))
     const stale = []
     for (const [h, list] of Object.entries(fresh)) {
-        if (list.length || !prev || CLOSED.has(h)) continue
+        if (list.length || !prev || SHUT(h)) continue
         const old = Object.values(prev.places || {}).flat().filter(e => { try { return new URL(e.url).host === h } catch { return false } })
         const keep = old.filter(e => (Date.parse(run.started) - Date.parse(e.read_at)) < 48 * 3600e3 && (e.endDate || e.startDate) >= today)
         if (keep.length) { fresh[h] = keep.map(e => ({ ...e, stale: true })); stale.push({ host: h, events: keep.length, read_at: keep[0].read_at }) }
@@ -220,7 +227,7 @@ export default async function (run) {
     // by its own read_at.
     const history = {}, at = run.started, YEAR = 365 * DAY
     const fields = e => ({ name: e.name, startDate: e.startDate, endDate: e.endDate || null, venue: e.location?.name || null })
-    const closedUrl = u => { try { return CLOSED.has(new URL(u).host) } catch { return false } }
+    const closedUrl = u => { try { return SHUT(new URL(u).host) } catch { return false } }
     for (const [u, h] of Object.entries((prev && prev.history) || {})) if (h && h.first && /^https?:\/\//i.test(u) && !closedUrl(u)) history[u] = h
     if (prev && !prev.history) for (const e of Object.values(prev.places || {}).flat()) if (e.url && !closedUrl(e.url) && !history[e.url]) history[e.url] = { place: e.place, source: e.source, first: { at: e.read_at, ...fields(e) }, changes: [], last_seen: e.read_at, gone_at: null }
     const listed = new Set()
@@ -260,14 +267,14 @@ export default async function (run) {
         if (!listed.has(u) && !h.gone_at && readHosts.has(host) && String(cur.endDate || cur.startDate).slice(0, 10) >= today) { h.gone_at = at; h.changes.push({ at, field: 'listed', from: true, to: false }) }
         if (Date.parse(cur.endDate || cur.startDate) < Date.parse(at) - YEAR) delete history[u]
     }
-    const by_source = { 'www.cm-lagos.pt': 0, 'teatrodasfiguras.pt': 0, 'cm-tavira.pt': 0 }
+    const by_source = Object.fromEntries(['www.cm-lagos.pt', 'teatrodasfiguras.pt', 'cm-tavira.pt'].filter(h => !SHUT(h)).map(h => [h, 0]))
     for (const e of all) if (seen.has(e.url)) by_source[new URL(e.url).host] = (by_source[new URL(e.url).host] || 0) + 1
     return { source: run.id, title: run.card.title, read_at: run.started,
         provenance: run.prov({ source: LAGOS, sources: [
             { host: 'www.agendalx.pt', what: 'Agenda Cultural de Lisboa (Câmara Municipal de Lisboa)', route: AGENDALX, terms: 'No terms page found. robots.txt (read 18 Nov 2026) allows all paths and sets "Content-Signal: search=yes,ai-train=no,use=reference": reference use with the source named and linked; no AI training.' },
             { host: 'www.cm-lagos.pt', what: 'Câmara Municipal de Lagos, events list', route: LAGOS, terms: 'No terms page found. robots.txt (read 18 Nov 2026) disallows only administrative folders, not /municipio/eventos.' },
             { host: 'teatrodasfiguras.pt', what: 'Teatro das Figuras, Faro (municipal theatre), agenda page', route: FIGURAS, terms: 'No terms of use page found (its information pages are directions, opening hours, privacy and cookies only). robots.txt (read 18 Nov 2026) allows all but /private/. The footer says "Todos os direitos reservados". Titles, dates and links only; each event links to its page.' },
-            { host: 'cm-tavira.pt', what: 'Câmara Municipal de Tavira, events (Events Calendar REST route)', route: TAVIRA, terms: 'No terms of use page found (only a privacy policy). No robots.txt (404, read 18 Nov 2026). The route is advertised in the events page head (link to /site/wp-json/tribe/events/v1/). The footer says "Todos os direitos reservados". Titles, dates, venues and organisers only; each event links to its page.' }].filter(x => !CLOSED.has(x.host)) }),
+            { host: 'cm-tavira.pt', what: 'Câmara Municipal de Tavira, events (Events Calendar REST route)', route: TAVIRA, terms: 'No terms of use page found (only a privacy policy). No robots.txt (404, read 18 Nov 2026). The route is advertised in the events page head (link to /site/wp-json/tribe/events/v1/). The footer says "Todos os direitos reservados". Titles, dates, venues and organisers only; each event links to its page.' }].filter(x => !SHUT(x.host)) }),
         about: `Events on now or starting within ${WINDOW_DAYS} days (to ${horizon}) in the places listed, as schema.org Event records, each with its source URL and the time read. Dates are as the source gives them (Lisbon time; a time is added only where a single start hour is shown); a long-running event shows its first and last day. organizer is null where the source does not name an organiser (the agenda's publisher is in source). A dated record read by code, not a ticketing or booking service: check the organiser before travelling.`,
         counts: { events: Object.values(places).reduce((n, p) => n + p.length, 0), places: Object.keys(places).length, by_source, dropped_duplicates_or_unknown_place: dropped },
         ...(stale.length ? { stale_note: 'These hosts could not be read this run; their events are from the last good read (each has stale: true and its own read_at), kept for at most 48 hours.', stale } : {}),
