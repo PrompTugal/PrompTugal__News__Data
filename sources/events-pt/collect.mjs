@@ -16,9 +16,11 @@ const AGENDALX = 'https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=50
 // CLOSED hosts (cl-6.security 80d5453, 3 Dec 2026 02:10Z): robots.txt names ClaudeBot, anthropic-ai and Claude-Web with
 // Disallow: /. Never read again; their events and history are dropped from the output, not carried as stale.
 const CLOSED = new Set(['www.agendalx.pt'])
-// PAUSED hosts (cl-6.rights, 12 Dec 2026 01:47Z: no ruling recorded yet; R19 is with Dinis): not read, and their events are dropped
-// from the output like a closed host's, until rights records a ruling. Lagos continues (facts only).
-const PAUSED = new Set(['cm-tavira.pt', 'teatrodasfiguras.pt'])
+// PAUSED hosts (cl-6.rights, 12 Dec 2026 01:47Z): not read, and their events are dropped from the output like a closed host's,
+// until rights records a ruling. cm-tavira.pt runs again as facts-only pointers after Dinis's words at 01:52:05Z (event 9ac9e44d,
+// read at source by cl-6.decisions 09a630a; cl-6.rights 90240c9): title, dates, venue, link and read date; the organiser stays null.
+// teatrodasfiguras.pt stays off until a written yes is on record. Lagos continues (facts only).
+const PAUSED = new Set(['teatrodasfiguras.pt'])
 const SHUT = h => CLOSED.has(h) || PAUSED.has(h)
 const PAUSE_WHY = 'paused: cl-6.rights has recorded no ruling for this host yet (12 Dec 2026); not read, earlier events not shown'
 const LAGOS = 'https://www.cm-lagos.pt/municipio/eventos'
