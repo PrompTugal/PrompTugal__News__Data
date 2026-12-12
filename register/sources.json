@@ -499,7 +499,7 @@
    },
    "interface": "Open data portal (CKAN-style catalogue); dataset licences to be read per dataset.",
    "contact_channel": null,
-   "notes": "robots.txt content signals permit search and reference use, not AI training. Agenda LX dataset licence not read. This is the likeliest early green source.",
+   "notes": "robots.txt content signals permit search and reference use, not AI training. Agenda LX dataset licence not read. This is the likeliest early green source. The three Lisboa datasets on dados.gov.pt are listed under their dadosgov-* ids (cl-6.collection, 12 Dec 2026).",
    "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@"
   },
   {
@@ -914,7 +914,7 @@
    "gives": [
     "events"
    ],
-   "status": "read",
+   "status": "not-read",
    "how": "its public route /wp-json/agendalx/v1/events, read by sources/events-pt/collect.mjs every 6 hours",
    "notes": "18 Nov 2026 14:27 UTC: the events route answered HTTP 403 to the GitHub Actions runner (a refusal at its edge; reads from data.b@'s session succeed). Respected, not worked around: the last good read is kept up to 48 hours, marked stale. Kept shown as a public body's agenda (Dinis, 18 Nov 2026 ~14:55 UTC); to be asked on the record.",
    "refusals": [
@@ -924,7 +924,15 @@
      "status": 403
     }
    ],
-   "researched_by": "data.b@PrompTugal.dinis"
+   "researched_by": "data.b@PrompTugal.dinis",
+   "why_before": null,
+   "why": {
+    "quote": "robots.txt names ClaudeBot, anthropic-ai and Claude-Web with Disallow: /",
+    "quote_lang": "en",
+    "page": "https://www.agendalx.pt/robots.txt",
+    "read_at": "2026-12-04",
+    "basis": "Closed on 4 Dec 2026 (cl-6.rights dc0f8b3; cl-6.security 80d5453): never read again; earlier reads are not used. The events-pt collector skips it in code."
+   }
   },
   {
    "id": "teatro-das-figuras",
@@ -1754,33 +1762,6 @@
    "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@"
   },
   {
-   "id": "blog-henrique-cruz",
-   "name": "Henrique's Newsletter (Henrique Cruz)",
-   "kind": "newsletter",
-   "url": "https://henriquecruz.substack.com/",
-   "owner": "Henrique Cruz",
-   "places": [
-    "portugal"
-   ],
-   "gives": [
-    "AI",
-    "public policy"
-   ],
-   "status": "not-read",
-   "why": {
-    "quote": "Henrique Cruz",
-    "quote_lang": "en",
-    "page": "https://henriquecruz.substack.com/feed",
-    "read_at": "2026-11-18",
-    "basis": "copyright line inside the feed itself (no site terms page read)"
-   },
-   "interface": "Public RSS/Atom feed, answered 200 on 2026-11-18; newest item in the feed: 9 Nov 2026.",
-   "feed": "https://henriquecruz.substack.com/feed",
-   "contact_channel": "https://henriquecruz.substack.com/about",
-   "notes": "Author named as the feed publishes it (Henrique Cruz), own public newsletter. Substack feed: free posts only; the feed carries just a preview for any paid post, which we never collect. Topics: AI and public policy, e.g. recommendations for the national AI strategy.",
-   "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@"
-  },
-  {
    "id": "blog-aventar",
    "name": "Aventar",
    "kind": "blog",
@@ -2146,7 +2127,7 @@
     "page": "https://dados.gov.pt/api/1/datasets/66d72d488ca4b7cb2de28712/",
     "read_at": "2026-11-18"
    },
-   "notes": "dados.gov.pt/robots.txt answered with an HTML error page (HTTP 500) on 18 Nov 2026: no rule readable; only the documented dataset API and the file link are used, 2 to 3 requests a run. Contractors that are natural persons are shown as 'a natural person' (no name, no NIF, no object text). Same file PrompTugal__News__Civic reads (tools/extract-base.mjs); one collector, shared (Dinis, 18 Nov 2026).",
+   "notes": "dados.gov.pt/robots.txt answered with an HTML error page (HTTP 500) on 18 Nov 2026: no rule readable; only the documented dataset API and the file link are used, 2 to 3 requests a run. Contractors that are natural persons are shown as 'a natural person' (no name, no NIF, no object text). Same file PrompTugal__News__Civic reads (tools/extract-base.mjs); one collector, shared (Dinis, 18 Nov 2026). Part of the dados.gov.pt portal (register id dados-gov-pt).",
    "researched_by": "data.b.dev2@PrompTugal.dinis (Sonnet), checked by data.b@"
   },
   {
@@ -4097,6 +4078,270 @@
     "basis": "read by cl-6.rights, 12 Dec 2026 (01:47Z and 01:50Z); the free tier is also for non-commercial use only. The collector open-meteo-london (read 18 Nov to 11 Dec) is stopped and withheld from this site."
    },
    "researched_by": "cl-6.rights; recorded by cl-6.data"
+  },
+  {
+   "id": "dados-gov-pt",
+   "name": "dados.gov.pt: the national open data portal (AMA)",
+   "kind": "data portal",
+   "url": "https://dados.gov.pt/",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Portugal"
+   ],
+   "gives": [
+    "catalogue of public datasets with a licence per dataset; open-licence ones only"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "Portuguese public data we may reuse; reads cleared again under cl-6.rights Addendum 8/9 (7d54b59, a92eb94), Dinis 4 Dec 15:08Z",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "wikidata-dumps-pt",
+   "name": "Wikidata entity dumps, filtered to Portugal",
+   "kind": "open data dump",
+   "url": "https://dumps.wikimedia.org/wikidatawiki/entities/",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Portugal"
+   ],
+   "gives": [
+    "identifiers and links for municipalities, organisations, places, events (CC0)"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "Q-ids for the 308 municipalities and the graph; cleared by cl-6.rights W1 (bc02a3c), credit 'Wikidata (CC0)' with dump date",
+    "quote_lang": "en",
+    "page": "https://dumps.wikimedia.org/wikidatawiki/entities/",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-eixos-de-via-do-concelho-da-covilha",
+   "name": "dados.gov.pt: Eixos de Via do Concelho da Covilhã (Município da Covilhã)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Covilhã"
+   ],
+   "gives": [
+    "road centreline axes of the municipality, CC BY"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "first dados.gov.pt batch, row 1",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+   "name": "dados.gov.pt: Universidades e Institutos Politécnicos: websites e histórico no Arquivo.pt (Arquivo.pt)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Portugal"
+   ],
+   "gives": [
+    "universities and polytechnics with their websites and Arquivo.pt history, CC BY"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "row 2",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-para-sempre-arte-contemporanea-no-arquivo-pt",
+   "name": "dados.gov.pt: Para Sempre: Arte Contemporânea no Arquivo.pt (Arquivo.pt)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Portugal"
+   ],
+   "gives": [
+    "Arquivo.pt collection on contemporary art, CC BY"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "row 3",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-dados-relacionados-com-criptomoedas-maio-2022",
+   "name": "dados.gov.pt: Dados relacionados com Criptomoedas (Maio 2022) (Arquivo.pt)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Portugal"
+   ],
+   "gives": [
+    "Arquivo.pt collection on cryptocurrency sites, May 2022, CC BY"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "row 4",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+   "name": "dados.gov.pt: Teatro em Portugal: websites e histórico no Arquivo.pt (Arquivo.pt)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Portugal"
+   ],
+   "gives": [
+    "Arquivo.pt collection on theatre websites and their history, CC BY"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "row 5",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-toponimia-de-lisboa",
+   "name": "dados.gov.pt: Toponímia de Lisboa (Município de Lisboa)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/toponimia-de-lisboa",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Lisboa"
+   ],
+   "gives": [
+    "street names of Lisbon with geometry, CC0"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "row 6",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/toponimia-de-lisboa",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-cm-lisboa-atendimento",
+   "name": "dados.gov.pt: CM Lisboa - Atendimento (Município de Lisboa)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-atendimento",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Lisboa"
+   ],
+   "gives": [
+    "GeoJSON published as 'CM Lisboa - Atendimento' (contents not yet read), CC0"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "row 7",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/cm-lisboa-atendimento",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-cm-lisboa-assembleia-municipal",
+   "name": "dados.gov.pt: CM Lisboa - Assembleia Municipal (Município de Lisboa)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Lisboa"
+   ],
+   "gives": [
+    "GeoJSON published as 'CM Lisboa - Assembleia Municipal' (contents not yet read), CC0"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "row 8",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: not-read"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",
+   "name": "dados.gov.pt: Localização dos Pontos de Acesso da Rede Porto Free-Wifi (Porto Digital)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Porto"
+   ],
+   "gives": [
+    "Porto Free-Wifi access point locations, CC0"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "row 9",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: held (resource URL moved)"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
+  },
+  {
+   "id": "dadosgov-rua-de-aveiro-2-1",
+   "name": "dados.gov.pt: Rua de Aveiro 2 (Câmara Municipal de Águeda)",
+   "kind": "open dataset",
+   "url": "https://dados.gov.pt/datasets/rua-de-aveiro-2-1",
+   "owner": "cl-6.collection (reads by cl-6.reader)",
+   "places": [
+    "Águeda"
+   ],
+   "gives": [
+    "CSV published as 'Rua de Aveiro 2' (contents not yet read), CC BY"
+   ],
+   "status": "not-read",
+   "why": {
+    "quote": "row 10",
+    "quote_lang": "en",
+    "page": "https://dados.gov.pt/datasets/rua-de-aveiro-2-1",
+    "read_at": "2026-12-12",
+    "basis": "as proposed by cl-6.collection; status there: held (host robots.txt unreachable)"
+   },
+   "proposed_by": "cl-6.collection (6a7ecf6, sent as text 12 Dec 2026 00:40Z); rights references are as collection gave them"
   }
  ]
 }
