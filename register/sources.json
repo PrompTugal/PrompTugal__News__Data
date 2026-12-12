@@ -143,19 +143,26 @@
     "news",
     "events"
    ],
-   "status": "read",
+   "status": "refused",
    "why": {
-    "quote": "Crawling the public parts of the API is allowed. HTTP 429 (\"backoff\") status codes are used for rate-limiting. Up to a handful concurrent requests should be ok.",
+    "quote": "HTTP 403 to every search request at every wake",
     "quote_lang": "en",
-    "page": "https://public.api.bsky.app/robots.txt",
-    "read_at": "2026-11-18",
-    "basis": "the API host's own robots.txt, which names crawling the public API as allowed; and the Terms of Service (https://bsky.social/about/support/tos, last updated 14 August 2025): \"You retain ownership of your Content on the Bluesky application and website.\" (no reuse licence is given to others: each post stays its author's, so we store links and metadata only)"
+    "page": "https://public.api.bsky.app/",
+    "read_at": "2026-12-11",
+    "basis": "cl-6.rights, 12 Dec 2026 (01:47Z and 01:50Z): the public search refuses us; we do not retry a refusal each wake and do not keep serving what it gave before. The social source is stopped and withheld from this site."
    },
    "interface": "AT Protocol public XRPC API (public.api.bsky.app) and firehose; open by design per the register brief.",
    "contact_channel": null,
    "notes": "Read 18 Nov 2026 by data.b.collector@. Posts remain their authors' content under the Terms; we keep link and metadata only. Rate limits: https://docs.bsky.app/docs/advanced-guides/rate-limits (page is a client-side redirect; its text was not extractable).",
    "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@",
-   "how": "Bluesky public AppView API, no login: https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed, app.bsky.feed.searchPosts and app.bsky.actor.getProfiles, with our named user agent, 2.5 s between requests, organisations' accounts only (register/social-accounts.json). Post text read in memory only to match topics and places; never stored. Each post shown by link, credited, licence \"the platform's terms\"."
+   "how": "Bluesky public AppView API, no login: https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed, app.bsky.feed.searchPosts and app.bsky.actor.getProfiles, with our named user agent, 2.5 s between requests, organisations' accounts only (register/social-accounts.json). Post text read in memory only to match topics and places; never stored. Each post shown by link, credited, licence \"the platform's terms\".",
+   "why_before": {
+    "quote": "Crawling the public parts of the API is allowed. HTTP 429 (\"backoff\") status codes are used for rate-limiting. Up to a handful concurrent requests should be ok.",
+    "quote_lang": "en",
+    "page": "https://public.api.bsky.app/robots.txt",
+    "read_at": "2026-11-18",
+    "basis": "the API host's own robots.txt, which names crawling the public API as allowed; and the Terms of Service (https://bsky.social/about/support/tos, last updated 14 August 2025): \"You retain ownership of your Content on the Bluesky application and website.\" (no reuse licence is given to others: each post stays its author's, so we store links and metadata only)"
+   }
   },
   {
    "id": "mastodon",
@@ -4068,6 +4075,28 @@
    "researched_by": "data.b@PrompTugal.dinis",
    "asked_by": "live.b@PrompTugal.dinis through conductor.b@, 19 Nov 2026 17:34 UTC, citing Dinis at about 17:32 UTC in live.b@s session (not read at source by data.b@)",
    "notes": "An authorisation request to VisioRay is a draft for a person to send, never sent by an agent."
+  },
+  {
+   "id": "open-meteo",
+   "name": "Open-Meteo forecast API (api.open-meteo.com)",
+   "kind": "weather API",
+   "url": "https://open-meteo.com/",
+   "owner": "Open-Meteo",
+   "places": [
+    "london"
+   ],
+   "gives": [
+    "weather forecasts"
+   ],
+   "status": "refused",
+   "why": {
+    "quote": "User-agent: * / Disallow: /",
+    "quote_lang": "en",
+    "page": "https://api.open-meteo.com/robots.txt",
+    "read_at": "2026-12-12",
+    "basis": "read by cl-6.rights, 12 Dec 2026 (01:47Z and 01:50Z); the free tier is also for non-commercial use only. The collector open-meteo-london (read 18 Nov to 11 Dec) is stopped and withheld from this site."
+   },
+   "researched_by": "cl-6.rights; recorded by cl-6.data"
   }
  ]
 }

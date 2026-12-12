@@ -75,6 +75,7 @@ export function loadEvents() {
 
 export function loadSocial() {
   const dir = 'data/social/by-place';
+  if (readJson(join('sources', 'social', 'card.json'))?.withheld) return [];   // cl-6.data, 12 Dec 2026: withheld with its source (cl-6.rights 01:50Z)
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(f => ({ file: f, data: readJson(join(dir, f)) })).filter(p => p.data);
 }
