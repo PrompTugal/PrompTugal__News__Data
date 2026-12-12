@@ -10,7 +10,7 @@ export function buildRegister(sources) {
   const fromCards = sources.map(s => ({
     id: s.id, name: s.card.title, kind: s.id === 'storm-charles-archive' ? 'archive' : 'open-data API', url: s.card.source_home,
     owner: s.card.publisher, places: s.card.places || (s.id === 'adsb-faro' ? ['faro'] : ['portugal']), ...(s.card.country ? { country: s.card.country } : {}), gives: [s.card.what],
-    status: 'read', how: `${s.card.collector} reads ${s.card.source_home} (${s.card.schedule.cadence === 'daily' ? 'daily' : 'twice a day, at data.b@\'s wakes'}; the source's own cadence: ${s.card.schedule.cadence})`,
+    status: s.card.paused ? 'not-read' : 'read', ...(s.card.paused ? { why: { quote: s.card.paused.why, quote_lang: 'en', page: s.card.source_home, read_at: s.card.paused.at.slice(0, 10), basis: `${s.card.paused.by}: ${s.card.paused.record}` } } : {}), how: `${s.card.paused ? 'PAUSED: ' : ''}${s.card.collector} reads ${s.card.source_home} (${s.card.schedule.cadence === 'daily' ? 'daily' : 'twice a day, at data.b@\'s wakes'}; the source's own cadence: ${s.card.schedule.cadence})`,
     terms: { summary: s.card.terms.summary, page: s.card.terms.page, read_at: s.card.terms.read_at },
     on_this_site: `${SITE}/sources/${s.id}/`, collector: s.card.collector,
   }));

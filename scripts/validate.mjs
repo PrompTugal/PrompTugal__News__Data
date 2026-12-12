@@ -53,6 +53,8 @@ for (const id of cards) {
   { const c = JSON.parse(readFileSync(join('sources', id, 'card.json'), 'utf8')); if (!['london', 'portugal'].includes(c.region)) fail(`sources/${id}/card.json: region must be london or portugal`); }
   // cl-6.data, 12 Dec 2026 (cl-6.rights 01:30Z, Addendum 7): a withheld source must have NO page and NO API file; any one fails
   const wh = JSON.parse(readFileSync(join('sources', id, 'card.json'), 'utf8')).withheld;
+  // cl-6.data, 12 Dec 2026: a paused card always carries its ruling too
+  { const pa = JSON.parse(readFileSync(join('sources', id, 'card.json'), 'utf8')).paused; if (pa !== undefined) for (const k of ['by', 'at', 'record', 'why']) if (!pa || typeof pa[k] !== 'string' || !pa[k].trim()) fail(`sources/${id}/card.json: paused.${k} is required`); }
   if (wh !== undefined) {
     // cl-6.security, 12 Dec 2026: a withheld card always carries its ruling
     for (const k of ['by', 'at', 'record', 'why']) if (!wh || typeof wh[k] !== 'string' || !wh[k].trim()) fail(`sources/${id}/card.json: withheld.${k} is required`);

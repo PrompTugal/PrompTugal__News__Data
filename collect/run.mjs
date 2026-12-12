@@ -14,6 +14,7 @@ import { Run } from './lib.mjs'
 const args = process.argv.slice(2), only = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--region')
 const cards = fs.readdirSync(path.join(ROOT, 'sources')).filter(d => fs.existsSync(path.join(ROOT, 'sources', d, 'card.json'))).map(d => readJson(path.join(ROOT, 'sources', d, 'card.json')))
     .filter(c => !c?.withheld)   // cl-6.data, 12 Dec 2026 (cl-6.rights 01:30Z): a withheld source is never read, not even when named
+    .filter(c => !c?.paused)   // cl-6.data, 12 Dec 2026 (cl-6.rights 01:47Z): a paused source is not read, not even when named; its last files stay served
 // data.b@, 18 Nov 2026: 'every 6 hours' sources (events-pt: agendas change daily) run at 00, 06, 12 and 18 UTC; their last
 // read is still copied from the live site (--prev) on every run, so each build keeps them
 // data.b@, 18 Nov 2026 (revised 23:55 UTC): an 'every 6 hours' source runs only when its last read is more than 5.5 hours
