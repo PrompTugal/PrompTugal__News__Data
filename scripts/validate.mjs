@@ -51,6 +51,14 @@ if (!cards.length) fail('no sources/<id>/card.json');
 for (const id of cards) {
   // every source belongs to one region owner (Dinis, 21 Nov 2026 ~09:16 UTC: one repo, two region owners)
   { const c = JSON.parse(readFileSync(join('sources', id, 'card.json'), 'utf8')); if (!['london', 'portugal'].includes(c.region)) fail(`sources/${id}/card.json: region must be london or portugal`); }
+  // cl-6.data, 12 Dec 2026 (cl-6.rights 01:30Z, Addendum 7): a withheld source must have NO page and NO API file; any one fails
+  const wh = JSON.parse(readFileSync(join('sources', id, 'card.json'), 'utf8')).withheld;
+  if (wh !== undefined) {
+    // cl-6.security, 12 Dec 2026: a withheld card always carries its ruling
+    for (const k of ['by', 'at', 'record', 'why']) if (!wh || typeof wh[k] !== 'string' || !wh[k].trim()) fail(`sources/${id}/card.json: withheld.${k} is required`);
+    for (const p of [`_site/api/v1/${id}`, `_site/sources/${id}`]) if (existsSync(p)) fail(`${p} exists, but sources/${id} is withheld`);
+    continue;
+  }
   for (const f of ['card', 'openapi']) if (!existsSync(`_site/api/v1/${id}/${f}.json`)) fail(`_site/api/v1/${id}/${f}.json is missing`);
   if (!existsSync(`_site/api/v1/${id}/latest.json`)) warn(`${id}: no latest.json (not read yet)`);
   if (!existsSync(`_site/sources/${id}/index.html`)) fail(`no page for source ${id}`);

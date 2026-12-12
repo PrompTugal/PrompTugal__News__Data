@@ -14,7 +14,8 @@ export const writeJson = (rel, o) => write(rel, JSON.stringify(o, null, 1) + '\n
 
 // All sources: card plus whatever was collected. storm-charles-archive keeps a committed manifest.json.
 export function loadSources() {
-  const ids = readdirSync('sources').filter(d => existsSync(join('sources', d, 'card.json'))).sort();
+  // cl-6.data, 12 Dec 2026 (cl-6.rights 01:30Z, Addendum 7): a card with "withheld" is not built: no page, no API file, no listing.
+  const ids = readdirSync('sources').filter(d => existsSync(join('sources', d, 'card.json')) && !readJson(join('sources', d, 'card.json'))?.withheld).sort();
   ids.sort((a, b) => (a === 'storm-charles-archive') - (b === 'storm-charles-archive') || a.localeCompare(b));
   return ids.map(id => {
     const card = readJson(join('sources', id, 'card.json'));
