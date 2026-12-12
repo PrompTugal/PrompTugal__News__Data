@@ -1,7 +1,7 @@
 {
  "place": "london",
  "country": "GB",
- "read_at": "2026-12-11T18:18:26Z",
+ "read_at": "2026-12-12T01:57:27Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "coords": {
   "lat": 51.50722,
@@ -18,45 +18,8 @@
   "read_at": "2026-11-18T22:33:15Z",
   "note": "The municipality's point on Wikidata (the parish's for Quarteira): for maps, not a boundary."
  },
- "about": "Now in London, from the Environment Agency (flood warnings and Thames levels, Open Government Licence) and Open-Meteo (forecast, CC BY 4.0), as collected by data.promptugal.news: each value with its source and the time read. Not a warning service: follow the Environment Agency (https://check-for-flooding.service.gov.uk/) and the Met Office.",
- "forecast": {
-  "days": [
-   {
-    "date": "2026-12-11",
-    "t_min_c": 2.8,
-    "t_max_c": 10.2,
-    "rain_mm": 0.4,
-    "weather_code": 51
-   },
-   {
-    "date": "2026-12-12",
-    "t_min_c": 1.9,
-    "t_max_c": 10.8,
-    "rain_mm": 0.5,
-    "weather_code": 51
-   },
-   {
-    "date": "2026-12-13",
-    "t_min_c": 6.8,
-    "t_max_c": 10.6,
-    "rain_mm": 1.9,
-    "weather_code": 53
-   }
-  ],
-  "at": "2026-12-11T18:04:28Z",
-  "expected_cadence": {
-   "name": "twice a day",
-   "seconds": 43200,
-   "stale_after_seconds": 46800,
-   "why": "read at data.b@'s two wakes a day (07:03 and 18:03 Lisbon, since 19 Nov 2026); Open-Meteo's free API is shared and answered 429 to hourly reads on 19 Nov"
-  },
-  "source": "https://data.promptugal.news/api/v1/open-meteo-london/latest.json",
-  "attribution": "Weather data by Open-Meteo.com",
-  "license": {
-   "name": "CC BY 4.0",
-   "url": "https://open-meteo.com/en/licence"
-  }
- },
+ "about": "Now in London, from the Environment Agency (flood warnings and Thames levels, Open Government Licence; no forecast while Open-Meteo is withheld), as collected by data.promptugal.news: each value with its source and the time read. Not a warning service: follow the Environment Agency (https://check-for-flooding.service.gov.uk/) and the Met Office.",
+ "forecast": null,
  "floods": {
   "warnings": [
    {
@@ -79,10 +42,6 @@
   "ea-flood": {
    "url": "https://data.promptugal.news/api/v1/ea-flood/latest.json",
    "at": "2026-12-11T07:10:30Z"
-  },
-  "open-meteo-london": {
-   "url": "https://data.promptugal.news/api/v1/open-meteo-london/latest.json",
-   "at": "2026-12-11T18:04:28Z"
   }
  }
 }
