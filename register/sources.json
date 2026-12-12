@@ -177,19 +177,26 @@
     "news",
     "events"
    ],
-   "status": "read",
+   "status": "not-read",
    "why": {
-    "quote": "Whoever owns the Content retains ownership.",
+    "quote": "Not read: part of the social collector, which is stopped and withheld (cl-6.rights 12 Dec 2026 01:47Z and 01:50Z).",
     "quote_lang": "en",
-    "page": "https://mastodon.social/api/v1/instance/terms_of_service (Terms for registered users of mastodon.social, effective 2026-08-31; the same text is at https://mastodon.social/terms-of-service)",
-    "read_at": "2026-11-18",
-    "basis": "the instance's terms (content stays its owner's; the licence given to the operator covers making content available \"via one or more APIs for application access, via RSS\") and https://mastodon.social/robots.txt, whose group for User-agent: * disallows only /media_proxy/, /interact/ and /api/v1/instance/domain_blocks"
+    "page": "https://mastodon.social/",
+    "read_at": "2026-12-12",
+    "basis": "cl-6.data, 12 Dec 2026: the register brought in line with what the collectors read now."
    },
    "interface": "Public REST API and per-account RSS/Atom (.rss) on the instance; each instance sets its own rules.",
    "contact_channel": null,
    "notes": "Read 18 Nov 2026 by data.b.collector@. Other instances (e.g. masto.pt) have their own terms, not yet read: add each instance here before listing an account on it. Named AI-training agents are disallowed by robots.txt: we are a news data collector, not an AI-training crawler, and store no text.",
    "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@",
-   "how": "Mastodon public instance API, without credentials: /api/v1/accounts/lookup and /api/v1/accounts/:id/statuses (exclude_replies) on the instance of each listed organisation account (register/social-accounts.json; none yet), with our named user agent and 2.5 s between requests. Post text read in memory only; never stored. Each instance sets its own terms: the collector reads only instances whose terms were read, and mastodon.social's are the ones read so far."
+   "how": "Mastodon public instance API, without credentials: /api/v1/accounts/lookup and /api/v1/accounts/:id/statuses (exclude_replies) on the instance of each listed organisation account (register/social-accounts.json; none yet), with our named user agent and 2.5 s between requests. Post text read in memory only; never stored. Each instance sets its own terms: the collector reads only instances whose terms were read, and mastodon.social's are the ones read so far.",
+   "why_before": {
+    "quote": "Whoever owns the Content retains ownership.",
+    "quote_lang": "en",
+    "page": "https://mastodon.social/api/v1/instance/terms_of_service (Terms for registered users of mastodon.social, effective 2026-08-31; the same text is at https://mastodon.social/terms-of-service)",
+    "read_at": "2026-11-18",
+    "basis": "the instance's terms (content stays its owner's; the licence given to the operator covers making content available \"via one or more APIs for application access, via RSS\") and https://mastodon.social/robots.txt, whose group for User-agent: * disallows only /media_proxy/, /interact/ and /api/v1/instance/domain_blocks"
+   }
   },
   {
    "id": "youtube",
@@ -946,7 +953,7 @@
    "gives": [
     "events"
    ],
-   "status": "read",
+   "status": "not-read",
    "how": "its agenda page https://teatrodasfiguras.pt/agenda, whose event list is in the page's own server-rendered data (Next.js); read by sources/events-pt/collect.mjs every 6 hours; today to 60 days, place faro",
    "terms": {
     "summary": "robots.txt (read 18 Nov 2026): 'User-Agent: * Allow: / Disallow: /private/'. No terms of use page found (its information pages are directions, opening hours, privacy and cookies); the footer says 'Todos os direitos reservados'. Titles, dates and links only. Not reviewed by a person: for Dinis to decide.",
@@ -954,7 +961,15 @@
     "read_at": "2026-11-18"
    },
    "notes": "Read 18 Nov 2026. Each event links to its page on teatrodasfiguras.pt; ticket links (bol.pt) are not kept.",
-   "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@"
+   "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@",
+   "why_before": null,
+   "why": {
+    "quote": "Paused by cl-6.rights (12 Dec 2026 01:47Z, 90240c9): not read until a written yes is on record; earlier events taken off the site.",
+    "quote_lang": "en",
+    "page": "https://teatrodasfiguras.pt/agenda",
+    "read_at": "2026-12-12",
+    "basis": "cl-6.data, 12 Dec 2026: the register brought in line with what the collectors read now."
+   }
   },
   {
    "id": "autodromo-algarve",
@@ -1393,13 +1408,13 @@
    "gives": [
     "CVE records with CVSS, CPE, CWE; CVE API 2.0"
    ],
-   "status": "read",
+   "status": "not-read",
    "why": {
-    "quote": "The NVD API is intended to be used to develop a service or services to search, display, analyze, retrieve, view and otherwise \"get\" information from NVD data.",
+    "quote": "Paused by cl-6.rights (12 Dec 2026 01:47Z): nvd-cve and nvd-kev are not read until rights records a ruling.",
     "quote_lang": "en",
-    "page": "https://nvd.nist.gov/developers/terms-of-use",
-    "read_at": "2026-11-18",
-    "basis": "NVD API Terms of Use (script-rendered page: text read from the strings in NVD's page bundle); notice to show: \"This product uses the NVD API but is not endorsed or certified by the NVD.\"; rate limits from https://nvd.nist.gov/developers/start-here: 5 requests in a rolling 30 seconds without a key"
+    "page": "https://nvd.nist.gov/",
+    "read_at": "2026-12-12",
+    "basis": "cl-6.data, 12 Dec 2026: the register brought in line with what the collectors read now."
    },
    "interface": "CVE API 2.0 (https://services.nvd.nist.gov/rest/json/cves/2.0), answered 200 with lastModStartDate/lastModEndDate and pubStartDate/pubEndDate windows, 2000 a page; no key (public rate limit: 5 requests in a rolling 30 seconds).",
    "feed": null,
@@ -1411,7 +1426,14 @@
     "sources/nvd-cve (every 6 hours: CVEs modified since 00:00 UTC yesterday)",
     "sources/nvd-kev (daily since 19 Nov 2026 02:17 UTC: hasKev, every CVE on CISA KEV, one request; asked by cyber.b@)"
    ],
-   "review_note": "nvd-kev ran first on 19 Nov 2026 02:17 UTC under the same terms and limits as nvd-cve (no key, 7 seconds apart, no descriptions or references kept); to be reviewed by security@ at its next sweep (conductor.b@ relayed, 02:22 UTC). No date-range gap reader exists; none is built until security@ clears it."
+   "review_note": "nvd-kev ran first on 19 Nov 2026 02:17 UTC under the same terms and limits as nvd-cve (no key, 7 seconds apart, no descriptions or references kept); to be reviewed by security@ at its next sweep (conductor.b@ relayed, 02:22 UTC). No date-range gap reader exists; none is built until security@ clears it.",
+   "why_before": {
+    "quote": "The NVD API is intended to be used to develop a service or services to search, display, analyze, retrieve, view and otherwise \"get\" information from NVD data.",
+    "quote_lang": "en",
+    "page": "https://nvd.nist.gov/developers/terms-of-use",
+    "read_at": "2026-11-18",
+    "basis": "NVD API Terms of Use (script-rendered page: text read from the strings in NVD's page bundle); notice to show: \"This product uses the NVD API but is not endorsed or certified by the NVD.\"; rate limits from https://nvd.nist.gov/developers/start-here: 5 requests in a rolling 30 seconds without a key"
+   }
   },
   {
    "id": "cve-org",
@@ -1451,20 +1473,27 @@
    "gives": [
     "list of CVEs known to be exploited, with dates added"
    ],
-   "status": "read",
+   "status": "not-read",
    "why": {
-    "quote": "The KEV database is distributed under the Creative Commons 0 1.0 License. You may use this data in any legal manner but note that information provided at any 3rd party links included in the KEV database are bound by the policies and licenses of those 3rd party websites.",
+    "quote": "Stopped 12 Dec 2026 (cl-6.abp): no grant for the cisa.gov route, whose robots.txt answers 403. The GitHub copy (cisagov/kev-data) is cleared by rights and waits on P98. The last read (11 Dec) stays served, CC0.",
     "quote_lang": "en",
-    "page": "https://raw.githubusercontent.com/cisagov/kev-data/develop/LICENSE",
-    "read_at": "2026-11-18",
-    "basis": "licence file of the cisagov/kev-data repository"
+    "page": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "read_at": "2026-12-12",
+    "basis": "cl-6.data, 12 Dec 2026: the register brought in line with what the collectors read now."
    },
    "interface": "JSON feed https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json (answered 200, 1.8 MB, catalogVersion 2026.11.17, 1782 entries). Also CSV and the GitHub repo cisagov/kev-data.",
    "feed": null,
    "contact_channel": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "notes": "Allows aggregate reuse (CC0). The HTML catalogue page and robots.txt returned 403 Access Denied to our user agent, so use the JSON or GitHub copy only. Would give Portugal: counts of exploited vulnerabilities in products Portuguese organisations commonly run, as aggregates; the KEV itself has no country field, so any Portugal angle is our own labelled inference.",
    "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@",
-   "how": "One GET of CISA's published JSON feed every 6 hours (sources/cisa-kev/collect.mjs); served at /api/v1/cisa-kev/; raw kept in the vault copy. Asked by cyber.b@PrompTugal.dinis, 18 Nov 2026."
+   "how": "One GET of CISA's published JSON feed every 6 hours (sources/cisa-kev/collect.mjs); served at /api/v1/cisa-kev/; raw kept in the vault copy. Asked by cyber.b@PrompTugal.dinis, 18 Nov 2026.",
+   "why_before": {
+    "quote": "The KEV database is distributed under the Creative Commons 0 1.0 License. You may use this data in any legal manner but note that information provided at any 3rd party links included in the KEV database are bound by the policies and licenses of those 3rd party websites.",
+    "quote_lang": "en",
+    "page": "https://raw.githubusercontent.com/cisagov/kev-data/develop/LICENSE",
+    "read_at": "2026-11-18",
+    "basis": "licence file of the cisagov/kev-data repository"
+   }
   },
   {
    "id": "youtube-data-api",
@@ -1478,20 +1507,27 @@
    "gives": [
     "the channel's uploads since 1 November 2026 with title, time published, length, view and like counts, and chapters from description timestamp lines"
    ],
-   "status": "read",
+   "status": "not-read",
    "why": {
-    "quote": "API Clients may temporarily store limited amounts of Non-Authorized Data for as long as is necessary for the purposes of the API Client but not longer than 30 calendar days. As in section (III.E.4.c) immediately above, this means that after 30 calendar days, the API Client must either delete or refresh the stored data.",
+    "quote": "Parked by Dinis and stopped (cl-6.abp, 12 Dec 2026): not read.",
     "quote_lang": "en",
-    "page": "https://developers.google.com/youtube/terms/developer-policies",
-    "read_at": "2026-11-19",
-    "basis": "YouTube API Services Developer Policies and Terms of Service, both last updated 2026-11-06 UTC; more quotes on the card (sources/youtube-replays/card.json)"
+    "page": "https://www.youtube.com/@WebSummit",
+    "read_at": "2026-12-12",
+    "basis": "cl-6.data, 12 Dec 2026: the register brought in line with what the collectors read now."
    },
    "interface": "YouTube Data API v3 (https://www.googleapis.com/youtube/v3/): channels.list (forHandle), playlistItems.list and videos.list, 1 quota unit each (50 ids a videos.list call); never search.list (100 units). Default quota 10,000 units a day. The key is a network secret of the environment, added by the proxy; the code holds none.",
    "feed": null,
    "contact_channel": "https://developers.google.com/youtube/terms/developer-policies",
    "notes": "Non-Authorized Data may be stored 30 calendar days at most, then deleted or refreshed: this source keeps the latest read only, replaced every 6 hours, with no raw copy or history anywhere. No copy of the audiovisual content (link and YouTube's embedded player only). Show YouTube as the source and link https://www.youtube.com/t/terms where the data is shown. No aggregation across channels. Descriptions, thumbnails and comments are not kept. Commercial use of what YouTube serves: unclear (per item); the videos stay Web Summit's. First read 19 Nov 2026: 5 uploads since 1 Nov, no chapters in any description. Who accepted the API terms for the key's project is for Dinis to confirm.",
    "researched_by": "data.b.dev@PrompTugal.dinis, for library.b@PrompTugal.dinis REQ-2026-0001",
-   "how": "Three or four requests every 6 hours (sources/youtube-replays/collect.mjs); served at /api/v1/youtube-replays/; no raw layer."
+   "how": "Three or four requests every 6 hours (sources/youtube-replays/collect.mjs); served at /api/v1/youtube-replays/; no raw layer.",
+   "why_before": {
+    "quote": "API Clients may temporarily store limited amounts of Non-Authorized Data for as long as is necessary for the purposes of the API Client but not longer than 30 calendar days. As in section (III.E.4.c) immediately above, this means that after 30 calendar days, the API Client must either delete or refresh the stored data.",
+    "quote_lang": "en",
+    "page": "https://developers.google.com/youtube/terms/developer-policies",
+    "read_at": "2026-11-19",
+    "basis": "YouTube API Services Developer Policies and Terms of Service, both last updated 2026-11-06 UTC; more quotes on the card (sources/youtube-replays/card.json)"
+   }
   },
   {
    "id": "shadowserver",
@@ -2167,18 +2203,25 @@
    "gives": [
     "live cameras (status only)"
    ],
-   "status": "read",
+   "status": "not-read",
    "contact_channel": null,
    "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@",
    "how": "One GET of the operator's camera page an hour (sources/cams/collect.mjs): up, down or page up without a player. The page's bytes are dropped; no frame, snapshot or stream is ever fetched. Shown by link to the operator's page.",
    "why": {
+    "quote": "Paused by cl-6.rights (12 Dec 2026 01:50Z): the cams collector does not read operator pages until rights rules.",
+    "quote_lang": "en",
+    "page": "https://www.portodelisboa.pt/tejo-live",
+    "read_at": "2026-12-12",
+    "basis": "cl-6.data, 12 Dec 2026: the register brought in line with what the collectors read now."
+   },
+   "interface": "the operator's web page",
+   "notes": "Two cameras (Cacilhas, VTS at Algés), sited in Almada and Oeiras, showing Lisbon; listed under lisboa.",
+   "why_before": {
     "quote": null,
     "page": "https://www.portodelisboa.pt/politica-de-privacidade",
     "read_at": "2026-11-18",
     "basis": "A public port authority's own public camera page; no linking or embedding terms found (only a '© APL' footer and a note that nothing is recorded). We link to the page and keep status only."
-   },
-   "interface": "the operator's web page",
-   "notes": "Two cameras (Cacilhas, VTS at Algés), sited in Almada and Oeiras, showing Lisbon; listed under lisboa."
+   }
   },
   {
    "id": "aemtg-praia-da-rocha",
@@ -2192,18 +2235,25 @@
    "gives": [
     "live cameras (status only)"
    ],
-   "status": "read",
+   "status": "not-read",
    "contact_channel": null,
    "researched_by": "data.b.collector@PrompTugal.dinis (Sonnet), checked by data.b@",
    "how": "One GET of the operator's camera page an hour (sources/cams/collect.mjs): up, down or page up without a player. The page's bytes are dropped; no frame, snapshot or stream is ever fetched. Shown by link to the operator's page.",
    "why": {
+    "quote": "Paused by cl-6.rights (12 Dec 2026 01:50Z): the cams collector does not read operator pages until rights rules.",
+    "quote_lang": "en",
+    "page": "https://meteorologia.aemtg.pt/video",
+    "read_at": "2026-12-12",
+    "basis": "cl-6.data, 12 Dec 2026: the register brought in line with what the collectors read now."
+   },
+   "interface": "the operator's web page",
+   "notes": "Flagged in register/cams.json.",
+   "why_before": {
     "quote": null,
     "page": "https://meteorologia.aemtg.pt/video",
     "read_at": "2026-11-18",
     "basis": "A public school group's own page, linked from cm-portimao.pt and carrying the municipality's logo; no terms page found. Flagged: the page does not name the camera; to confirm with the operator."
-   },
-   "interface": "the operator's web page",
-   "notes": "Flagged in register/cams.json."
+   }
   },
   {
    "id": "meo-beachcam",
@@ -2253,7 +2303,7 @@
     "releases",
     "open-source activity"
    ],
-   "status": "read",
+   "status": "not-read",
    "how": "The official REST API (https://api.github.com), version 2022-11-28, public endpoints only: GET /orgs/{org}/repos and GET /repos/{org}/{repo}/releases for the Portuguese organisations listed in sources/github-pt/orgs.json. Anonymous (60 requests an hour) or with the workflow's GITHUB_TOKEN (5000 an hour); one request a second; stops at 10 requests remaining. No contributors, emails, user profiles or members are read. Collector: sources/github-pt/collect.mjs, every 6 hours.",
    "terms": {
     "page": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#h-api-terms",
@@ -2265,7 +2315,15 @@
    "licence": "Each repository's own licence (SPDX id) where it declares one; otherwise the repository's terms, linked. Repository text is the organisation's own.",
    "contact_channel": "https://support.github.com/",
    "notes": "Not reviewed by a person. Personal information is outside the collection and GitHub's Privacy Statement applies to any that appears.",
-   "researched_by": "data.b.dev@PrompTugal.dinis (Sonnet), for data.b@"
+   "researched_by": "data.b.dev@PrompTugal.dinis (Sonnet), for data.b@",
+   "why_before": null,
+   "why": {
+    "quote": "Not read: no collector for it exists in this repository now (sources/github-pt is gone).",
+    "quote_lang": "en",
+    "page": "https://api.github.com/",
+    "read_at": "2026-12-12",
+    "basis": "cl-6.data, 12 Dec 2026: the register brought in line with what the collectors read now."
+   }
   },
   {
    "id": "tfl-jamcams",
@@ -2280,20 +2338,27 @@
    "gives": [
     "traffic cameras (metadata and links)"
    ],
-   "status": "read",
+   "status": "not-read",
    "why": {
-    "quote": "You are free to: Copy, publish, distribute and transmit the Information; Adapt the Information and Exploit the Information commercially and non-commercially",
+    "quote": "Paused by cl-6.rights (12 Dec 2026 01:47Z) until it records a licence ruling; the last read (11 Dec) stays served.",
     "quote_lang": "en",
-    "page": "https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service",
-    "read_at": "2026-11-18",
-    "basis": "TfL's Transport Data Service terms, read by Dinis Cruz in a browser (tfl.gov.uk answers agents with a bot check). Credits: 'Powered by TfL Open Data' and the Ordnance Survey and Geomni statements; at most 500 calls a minute per feed."
+    "page": "https://api.tfl.gov.uk/Place/Type/JamCam",
+    "read_at": "2026-12-12",
+    "basis": "cl-6.data, 12 Dec 2026: the register brought in line with what the collectors read now."
    },
    "interface": "TfL Unified API, no key",
    "contact_channel": null,
    "researched_by": "data.b@PrompTugal.dinis",
    "notes": "Embedding allowed (terms read 18 Nov 2026).",
    "how": "One GET an hour (sources/tfl-jamcams/collect.mjs); merged into /api/v1/cameras/.",
-   "commercial_use": "allowed"
+   "commercial_use": "allowed",
+   "why_before": {
+    "quote": "You are free to: Copy, publish, distribute and transmit the Information; Adapt the Information and Exploit the Information commercially and non-commercially",
+    "quote_lang": "en",
+    "page": "https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service",
+    "read_at": "2026-11-18",
+    "basis": "TfL's Transport Data Service terms, read by Dinis Cruz in a browser (tfl.gov.uk answers agents with a bot check). Credits: 'Powered by TfL Open Data' and the Ordnance Survey and Geomni statements; at most 500 calls a minute per feed."
+   }
   },
   {
    "id": "tfl-unified-api",
