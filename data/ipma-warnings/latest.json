@@ -1,31 +1,51 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "read_at": "2026-12-13T07:03:37Z",
+ "read_at": "2026-12-13T18:03:39Z",
  "provenance": {
   "source": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
-  "read_at": "2026-12-13T07:03:37Z",
+  "read_at": "2026-12-13T18:03:39Z",
   "by": "sources/ipma-warnings/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IPMA: free to copy and use for personal or public use if the use has no profit-making or offensive purpose; always name IPMA as the source."
  },
  "about": "IPMA's weather warnings, every area: the active ones (yellow, orange, red) in full, and a count of the rest. Times as IPMA gives them (Portugal local time). Not a warning service: follow IPMA and ANEPC.",
  "counts": {
-  "active": 4,
+  "active": 6,
   "by_level": {
-   "yellow": 4
+   "yellow": 6
   },
   "green": 200,
   "areas": 25
  },
  "active": [
   {
+   "area": "ACE",
+   "area_name": "Azores, central group",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-14T06:00:00",
+   "end": "2026-12-14T21:00:00",
+   "text": "Precipitação por vezes FORTE"
+  },
+  {
+   "area": "AOR",
+   "area_name": "Azores, eastern group",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-14T18:00:00",
+   "end": "2026-12-15T12:00:00",
+   "text": "Precipitação por vezes FORTE"
+  },
+  {
    "area": "BGC",
    "area_name": "Bragança",
    "type": "fog",
    "type_pt": "Nevoeiro",
    "level": "yellow",
-   "start": "2026-12-13T00:44:00",
+   "start": "2026-12-13T11:35:00",
    "end": "2026-12-15T12:00:00",
    "text": "Persistência superior a 48 horas, com possibilidade de formação de gelo em alguns locais."
   },
@@ -35,7 +55,7 @@
    "type": "fog",
    "type_pt": "Nevoeiro",
    "level": "yellow",
-   "start": "2026-12-13T00:44:00",
+   "start": "2026-12-13T11:35:00",
    "end": "2026-12-15T12:00:00",
    "text": "Persistência superior a 48 horas, com possibilidade de formação de gelo em alguns locais."
   },
@@ -45,7 +65,7 @@
    "type": "fog",
    "type_pt": "Nevoeiro",
    "level": "yellow",
-   "start": "2026-12-13T01:00:00",
+   "start": "2026-12-13T11:35:00",
    "end": "2026-12-14T12:00:00",
    "text": "Persistência superior a 48 horas, em especial na parte leste do distrito, com possibilidade de formação de gelo em alguns locais."
   },
@@ -55,7 +75,7 @@
    "type": "fog",
    "type_pt": "Nevoeiro",
    "level": "yellow",
-   "start": "2026-12-13T01:00:00",
+   "start": "2026-12-13T11:35:00",
    "end": "2026-12-14T12:00:00",
    "text": "Persistência superior a 48 horas, em especial na parte leste do distrito, com possibilidade de formação de gelo em alguns locais."
   }
