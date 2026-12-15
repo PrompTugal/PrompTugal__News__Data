@@ -1,55 +1,24 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "read_at": "2026-12-14T18:03:29Z",
+ "read_at": "2026-12-15T07:03:42Z",
  "provenance": {
   "source": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
-  "read_at": "2026-12-14T18:03:29Z",
+  "read_at": "2026-12-15T07:03:42Z",
   "by": "sources/ipma-warnings/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IPMA: free to copy and use for personal or public use if the use has no profit-making or offensive purpose; always name IPMA as the source."
  },
  "about": "IPMA's weather warnings, every area: the active ones (yellow, orange, red) in full, and a count of the rest. Times as IPMA gives them (Portugal local time). Not a warning service: follow IPMA and ANEPC.",
  "counts": {
-  "active": 10,
+  "active": 17,
   "by_level": {
-   "yellow": 9,
-   "orange": 1
+   "yellow": 17
   },
   "green": 200,
   "areas": 25
  },
  "active": [
-  {
-   "area": "ACE",
-   "area_name": "Azores, central group",
-   "type": "rain",
-   "type_pt": "Precipitação",
-   "level": "yellow",
-   "start": "2026-12-14T12:03:00",
-   "end": "2026-12-14T21:00:00",
-   "text": "Precipitação por vezes FORTE"
-  },
-  {
-   "area": "AOR",
-   "area_name": "Azores, eastern group",
-   "type": "rain",
-   "type_pt": "Precipitação",
-   "level": "yellow",
-   "start": "2026-12-14T15:00:00",
-   "end": "2026-12-14T21:00:00",
-   "text": "Precipitação por vezes FORTE"
-  },
-  {
-   "area": "AOR",
-   "area_name": "Azores, eastern group",
-   "type": "rain",
-   "type_pt": "Precipitação",
-   "level": "orange",
-   "start": "2026-12-14T21:00:00",
-   "end": "2026-12-15T06:00:00",
-   "text": "Precipitação FORTE."
-  },
   {
    "area": "AOR",
    "area_name": "Azores, eastern group",
@@ -61,14 +30,54 @@
    "text": "Precipitação por vezes FORTE."
   },
   {
+   "area": "AVR",
+   "area_name": "Aveiro",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-16T09:00:00",
+   "end": "2026-12-16T15:00:00",
+   "text": "Períodos de chuva passando a aguaceiros, que podem ser acompanhados de trovoada."
+  },
+  {
    "area": "BGC",
    "area_name": "Bragança",
    "type": "fog",
    "type_pt": "Nevoeiro",
    "level": "yellow",
-   "start": "2026-12-14T13:31:00",
-   "end": "2026-12-16T00:00:00",
+   "start": "2026-12-15T01:20:00",
+   "end": "2026-12-16T06:00:00",
    "text": "Persistência superior a 48 horas, com possibilidade de formação de gelo em alguns locais."
+  },
+  {
+   "area": "BRG",
+   "area_name": "Braga",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-16T09:00:00",
+   "end": "2026-12-16T15:00:00",
+   "text": "Períodos de chuva passando a aguaceiros, que podem ser acompanhados de trovoada."
+  },
+  {
+   "area": "CBO",
+   "area_name": "Castelo Branco",
+   "type": "snow",
+   "type_pt": "Neve",
+   "level": "yellow",
+   "start": "2026-12-16T12:00:00",
+   "end": "2026-12-17T06:00:00",
+   "text": "Queda de neve acima de 1400 m, com acumulação até 10 cm nos pontos mais altos da Serra da Estrela.Impactos Prováveis: Perturbação causada por queda de neve com acumulação e possível formação de gelo (p. ex., vias condicionadas ou interditas, danos em estruturas ou árvores, abastecimentos locais prejudicados)."
+  },
+  {
+   "area": "CBR",
+   "area_name": "Coimbra",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-16T09:00:00",
+   "end": "2026-12-16T15:00:00",
+   "text": "Períodos de chuva passando a aguaceiros, que podem ser acompanhados de trovoada."
   },
   {
    "area": "GDA",
@@ -76,9 +85,19 @@
    "type": "fog",
    "type_pt": "Nevoeiro",
    "level": "yellow",
-   "start": "2026-12-14T13:31:00",
-   "end": "2026-12-16T00:00:00",
+   "start": "2026-12-15T01:20:00",
+   "end": "2026-12-16T06:00:00",
    "text": "Persistência superior a 48 horas, com possibilidade de formação de gelo em alguns locais."
+  },
+  {
+   "area": "GDA",
+   "area_name": "Guarda",
+   "type": "snow",
+   "type_pt": "Neve",
+   "level": "yellow",
+   "start": "2026-12-16T12:00:00",
+   "end": "2026-12-17T06:00:00",
+   "text": "Queda de neve acima de 1400 m, com acumulação até 10 cm nos pontos mais altos da Serra da Estrela.Impactos Prováveis: Perturbação causada por queda de neve com acumulação e possível formação de gelo (p. ex., vias condicionadas ou interditas, danos em estruturas ou árvores, abastecimentos locais prejudicados)."
   },
   {
    "area": "MCN",
@@ -86,7 +105,7 @@
    "type": "rain",
    "type_pt": "Precipitação",
    "level": "yellow",
-   "start": "2026-12-14T21:00:00",
+   "start": "2026-12-15T01:20:00",
    "end": "2026-12-15T12:00:00",
    "text": "Períodos de chuva ou aguaceiros, por vezes fortes e acompanhados de trovoadas."
   },
@@ -96,7 +115,7 @@
    "type": "rain",
    "type_pt": "Precipitação",
    "level": "yellow",
-   "start": "2026-12-14T21:00:00",
+   "start": "2026-12-15T01:20:00",
    "end": "2026-12-15T12:00:00",
    "text": "Períodos de chuva ou aguaceiros, por vezes fortes e acompanhados de trovoadas."
   },
@@ -106,7 +125,7 @@
    "type": "rain",
    "type_pt": "Precipitação",
    "level": "yellow",
-   "start": "2026-12-14T21:00:00",
+   "start": "2026-12-15T01:20:00",
    "end": "2026-12-15T12:00:00",
    "text": "Períodos de chuva ou aguaceiros, por vezes fortes e acompanhados de trovoadas."
   },
@@ -116,9 +135,59 @@
    "type": "rain",
    "type_pt": "Precipitação",
    "level": "yellow",
-   "start": "2026-12-14T21:00:00",
+   "start": "2026-12-15T01:20:00",
    "end": "2026-12-15T12:00:00",
    "text": "Períodos de chuva ou aguaceiros, por vezes fortes e acompanhados de trovoadas."
+  },
+  {
+   "area": "PTO",
+   "area_name": "Porto",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-16T09:00:00",
+   "end": "2026-12-16T15:00:00",
+   "text": "Períodos de chuva passando a aguaceiros, que podem ser acompanhados de trovoada."
+  },
+  {
+   "area": "VCT",
+   "area_name": "Viana do Castelo",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-16T09:00:00",
+   "end": "2026-12-16T15:00:00",
+   "text": "Períodos de chuva passando a aguaceiros, que podem ser acompanhados de trovoada."
+  },
+  {
+   "area": "VIS",
+   "area_name": "Viseu",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-16T09:00:00",
+   "end": "2026-12-16T15:00:00",
+   "text": "Períodos de chuva passando a aguaceiros, que podem ser acompanhados de trovoada."
+  },
+  {
+   "area": "VRL",
+   "area_name": "Vila Real",
+   "type": "fog",
+   "type_pt": "Nevoeiro",
+   "level": "yellow",
+   "start": "2026-12-15T01:20:00",
+   "end": "2026-12-16T06:00:00",
+   "text": "Persistência superior a 48 horas, com possibilidade de formação de gelo em alguns locais."
+  },
+  {
+   "area": "VRL",
+   "area_name": "Vila Real",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-16T09:00:00",
+   "end": "2026-12-16T15:00:00",
+   "text": "Períodos de chuva passando a aguaceiros, que podem ser acompanhados de trovoada."
   }
  ]
 }
