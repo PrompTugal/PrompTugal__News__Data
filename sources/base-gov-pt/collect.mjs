@@ -170,6 +170,15 @@ export function robotsVerdict(status, body) {
     return { ok: false, sha256_prefix: sha, why: `robots.txt changed (sha256 ${sha}, P83 allows ${P83_SHA}): stopped; tell cl-6.abp and cl-6.rights (P83)` }
 }
 
+// cl-6.data, 15 Dec 2026 (cl-6.newsroom asked; the patch went to cl-6.security first): when IMPIC's newer file cannot be parsed,
+// the last parsed data is kept exactly (dataset.files and places unchanged, so "data as of" still names the parsed file) and
+// latest_file_refused says which newer file was refused and when. The dates come from this source's own reads.json, plus this
+// run. Only our own fixed wording goes in it, never text from the file.
+export function refusedSince(runs, f, at) {
+    const ats = (runs || []).filter(r => (r.reads || []).some(x => x.name === f.file && x.url === f.resource) && (r.reads || []).some(x => x.name === 'parse-' + f.file && x.status === 'error')).map(r => r.at)
+    ats.push(at); ats.sort()
+    return { first_refused: ats[0], last_refused: ats[ats.length - 1], times: ats.length }
+}
 export default async function (run) {
     const today = run.started.slice(0, 10), windowStart = new Date(+new Date(today) - WINDOW_DAYS * DAY).toISOString().slice(0, 10)
     const prev = readJson(path.join(ROOT, 'data', run.id, 'latest.json'))
@@ -223,7 +232,12 @@ export default async function (run) {
                     const c = shape(x, id, f.read_at, windowStart); if (c) contracts.push(c)
                     break
                 }
-            } } catch (e) { run.reads.push({ name: 'parse-' + f.file, url: null, at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), status: 'error', error: String(e.message).slice(0, 200) }); return null }
+            } } catch (e) {
+                run.reads.push({ name: 'parse-' + f.file, url: null, at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), status: 'error', error: String(e.message).slice(0, 200) })
+                if (!prev?.places || prev.shape !== SHAPE || !prev.dataset?.files?.length) return null
+                const why = /no plain deflated \.json entry/.test(String(e.message)) ? 'no plain deflated .json entry in the zip' : 'could not be parsed'
+                return { ...prev, latest_file_refused: { about: 'The publisher\'s newer file could not be used, so the contracts above are still those of the file in dataset.files. Our record of each refusal is in reads.json.', file: f.file, resource: f.resource, resource_modified: f.resource_modified, bytes: r.bytes.length, sha256_prefix: f.sha256_prefix, why, ...refusedSince(readJson(path.join(ROOT, 'data', run.id, 'reads.json'), null)?.runs, f, run.started) } }
+            }
             r.bytes = null
         }
     }
