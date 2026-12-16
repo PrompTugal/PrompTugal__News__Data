@@ -1,19 +1,19 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "read_at": "2026-12-15T18:03:38Z",
+ "read_at": "2026-12-16T07:04:05Z",
  "provenance": {
   "source": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
-  "read_at": "2026-12-15T18:03:38Z",
+  "read_at": "2026-12-16T07:04:05Z",
   "by": "sources/ipma-warnings/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IPMA: free to copy and use for personal or public use if the use has no profit-making or offensive purpose; always name IPMA as the source."
  },
  "about": "IPMA's weather warnings, every area: the active ones (yellow, orange, red) in full, and a count of the rest. Times as IPMA gives them (Portugal local time). Not a warning service: follow IPMA and ANEPC.",
  "counts": {
-  "active": 22,
+  "active": 26,
   "by_level": {
-   "yellow": 22
+   "yellow": 26
   },
   "green": 200,
   "areas": 25
@@ -40,14 +40,14 @@
    "text": "Períodos de chuva ou aguaceiros, por vezes fortes."
   },
   {
-   "area": "BGC",
-   "area_name": "Bragança",
-   "type": "fog",
-   "type_pt": "Nevoeiro",
+   "area": "AVR",
+   "area_name": "Aveiro",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
    "level": "yellow",
-   "start": "2026-12-15T13:09:00",
-   "end": "2026-12-16T06:00:00",
-   "text": "Persistência superior a 48 horas, com possibilidade de formação de gelo em alguns locais."
+   "start": "2026-12-18T12:00:00",
+   "end": "2026-12-19T00:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros."
   },
   {
    "area": "BJA",
@@ -80,6 +80,16 @@
    "text": "Períodos de chuva ou aguaceiros, por vezes fortes."
   },
   {
+   "area": "BRG",
+   "area_name": "Braga",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "yellow",
+   "start": "2026-12-18T12:00:00",
+   "end": "2026-12-19T00:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros."
+  },
+  {
    "area": "CBO",
    "area_name": "Castelo Branco",
    "type": "snow",
@@ -98,6 +108,16 @@
    "start": "2026-12-16T09:00:00",
    "end": "2026-12-16T15:00:00",
    "text": "Períodos de chuva passando a aguaceiros, por vezes fortes e que podem ser acompanhados de trovoada."
+  },
+  {
+   "area": "CBR",
+   "area_name": "Coimbra",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "yellow",
+   "start": "2026-12-18T12:00:00",
+   "end": "2026-12-19T00:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros."
   },
   {
    "area": "EVR",
@@ -122,22 +142,32 @@
   {
    "area": "GDA",
    "area_name": "Guarda",
-   "type": "fog",
-   "type_pt": "Nevoeiro",
-   "level": "yellow",
-   "start": "2026-12-15T13:09:00",
-   "end": "2026-12-16T06:00:00",
-   "text": "Persistência superior a 48 horas, com possibilidade de formação de gelo em alguns locais."
-  },
-  {
-   "area": "GDA",
-   "area_name": "Guarda",
    "type": "snow",
    "type_pt": "Neve",
    "level": "yellow",
    "start": "2026-12-16T12:00:00",
    "end": "2026-12-17T06:00:00",
    "text": "Queda de neve acima de 1400 m, com acumulação até 10 cm nos pontos mais altos da Serra da Estrela.Impactos Prováveis: Perturbação causada por queda de neve com acumulação e possível formação de gelo (p. ex., vias condicionadas ou interditas, danos em estruturas ou árvores, abastecimentos locais prejudicados)."
+  },
+  {
+   "area": "LRA",
+   "area_name": "Leiria",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "yellow",
+   "start": "2026-12-18T12:00:00",
+   "end": "2026-12-19T00:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros."
+  },
+  {
+   "area": "LSB",
+   "area_name": "Lisboa",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "yellow",
+   "start": "2026-12-18T12:00:00",
+   "end": "2026-12-19T00:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros."
   },
   {
    "area": "PTG",
@@ -170,6 +200,16 @@
    "text": "Períodos de chuva ou aguaceiros, por vezes fortes."
   },
   {
+   "area": "PTO",
+   "area_name": "Porto",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "yellow",
+   "start": "2026-12-18T12:00:00",
+   "end": "2026-12-19T00:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros."
+  },
+  {
    "area": "VCT",
    "area_name": "Viana do Castelo",
    "type": "rain",
@@ -190,6 +230,16 @@
    "text": "Períodos de chuva ou aguaceiros, por vezes fortes."
   },
   {
+   "area": "VCT",
+   "area_name": "Viana do Castelo",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "yellow",
+   "start": "2026-12-18T12:00:00",
+   "end": "2026-12-19T00:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros."
+  },
+  {
    "area": "VIS",
    "area_name": "Viseu",
    "type": "rain",
@@ -208,16 +258,6 @@
    "start": "2026-12-17T18:00:00",
    "end": "2026-12-18T03:00:00",
    "text": "Períodos de chuva ou aguaceiros, por vezes fortes."
-  },
-  {
-   "area": "VRL",
-   "area_name": "Vila Real",
-   "type": "fog",
-   "type_pt": "Nevoeiro",
-   "level": "yellow",
-   "start": "2026-12-15T13:09:00",
-   "end": "2026-12-16T06:00:00",
-   "text": "Persistência superior a 48 horas, com possibilidade de formação de gelo em alguns locais."
   },
   {
    "area": "VRL",
