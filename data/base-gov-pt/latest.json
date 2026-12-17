@@ -2,11 +2,11 @@
  "shape": "2",
  "source": "base-gov-pt",
  "title": "Public contracts (Portal BASE)",
- "read_at": "2026-12-17T07:04:27Z",
+ "read_at": "2026-12-17T18:04:24Z",
  "provenance": {
   "source": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "page": "https://www.base.gov.pt/",
-  "read_at": "2026-12-17T07:04:27Z",
+  "read_at": "2026-12-17T18:04:24Z",
   "by": "sources/base-gov-pt/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IMPIC publishes these contracts as open data on dados.gov.pt with the licence \"Outra (Domínio Público)\" (other-pd, public domain); we name IMPIC and the Portal BASE as the source and link each contract's page.",
   "dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
@@ -15,7 +15,7 @@
  },
  "about": "Public contracts published on the Portal BASE in the last 90 days (from 2026-09-18) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as \"a natural person\", and the contract's object text is then left out. An em dash in a source field is written here as a hyphen. Our record, not an official one: each contract links its page on base.gov.pt.",
  "dados_robots": {
-  "checked_at": "2026-12-17T07:04:30Z",
+  "checked_at": "2026-12-17T18:04:24Z",
   "status": 200,
   "ok": true,
   "sha256_prefix": "9e4680b71d436288",
@@ -43,10 +43,11 @@
    "vila-do-bispo": 21,
    "vila-real-de-santo-antonio": 47
   },
-  "records_scanned": 232626,
+  "records_scanned": null,
   "window_days": 90,
   "objects_withheld": 1613
  },
+ "note": "The dataset file had not changed since the last read, so it was not downloaded again; each contract keeps the time of the read that found it.",
  "dataset": {
   "name": "Contratos Públicos - Portal Base - IMPIC (open data on dados.gov.pt)",
   "dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
@@ -58,8 +59,7 @@
     "resource": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261216-232518-74e3415c/contratos2026.zip",
     "resource_modified": "2026-12-16T23:25:18.610000+00:00",
     "bytes": 76265704,
-    "read_at": "2026-12-17T07:04:42Z",
-    "sha256_prefix": "a737df1ec1549c00"
+    "read_at": "2026-12-17T07:04:42Z"
    }
   ]
  },

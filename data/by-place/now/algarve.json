@@ -1,6 +1,6 @@
 {
  "place": "algarve",
- "read_at": "2026-12-17T07:06:47Z",
+ "read_at": "2026-12-17T18:05:55Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "about": "Now in the Algarve: IPMA's warnings for the Faro district, Faro airport, and each place's nearest station. Not a warning service.",
  "warnings": {
@@ -11,8 +11,16 @@
     "type_pt": "Agitação Marítima",
     "level": "yellow",
     "start": "2026-12-18T18:00:00",
-    "end": "2026-12-20T02:00:00",
-    "text": "Na costa oeste: ondas de noroeste com 4 a 5 metros."
+    "end": "2026-12-19T18:00:00",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
+   },
+   {
+    "type": "rough sea",
+    "type_pt": "Agitação Marítima",
+    "level": "red",
+    "start": "2026-12-19T18:00:00",
+    "end": "2026-12-20T07:00:00",
+    "text": "Na costa Ocidental: Ondas de noroeste com 6 a 7 metros e período de pico entre 11 e 12 segundos, que poderão atingir até 18 metros de altura máxima."
    }
   ],
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
@@ -50,118 +58,118 @@
   {
    "place": "faro",
    "station": "Faro (Aeródromo)",
-   "temp_c": 10.4
+   "temp_c": 14.8
   },
   {
    "place": "loule",
    "station": "Loulé (CML)",
-   "temp_c": 6.3
+   "temp_c": 13.7
   },
   {
    "place": "quarteira",
    "station": "Loulé (CML)",
-   "temp_c": 6.3
+   "temp_c": 13.7
   },
   {
    "place": "silves",
    "station": "Portimão (Praia da Rocha)",
-   "temp_c": 11.7
+   "temp_c": 14.3
   },
   {
    "place": "tavira",
    "station": "Tavira",
-   "temp_c": 8.8
+   "temp_c": null
   },
   {
    "place": "vila-real-de-santo-antonio",
    "station": "Vila Real de S. António",
-   "temp_c": null
+   "temp_c": 15.2
   },
   {
    "place": "portimao",
    "station": "Portimão (Praia da Rocha)",
-   "temp_c": 11.7
+   "temp_c": 14.3
   },
   {
    "place": "lagos",
    "station": "Portimão (Aeródromo)",
-   "temp_c": null
+   "temp_c": 13.9
   },
   {
    "place": "olhao",
    "station": "Olhão, EPPO",
-   "temp_c": 10.1
+   "temp_c": 14.8
   },
   {
    "place": "albufeira",
    "station": "Albufeira",
-   "temp_c": 10.8
+   "temp_c": 13
   },
   {
    "place": "lagoa",
    "station": "Portimão (Praia da Rocha)",
-   "temp_c": 11.7
+   "temp_c": 14.3
   },
   {
    "place": "monchique",
    "station": "Fóia",
-   "temp_c": 6.1
+   "temp_c": 7.1
   },
   {
    "place": "aljezur",
    "station": "Aljezur",
-   "temp_c": 11
+   "temp_c": 13.8
   },
   {
    "place": "vila-do-bispo",
    "station": "Sagres",
-   "temp_c": 13.6
+   "temp_c": 13.7
   },
   {
    "place": "castro-marim",
    "station": "Castro Marim (RN Sapal)",
-   "temp_c": 10.1
+   "temp_c": 15.2
   },
   {
    "place": "alcoutim",
    "station": "Alcoutim, Mart.Longo",
-   "temp_c": 8.4
+   "temp_c": 12.5
   },
   {
    "place": "sao-bras-de-alportel",
    "station": "Olhão, EPPO",
-   "temp_c": 10.1
+   "temp_c": 14.8
   }
  ],
  "reads": {
   "observations": {
    "url": "https://data.promptugal.news/api/v1/ipma-observations/latest.json",
-   "at": "2026-12-17T07:03:58Z",
+   "at": "2026-12-17T18:03:34Z",
    "status": 200
   },
   "warnings": {
    "url": "https://data.promptugal.news/api/v1/ipma-warnings/latest.json",
-   "at": "2026-12-17T07:03:52Z",
+   "at": "2026-12-17T18:03:34Z",
    "status": 200
   },
   "forecasts": {
    "url": "https://data.promptugal.news/api/v1/ipma-city-forecasts/latest.json",
-   "at": "2026-12-17T07:05:21Z",
+   "at": "2026-12-17T18:04:27Z",
    "status": 200
   },
   "fire-risk": {
    "url": "https://data.promptugal.news/api/v1/ipma-fire-risk/latest.json",
-   "at": "2026-12-17T07:04:10Z",
+   "at": "2026-12-17T18:03:51Z",
    "status": 200
   },
   "uv": {
    "url": "https://data.promptugal.news/api/v1/ipma-uv/latest.json",
-   "at": "2026-12-17T07:03:53Z",
+   "at": "2026-12-17T18:03:39Z",
    "status": 200
   },
   "sea": {
    "url": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
-   "at": "2026-12-17T07:04:18Z",
+   "at": "2026-12-17T18:03:59Z",
    "status": 200
   },
   "adsb": {

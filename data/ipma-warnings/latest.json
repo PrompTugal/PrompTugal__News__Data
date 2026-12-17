@@ -1,20 +1,21 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "read_at": "2026-12-17T07:03:52Z",
+ "read_at": "2026-12-17T18:03:34Z",
  "provenance": {
   "source": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
-  "read_at": "2026-12-17T07:03:52Z",
+  "read_at": "2026-12-17T18:03:34Z",
   "by": "sources/ipma-warnings/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IPMA: free to copy and use for personal or public use if the use has no profit-making or offensive purpose; always name IPMA as the source."
  },
  "about": "IPMA's weather warnings, every area: the active ones (yellow, orange, red) in full, and a count of the rest. Times as IPMA gives them (Portugal local time). Not a warning service: follow IPMA and ANEPC.",
  "counts": {
-  "active": 23,
+  "active": 37,
   "by_level": {
-   "yellow": 16,
-   "orange": 7
+   "yellow": 18,
+   "orange": 9,
+   "red": 10
   },
   "green": 200,
   "areas": 25
@@ -38,7 +39,7 @@
    "level": "yellow",
    "start": "2026-12-18T06:00:00",
    "end": "2026-12-19T09:00:00",
-   "text": "Ondas de noroeste com 4 a 5 metros."
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
   },
   {
    "area": "AVR",
@@ -47,8 +48,18 @@
    "type_pt": "Agitação Marítima",
    "level": "orange",
    "start": "2026-12-19T09:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Ondas de noroeste com 5 a 7 metros, que poderão atingir uma altura máxima de 11 metros."
+   "end": "2026-12-19T12:00:00",
+   "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
+  },
+  {
+   "area": "AVR",
+   "area_name": "Aveiro",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T12:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima."
   },
   {
    "area": "BJA",
@@ -57,8 +68,18 @@
    "type_pt": "Agitação Marítima",
    "level": "yellow",
    "start": "2026-12-18T18:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Ondas de noroeste com 4 a 5 metros."
+   "end": "2026-12-19T18:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
+  },
+  {
+   "area": "BJA",
+   "area_name": "Beja",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T18:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 7 a 8 metros e período de pico entre 15 e 16 segundos, que poderão atingir até 18 metros de altura máxima."
   },
   {
    "area": "BRG",
@@ -78,7 +99,7 @@
    "level": "yellow",
    "start": "2026-12-18T06:00:00",
    "end": "2026-12-19T09:00:00",
-   "text": "Ondas de noroeste com 4 a 5 metros."
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
   },
   {
    "area": "BRG",
@@ -87,8 +108,18 @@
    "type_pt": "Agitação Marítima",
    "level": "orange",
    "start": "2026-12-19T09:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Ondas de noroeste com 5 a 7 metros, que poderão atingir uma altura máxima de 11 metros."
+   "end": "2026-12-19T12:00:00",
+   "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
+  },
+  {
+   "area": "BRG",
+   "area_name": "Braga",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T12:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima."
   },
   {
    "area": "CBR",
@@ -98,7 +129,7 @@
    "level": "yellow",
    "start": "2026-12-18T12:00:00",
    "end": "2026-12-19T12:00:00",
-   "text": "Ondas de noroeste com 4 a 5 metros."
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
   },
   {
    "area": "CBR",
@@ -107,8 +138,18 @@
    "type_pt": "Agitação Marítima",
    "level": "orange",
    "start": "2026-12-19T12:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Ondas de noroeste com 5 a 7 metros, que poderão atingir uma altura máxima de 11 metros."
+   "end": "2026-12-19T15:00:00",
+   "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
+  },
+  {
+   "area": "CBR",
+   "area_name": "Coimbra",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T15:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima."
   },
   {
    "area": "FAR",
@@ -117,8 +158,18 @@
    "type_pt": "Agitação Marítima",
    "level": "yellow",
    "start": "2026-12-18T18:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Na costa oeste: ondas de noroeste com 4 a 5 metros."
+   "end": "2026-12-19T18:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
+  },
+  {
+   "area": "FAR",
+   "area_name": "Faro",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T18:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Na costa Ocidental: Ondas de noroeste com 6 a 7 metros e período de pico entre 11 e 12 segundos, que poderão atingir até 18 metros de altura máxima."
   },
   {
    "area": "LRA",
@@ -128,7 +179,7 @@
    "level": "yellow",
    "start": "2026-12-18T12:00:00",
    "end": "2026-12-19T12:00:00",
-   "text": "Ondas de noroeste com 4 a 5 metros."
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
   },
   {
    "area": "LRA",
@@ -137,8 +188,18 @@
    "type_pt": "Agitação Marítima",
    "level": "orange",
    "start": "2026-12-19T12:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Ondas de noroeste com 5 a 7 metros, que poderão atingir uma altura máxima de 11 metros."
+   "end": "2026-12-19T15:00:00",
+   "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
+  },
+  {
+   "area": "LRA",
+   "area_name": "Leiria",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T15:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima."
   },
   {
    "area": "LSB",
@@ -148,7 +209,7 @@
    "level": "yellow",
    "start": "2026-12-18T12:00:00",
    "end": "2026-12-19T12:00:00",
-   "text": "Ondas de noroeste com 4 a 5 metros."
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
   },
   {
    "area": "LSB",
@@ -157,8 +218,58 @@
    "type_pt": "Agitação Marítima",
    "level": "orange",
    "start": "2026-12-19T12:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Ondas de noroeste com 5 a 7 metros, que poderão atingir uma altura máxima de 11 metros."
+   "end": "2026-12-19T15:00:00",
+   "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
+  },
+  {
+   "area": "LSB",
+   "area_name": "Lisboa",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T15:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima."
+  },
+  {
+   "area": "MCN",
+   "area_name": "Madeira, north coast",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "yellow",
+   "start": "2026-12-19T21:00:00",
+   "end": "2026-12-20T00:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico até 18 segundos."
+  },
+  {
+   "area": "MCN",
+   "area_name": "Madeira, north coast",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "orange",
+   "start": "2026-12-20T00:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 5 a 6 metros e período de pico até 18 segundos, que poderão atingir 10 metros de altura máxima."
+  },
+  {
+   "area": "MPS",
+   "area_name": "Porto Santo",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "yellow",
+   "start": "2026-12-19T21:00:00",
+   "end": "2026-12-20T00:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico até 18 segundos."
+  },
+  {
+   "area": "MPS",
+   "area_name": "Porto Santo",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "orange",
+   "start": "2026-12-20T00:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 5 a 6 metros e período de pico até 18 segundos, que poderão atingir 10 metros de altura máxima."
   },
   {
    "area": "PTO",
@@ -178,7 +289,7 @@
    "level": "yellow",
    "start": "2026-12-18T06:00:00",
    "end": "2026-12-19T09:00:00",
-   "text": "Ondas de noroeste com 4 a 5 metros."
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
   },
   {
    "area": "PTO",
@@ -187,8 +298,18 @@
    "type_pt": "Agitação Marítima",
    "level": "orange",
    "start": "2026-12-19T09:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Ondas de noroeste com 5 a 7 metros, que poderão atingir uma altura máxima de 11 metros."
+   "end": "2026-12-19T12:00:00",
+   "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
+  },
+  {
+   "area": "PTO",
+   "area_name": "Porto",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T12:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima."
   },
   {
    "area": "STB",
@@ -197,8 +318,18 @@
    "type_pt": "Agitação Marítima",
    "level": "yellow",
    "start": "2026-12-18T18:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Ondas de noroeste com 4 a 5 metros."
+   "end": "2026-12-19T18:00:00",
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
+  },
+  {
+   "area": "STB",
+   "area_name": "Setúbal",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T18:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 7 a 8 metros e período de pico entre 15 e 16 segundos, que poderão atingir até 18 metros de altura máxima."
   },
   {
    "area": "VCT",
@@ -218,7 +349,7 @@
    "level": "yellow",
    "start": "2026-12-18T06:00:00",
    "end": "2026-12-19T09:00:00",
-   "text": "Ondas de noroeste com 4 a 5 metros."
+   "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
   },
   {
    "area": "VCT",
@@ -227,8 +358,18 @@
    "type_pt": "Agitação Marítima",
    "level": "orange",
    "start": "2026-12-19T09:00:00",
-   "end": "2026-12-20T02:00:00",
-   "text": "Ondas de noroeste com 5 a 7 metros, que poderão atingir uma altura máxima de 11 metros."
+   "end": "2026-12-19T12:00:00",
+   "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
+  },
+  {
+   "area": "VCT",
+   "area_name": "Viana do Castelo",
+   "type": "rough sea",
+   "type_pt": "Agitação Marítima",
+   "level": "red",
+   "start": "2026-12-19T12:00:00",
+   "end": "2026-12-20T07:00:00",
+   "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima."
   },
   {
    "area": "VIS",
