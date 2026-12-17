@@ -62,7 +62,9 @@ export const isPerson = nif => !/^\d{9}$/.test(nif) || /^(1|2|3|45|8)/.test(nif)
 // Free text can name a person or carry contact details: an e-mail address or a nine-digit number that is not a company's is a reason to drop the object.
 const PERSONAL_TEXT = /[\w.+-]+@[\w-]+\.[\w.-]+|(?<!\d)(?:[123]|45|8)\d{7,8}(?!\d)/
 // Text from a page we do not control: no control characters, no markup brackets, one line, cut to a length.
-const clean = (s, n) => String(s ?? '').replace(/[\u0000-\u001f\u007f-\u009f]/g, ' ').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, n)
+// cl-6.data, 17 Dec 2026: an em dash in a source field (a company name on 17 Dec) is written as a spaced hyphen; the team's wording check
+// allows no em dash in what we publish, and the about text says so.
+const clean = (s, n) => String(s ?? '').replace(/[\u0000-\u001f\u007f-\u009f]/g, ' ').replace(/[<>]/g, '').replace(/\u2014/g, ' - ').replace(/\s+/g, ' ').trim().slice(0, n)
 const date = s => (/^\d{4}-\d{2}-\d{2}$/.test(String(s || '')) ? s : null)
 
 /** Streams the top-level JSON array of `buf` (a zip with one deflated .json) one object at a time, without holding the whole text. */
@@ -246,7 +248,7 @@ export default async function (run) {
     const sources = { name: 'Contratos Públicos - Portal Base - IMPIC (open data on dados.gov.pt)', dataset: PAGE, licence, files: files.map(({ year, file, resource, resource_modified, bytes, read_at, sha256_prefix }) => ({ year, file, resource, resource_modified, bytes, read_at, ...(sha256_prefix ? { sha256_prefix } : {}) })) }
     return { shape: SHAPE, source: run.id, title: run.card.title, read_at: run.started,
         provenance: run.prov({ source: PAGE, dataset: PAGE, terms_page: PAGE, how: `IMPIC's yearly file on dados.gov.pt (${files.map(f => f.file).join(', ')}), stream-parsed in memory, the approach of PrompTugal__News__Civic tools/extract-base.mjs` }),
-        about: `Public contracts published on the Portal BASE in the last ${WINDOW_DAYS} days (from ${windowStart}) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as "a natural person", and the contract's object text is then left out. Our record, not an official one: each contract links its page on base.gov.pt.`,
+        about: `Public contracts published on the Portal BASE in the last ${WINDOW_DAYS} days (from ${windowStart}) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as "a natural person", and the contract's object text is then left out. An em dash in a source field is written here as a hyphen. Our record, not an official one: each contract links its page on base.gov.pt.`,
         dados_robots: robots,
         counts: { contracts: Object.values(byPlace).reduce((n, p) => n + p.length, 0), places: Object.keys(byPlace).length, by_place: Object.fromEntries(Object.keys(COUNCILS).map(p => [p, (byPlace[p] || []).length])), records_scanned: unchanged ? null : seen, window_days: WINDOW_DAYS, objects_withheld: contracts.filter(c => c.object_withheld).length },
         ...(unchanged ? { note: 'The dataset file had not changed since the last read, so it was not downloaded again; each contract keeps the time of the read that found it.' } : {}),
