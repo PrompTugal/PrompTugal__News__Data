@@ -1,6 +1,6 @@
 {
  "place": "lisboa",
- "read_at": "2026-12-18T07:05:50Z",
+ "read_at": "2026-12-18T18:05:54Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "coords": {
   "lat": 38.72635,
@@ -21,16 +21,7 @@
  "station": {
   "name": "Lisboa (Geofísico)",
   "id": 1200535,
-  "reading": {
-   "at": "2026-12-18T06:00:00Z",
-   "temp_c": 15.3,
-   "humidity_pct": 100,
-   "wind_kmh": null,
-   "wind_dir_id": 0,
-   "rain_mm": 0.4,
-   "pressure_hpa": 1011.7,
-   "radiation_kj_m2": 0
-  },
+  "reading": null,
   "page": "https://www.ipma.pt/en/otempo/obs.superficie/",
   "source": "https://api.ipma.pt/open-data/observation/meteorology/stations/observations.json"
  },
@@ -41,38 +32,38 @@
   "days": [
    {
     "date": "2026-12-18",
-    "t_min_c": 13.6,
+    "t_min_c": 13.5,
     "t_max_c": 17.1,
     "rain_prob_pct": 100,
-    "weather_type": 6
+    "weather_type": 9
    },
    {
     "date": "2026-12-19",
-    "t_min_c": 9.8,
-    "t_max_c": 17.4,
+    "t_min_c": 10.3,
+    "t_max_c": 16.6,
     "rain_prob_pct": 100,
     "weather_type": 7
    },
    {
     "date": "2026-12-20",
-    "t_min_c": 10.2,
-    "t_max_c": 15.2,
-    "rain_prob_pct": 92,
-    "weather_type": 6
+    "t_min_c": 10.8,
+    "t_max_c": 14.7,
+    "rain_prob_pct": 90,
+    "weather_type": 7
    },
    {
     "date": "2026-12-21",
-    "t_min_c": 10.7,
-    "t_max_c": 15.1,
-    "rain_prob_pct": 45,
+    "t_min_c": 10.2,
+    "t_max_c": 14.6,
+    "rain_prob_pct": 55,
     "weather_type": 7
    },
    {
     "date": "2026-12-22",
-    "t_min_c": 11.6,
-    "t_max_c": 16.7,
-    "rain_prob_pct": 71,
-    "weather_type": 7
+    "t_min_c": 11.3,
+    "t_max_c": 16.4,
+    "rain_prob_pct": 60,
+    "weather_type": 4
    }
   ],
   "source": "https://api.ipma.pt/open-data/forecast/meteorology/cities/daily/1110600.json"
@@ -84,9 +75,9 @@
     "type": "rough sea",
     "type_pt": "Agitação Marítima",
     "level": "yellow",
-    "start": "2026-12-18T12:00:00",
+    "start": "2026-12-18T12:30:00",
     "end": "2026-12-19T12:00:00",
-    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
    },
    {
     "type": "rough sea",
@@ -94,23 +85,39 @@
     "level": "orange",
     "start": "2026-12-19T12:00:00",
     "end": "2026-12-19T15:00:00",
-    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima."
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
    },
    {
     "type": "wind",
     "type_pt": "Vento",
     "level": "yellow",
     "start": "2026-12-19T12:00:00",
-    "end": "2026-12-19T21:00:00",
-    "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h no litoral."
+    "end": "2026-12-20T06:00:00",
+    "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e nas serras"
    },
    {
     "type": "rough sea",
     "type_pt": "Agitação Marítima",
     "level": "red",
     "start": "2026-12-19T15:00:00",
-    "end": "2026-12-20T18:00:00",
-    "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima."
+    "end": "2026-12-20T15:00:00",
+    "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
+   },
+   {
+    "type": "rough sea",
+    "type_pt": "Agitação Marítima",
+    "level": "orange",
+    "start": "2026-12-20T15:00:00",
+    "end": "2026-12-21T00:00:00",
+    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
+   },
+   {
+    "type": "rough sea",
+    "type_pt": "Agitação Marítima",
+    "level": "yellow",
+    "start": "2026-12-21T00:00:00",
+    "end": "2026-12-21T06:00:00",
+    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
    }
   ],
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
@@ -137,7 +144,7 @@
  },
  "uv": {
   "place": "Lisboa",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "index": 1.3,
   "page": "https://www.ipma.pt/en/otempo/prev.uv/",
   "source": "https://api.ipma.pt/open-data/forecast/meteorology/uv/uv.json"
@@ -155,32 +162,32 @@
  "reads": {
   "observations": {
    "url": "https://data.promptugal.news/api/v1/ipma-observations/latest.json",
-   "at": "2026-12-18T07:03:34Z",
+   "at": "2026-12-18T18:03:38Z",
    "status": 200
   },
   "warnings": {
    "url": "https://data.promptugal.news/api/v1/ipma-warnings/latest.json",
-   "at": "2026-12-18T07:03:29Z",
+   "at": "2026-12-18T18:03:33Z",
    "status": 200
   },
   "forecasts": {
    "url": "https://data.promptugal.news/api/v1/ipma-city-forecasts/latest.json",
-   "at": "2026-12-18T07:04:25Z",
+   "at": "2026-12-18T18:04:28Z",
    "status": 200
   },
   "fire-risk": {
    "url": "https://data.promptugal.news/api/v1/ipma-fire-risk/latest.json",
-   "at": "2026-12-18T07:03:51Z",
+   "at": "2026-12-18T18:03:56Z",
    "status": 200
   },
   "uv": {
    "url": "https://data.promptugal.news/api/v1/ipma-uv/latest.json",
-   "at": "2026-12-18T07:03:39Z",
+   "at": "2026-12-18T18:03:44Z",
    "status": 200
   },
   "sea": {
    "url": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
-   "at": "2026-12-18T07:03:59Z",
+   "at": "2026-12-18T18:04:03Z",
    "status": 200
   },
   "adsb": {

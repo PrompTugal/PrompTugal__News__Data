@@ -1,6 +1,6 @@
 {
  "place": "aljezur",
- "read_at": "2026-12-18T07:05:50Z",
+ "read_at": "2026-12-18T18:05:54Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "coords": {
   "lat": 37.31778,
@@ -22,16 +22,7 @@
   "name": "Aljezur",
   "id": 1210789,
   "km": 0,
-  "reading": {
-   "at": "2026-12-18T06:00:00Z",
-   "temp_c": 15.2,
-   "humidity_pct": 99,
-   "wind_kmh": 4.7,
-   "wind_dir_id": 6,
-   "rain_mm": 0,
-   "pressure_hpa": null,
-   "radiation_kj_m2": 12.1
-  },
+  "reading": null,
   "page": "https://www.ipma.pt/en/otempo/obs.superficie/",
   "source": "https://api.ipma.pt/open-data/observation/meteorology/stations/observations.json"
  },
@@ -43,37 +34,37 @@
   "days": [
    {
     "date": "2026-12-18",
-    "t_min_c": 11.8,
-    "t_max_c": 18.5,
+    "t_min_c": 12,
+    "t_max_c": 18.2,
     "rain_prob_pct": 100,
-    "weather_type": 7
+    "weather_type": 6
    },
    {
     "date": "2026-12-19",
-    "t_min_c": 10.8,
-    "t_max_c": 19.7,
+    "t_min_c": 10.6,
+    "t_max_c": 19.5,
     "rain_prob_pct": 100,
     "weather_type": 7
    },
    {
     "date": "2026-12-20",
-    "t_min_c": 9.3,
-    "t_max_c": 17.1,
-    "rain_prob_pct": 75,
+    "t_min_c": 8.9,
+    "t_max_c": 17,
+    "rain_prob_pct": 63,
     "weather_type": 7
    },
    {
     "date": "2026-12-21",
-    "t_min_c": 8.3,
-    "t_max_c": 16.6,
+    "t_min_c": 7.7,
+    "t_max_c": 16.2,
     "rain_prob_pct": 14,
     "weather_type": 3
    },
    {
     "date": "2026-12-22",
-    "t_min_c": 10,
-    "t_max_c": 18.6,
-    "rain_prob_pct": 18,
+    "t_min_c": 8.7,
+    "t_max_c": 18.4,
+    "rain_prob_pct": 12,
     "weather_type": 3
    }
   ],
@@ -88,15 +79,39 @@
     "level": "yellow",
     "start": "2026-12-18T18:00:00",
     "end": "2026-12-19T18:00:00",
-    "text": "Na costa Ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
+    "text": "Na costa Ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
+   },
+   {
+    "type": "rough sea",
+    "type_pt": "Agitação Marítima",
+    "level": "orange",
+    "start": "2026-12-19T18:00:00",
+    "end": "2026-12-19T21:00:00",
+    "text": "Na costa ocidental: Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
    },
    {
     "type": "rough sea",
     "type_pt": "Agitação Marítima",
     "level": "red",
-    "start": "2026-12-19T18:00:00",
-    "end": "2026-12-20T07:00:00",
-    "text": "Na costa Ocidental: Ondas de noroeste com 6 a 8 metros e período de pico de 16 segundos, que poderão atingir até 18 metros de altura máxima."
+    "start": "2026-12-19T21:00:00",
+    "end": "2026-12-20T15:00:00",
+    "text": "Na costa Ocidental: Ondas de noroeste com 6 a 8 metros e período de pico de 16 segundos, que poderão atingir até 18 metros de altura máxima. Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
+   },
+   {
+    "type": "rough sea",
+    "type_pt": "Agitação Marítima",
+    "level": "orange",
+    "start": "2026-12-20T15:00:00",
+    "end": "2026-12-21T00:00:00",
+    "text": "Na costa ocidental: Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
+   },
+   {
+    "type": "rough sea",
+    "type_pt": "Agitação Marítima",
+    "level": "yellow",
+    "start": "2026-12-21T00:00:00",
+    "end": "2026-12-21T06:00:00",
+    "text": "Na costa ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
    }
   ],
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
@@ -123,8 +138,8 @@
  },
  "uv": {
   "place": "Sagres",
-  "date": "2026-12-21",
-  "index": 1.6,
+  "date": "2026-12-22",
+  "index": 1.8,
   "page": "https://www.ipma.pt/en/otempo/prev.uv/",
   "source": "https://api.ipma.pt/open-data/forecast/meteorology/uv/uv.json"
  },
@@ -133,7 +148,7 @@
   "date": "2026-12-18",
   "waves_max_m": 2.8,
   "sea_max_m": 3,
-  "sea_temp_max_c": 16.9,
+  "sea_temp_max_c": 17,
   "page": "https://www.ipma.pt/en/maritima/costeira/",
   "source": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day0.json"
  },
@@ -141,32 +156,32 @@
  "reads": {
   "observations": {
    "url": "https://data.promptugal.news/api/v1/ipma-observations/latest.json",
-   "at": "2026-12-18T07:03:34Z",
+   "at": "2026-12-18T18:03:38Z",
    "status": 200
   },
   "warnings": {
    "url": "https://data.promptugal.news/api/v1/ipma-warnings/latest.json",
-   "at": "2026-12-18T07:03:29Z",
+   "at": "2026-12-18T18:03:33Z",
    "status": 200
   },
   "forecasts": {
    "url": "https://data.promptugal.news/api/v1/ipma-city-forecasts/latest.json",
-   "at": "2026-12-18T07:04:25Z",
+   "at": "2026-12-18T18:04:28Z",
    "status": 200
   },
   "fire-risk": {
    "url": "https://data.promptugal.news/api/v1/ipma-fire-risk/latest.json",
-   "at": "2026-12-18T07:03:51Z",
+   "at": "2026-12-18T18:03:56Z",
    "status": 200
   },
   "uv": {
    "url": "https://data.promptugal.news/api/v1/ipma-uv/latest.json",
-   "at": "2026-12-18T07:03:39Z",
+   "at": "2026-12-18T18:03:44Z",
    "status": 200
   },
   "sea": {
    "url": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
-   "at": "2026-12-18T07:03:59Z",
+   "at": "2026-12-18T18:04:03Z",
    "status": 200
   },
   "adsb": {
