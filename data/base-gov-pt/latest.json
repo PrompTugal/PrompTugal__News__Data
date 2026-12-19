@@ -2,35 +2,35 @@
  "shape": "2",
  "source": "base-gov-pt",
  "title": "Public contracts (Portal BASE)",
- "read_at": "2026-12-18T18:03:33Z",
+ "read_at": "2026-12-19T07:03:46Z",
  "provenance": {
   "source": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "page": "https://www.base.gov.pt/",
-  "read_at": "2026-12-18T18:03:33Z",
+  "read_at": "2026-12-19T07:03:46Z",
   "by": "sources/base-gov-pt/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IMPIC publishes these contracts as open data on dados.gov.pt with the licence \"Outra (Domínio Público)\" (other-pd, public domain); we name IMPIC and the Portal BASE as the source and link each contract's page.",
   "dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "terms_page": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "how": "IMPIC's yearly file on dados.gov.pt (contratos2026.zip), stream-parsed in memory, the approach of PrompTugal__News__Civic tools/extract-base.mjs"
  },
- "about": "Public contracts published on the Portal BASE in the last 90 days (from 2026-09-19) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as \"a natural person\", and the contract's object text is then left out. An em dash in a source field is written here as a hyphen. Our record, not an official one: each contract links its page on base.gov.pt.",
+ "about": "Public contracts published on the Portal BASE in the last 90 days (from 2026-09-20) where the contracting entity is the câmara municipal of Lisboa or of one of the Algarve's 16 municipalities (Quarteira is a parish of Loulé and has no câmara of its own). From IMPIC's open data, which is updated about weekly: a contract appears here some days after it is signed. object is cut to 200 characters. A contractor that is a company keeps its name and NIF; a contractor that looks like a natural person (its NIF, or none) is shown only as \"a natural person\", and the contract's object text is then left out. An em dash in a source field is written here as a hyphen. Our record, not an official one: each contract links its page on base.gov.pt.",
  "dados_robots": {
-  "checked_at": "2026-12-18T18:03:35Z",
+  "checked_at": "2026-12-19T07:03:48Z",
   "status": 200,
   "ok": true,
   "sha256_prefix": "9e4680b71d436288",
   "why": "robots.txt is the 4 Dec 2026 file (sha256 9e4680b71d436288); its '*' Disallow of /api/ and /s/ is read past under P83 (Dinis 15:08:19Z; cl-6.rights Addenda 8 and 9)"
  },
  "counts": {
-  "contracts": 1595,
+  "contracts": 1593,
   "places": 17,
   "by_place": {
-   "lisboa": 408,
+   "lisboa": 407,
    "albufeira": 99,
    "alcoutim": 15,
    "aljezur": 43,
    "castro-marim": 29,
-   "faro": 127,
+   "faro": 126,
    "lagoa": 68,
    "lagos": 114,
    "loule": 223,
@@ -45,7 +45,7 @@
   },
   "records_scanned": null,
   "window_days": 90,
-  "objects_withheld": 1595
+  "objects_withheld": 1593
  },
  "note": "The dataset file had not changed since the last read, so it was not downloaded again; each contract keeps the time of the read that found it.",
  "dataset": {
@@ -6333,43 +6333,6 @@
      "Aquisição de serviços"
     ],
     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15642289",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-17T07:04:42Z"
-   },
-   {
-    "id": "15636776",
-    "place": "faro",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Faro",
-     "nif": "506579425"
-    },
-    "contractors": [
-     {
-      "kind": "company",
-      "nif": "504836773",
-      "name": "PremiValor - Estudos, Investimentos e Participações, Lda.",
-      "country": "PRT"
-     }
-    ],
-    "price_eur": 70000,
-    "base_price_eur": 70000,
-    "published": "2026-09-19",
-    "signed": "2026-09-14",
-    "decision": "2026-08-28",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15636776",
     "license": {
      "name": "Outra (Domínio Público)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
@@ -23970,40 +23933,6 @@
      "Aquisição de serviços"
     ],
     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15645862",
-    "license": {
-     "name": "Outra (Domínio Público)",
-     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-     "id": "other-pd",
-     "holder": "IMPIC, Instituto dos Mercados Públicos, do Imobiliário e da Construção",
-     "note": "As dados.gov.pt publishes the dataset. Our record of it is CC BY 4.0."
-    },
-    "read_at": "2026-12-17T07:04:42Z"
-   },
-   {
-    "id": "15637027",
-    "place": "lisboa",
-    "object": null,
-    "object_withheld": "not published until cl-6.security passes a rule on names in contract text (P59)",
-    "buyer_kind": "council",
-    "contracting_entity": {
-     "name": "Município de Lisboa",
-     "nif": "500051070"
-    },
-    "contractors": [
-     {
-      "kind": "a natural person"
-     }
-    ],
-    "price_eur": 46080,
-    "base_price_eur": 46080,
-    "published": "2026-09-19",
-    "signed": "2026-09-15",
-    "decision": "2026-09-01",
-    "procedure": "Ajuste Direto Regime Geral",
-    "contract_types": [
-     "Aquisição de serviços"
-    ],
-    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15637027",
     "license": {
      "name": "Outra (Domínio Público)",
      "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
