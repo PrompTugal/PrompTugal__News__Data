@@ -1,21 +1,20 @@
 {
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "read_at": "2026-12-20T07:03:36Z",
+ "read_at": "2026-12-20T18:03:25Z",
  "provenance": {
   "source": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
-  "read_at": "2026-12-20T07:03:36Z",
+  "read_at": "2026-12-20T18:03:25Z",
   "by": "sources/ipma-warnings/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IPMA: free to copy and use for personal or public use if the use has no profit-making or offensive purpose; always name IPMA as the source."
  },
  "about": "IPMA's weather warnings, every area: the active ones (yellow, orange, red) in full, and a count of the rest. Times as IPMA gives them (Portugal local time). Not a warning service: follow IPMA and ANEPC.",
  "counts": {
-  "active": 44,
+  "active": 25,
   "by_level": {
-   "red": 10,
-   "yellow": 22,
-   "orange": 12
+   "orange": 12,
+   "yellow": 13
   },
   "green": 200,
   "areas": 25
@@ -26,26 +25,6 @@
    "area_name": "Aveiro",
    "type": "rough sea",
    "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T15:00:00",
-   "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-  },
-  {
-   "area": "AVR",
-   "area_name": "Aveiro",
-   "type": "wind",
-   "type_pt": "Vento",
-   "level": "yellow",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T09:00:00",
-   "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e terras altas."
-  },
-  {
-   "area": "AVR",
-   "area_name": "Aveiro",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
    "level": "orange",
    "start": "2026-12-20T15:00:00",
    "end": "2026-12-21T00:00:00",
@@ -66,18 +45,8 @@
    "area_name": "Beja",
    "type": "rough sea",
    "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T12:00:00",
-   "text": "Ondas de noroeste com 7 a 8 metros e período de pico entre 15 e 16 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-  },
-  {
-   "area": "BJA",
-   "area_name": "Beja",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
    "level": "orange",
-   "start": "2026-12-20T12:00:00",
+   "start": "2026-12-20T12:33:00",
    "end": "2026-12-21T00:00:00",
    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
   },
@@ -90,26 +59,6 @@
    "start": "2026-12-21T00:00:00",
    "end": "2026-12-21T09:00:00",
    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
-  },
-  {
-   "area": "BRG",
-   "area_name": "Braga",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T15:00:00",
-   "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-  },
-  {
-   "area": "BRG",
-   "area_name": "Braga",
-   "type": "wind",
-   "type_pt": "Vento",
-   "level": "yellow",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T09:00:00",
-   "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral, e até 95 km/h nas terras altas."
   },
   {
    "area": "BRG",
@@ -130,36 +79,6 @@
    "start": "2026-12-21T00:00:00",
    "end": "2026-12-21T09:00:00",
    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
-  },
-  {
-   "area": "CBO",
-   "area_name": "Castelo Branco",
-   "type": "snow",
-   "type_pt": "Neve",
-   "level": "yellow",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T12:00:00",
-   "text": "Queda de neve acima de 1600 m de altitude, descendo a cota para 1100/1200 m, com acumulação de 10 cm acima de 1400 m.Impactos Prováveis: Perturbação causada por queda de neve com acumulação e possível formação de gelo (p. ex., vias condicionadas ou interditas, danos em estruturas ou árvores, abastecimentos locais prejudicados)."
-  },
-  {
-   "area": "CBR",
-   "area_name": "Coimbra",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T15:00:00",
-   "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-  },
-  {
-   "area": "CBR",
-   "area_name": "Coimbra",
-   "type": "wind",
-   "type_pt": "Vento",
-   "level": "yellow",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T09:00:00",
-   "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e terras altas."
   },
   {
    "area": "CBR",
@@ -180,16 +99,6 @@
    "start": "2026-12-21T03:00:00",
    "end": "2026-12-21T09:00:00",
    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
-  },
-  {
-   "area": "FAR",
-   "area_name": "Faro",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T15:00:00",
-   "text": "Na costa Ocidental: Ondas de noroeste com 6 a 8 metros e período de pico de 16 segundos, que poderão atingir até 18 metros de altura máxima. Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
   },
   {
    "area": "FAR",
@@ -212,36 +121,6 @@
    "text": "Na costa ocidental: Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
   },
   {
-   "area": "GDA",
-   "area_name": "Guarda",
-   "type": "snow",
-   "type_pt": "Neve",
-   "level": "yellow",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T12:00:00",
-   "text": "Queda de neve acima de 1600 m de altitude, descendo a cota para 1100/1200 m, com acumulação de 10 cm acima de 1400 m.Impactos Prováveis: Perturbação causada por queda de neve com acumulação e possível formação de gelo (p. ex., vias condicionadas ou interditas, danos em estruturas ou árvores, abastecimentos locais prejudicados)."
-  },
-  {
-   "area": "LRA",
-   "area_name": "Leiria",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T15:00:00",
-   "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-  },
-  {
-   "area": "LRA",
-   "area_name": "Leiria",
-   "type": "wind",
-   "type_pt": "Vento",
-   "level": "yellow",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T09:00:00",
-   "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e terras altas."
-  },
-  {
    "area": "LRA",
    "area_name": "Leiria",
    "type": "rough sea",
@@ -260,26 +139,6 @@
    "start": "2026-12-21T03:00:00",
    "end": "2026-12-21T12:00:00",
    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
-  },
-  {
-   "area": "LSB",
-   "area_name": "Lisboa",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T15:00:00",
-   "text": "Ondas de noroeste com 7 a 9 metros e período de pico entre 16 e 17 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-  },
-  {
-   "area": "LSB",
-   "area_name": "Lisboa",
-   "type": "wind",
-   "type_pt": "Vento",
-   "level": "yellow",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T09:00:00",
-   "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e nas serras"
   },
   {
    "area": "LSB",
@@ -307,7 +166,7 @@
    "type": "rough sea",
    "type_pt": "Agitação Marítima",
    "level": "orange",
-   "start": "2026-12-20T03:00:00",
+   "start": "2026-12-20T12:31:00",
    "end": "2026-12-20T21:00:00",
    "text": "Ondas de noroeste com 5 a 6 metros e período de pico até 18 segundos, que poderão atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
   },
@@ -327,7 +186,7 @@
    "type": "rough sea",
    "type_pt": "Agitação Marítima",
    "level": "yellow",
-   "start": "2026-12-20T03:00:00",
+   "start": "2026-12-20T12:31:00",
    "end": "2026-12-20T21:00:00",
    "text": "Ondas de oeste/sudoeste com 4 metros na parte mais oeste, com período de pico até 18 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
   },
@@ -337,7 +196,7 @@
    "type": "rough sea",
    "type_pt": "Agitação Marítima",
    "level": "orange",
-   "start": "2026-12-20T03:00:00",
+   "start": "2026-12-20T12:31:00",
    "end": "2026-12-20T21:00:00",
    "text": "Ondas de noroeste com 5 a 6 metros e período de pico até 18 segundos, que poderão atingir 10 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
   },
@@ -350,26 +209,6 @@
    "start": "2026-12-20T21:00:00",
    "end": "2026-12-21T18:00:00",
    "text": "Ondas de noroeste com 4 a 5 metros e período de pico até 18 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
-  },
-  {
-   "area": "PTO",
-   "area_name": "Porto",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T15:00:00",
-   "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-  },
-  {
-   "area": "PTO",
-   "area_name": "Porto",
-   "type": "wind",
-   "type_pt": "Vento",
-   "level": "yellow",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T09:00:00",
-   "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral e nas terras altas."
   },
   {
    "area": "PTO",
@@ -396,18 +235,8 @@
    "area_name": "Setúbal",
    "type": "rough sea",
    "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T12:00:00",
-   "text": "Ondas de noroeste com 7 a 8 metros e período de pico entre 15 e 16 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-  },
-  {
-   "area": "STB",
-   "area_name": "Setúbal",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
    "level": "orange",
-   "start": "2026-12-20T12:00:00",
+   "start": "2026-12-20T12:33:00",
    "end": "2026-12-21T00:00:00",
    "text": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
   },
@@ -420,26 +249,6 @@
    "start": "2026-12-21T00:00:00",
    "end": "2026-12-21T12:00:00",
    "text": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
-  },
-  {
-   "area": "VCT",
-   "area_name": "Viana do Castelo",
-   "type": "rough sea",
-   "type_pt": "Agitação Marítima",
-   "level": "red",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T15:00:00",
-   "text": "Ondas de noroeste com 8 a 10 metros e período de pico entre 18 e 19 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
-  },
-  {
-   "area": "VCT",
-   "area_name": "Viana do Castelo",
-   "type": "wind",
-   "type_pt": "Vento",
-   "level": "yellow",
-   "start": "2026-12-20T00:28:00",
-   "end": "2026-12-20T09:00:00",
-   "text": "Vento forte do quadrante oeste, com rajadas até 80 km/h, em especial no litoral, e até 95 km/h nas terras altas."
   },
   {
    "area": "VCT",
