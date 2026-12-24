@@ -3,6 +3,51 @@
  "source": "events-pt",
  "runs": [
   {
+   "at": "2026-12-24T18:04:08Z",
+   "finished": "2026-12-24T18:04:23Z",
+   "ok": 4,
+   "failed": 0,
+   "reads": [
+    {
+     "name": "lagos-robots",
+     "url": "https://www.cm-lagos.pt/robots.txt",
+     "at": "2026-12-24T18:04:10Z",
+     "status": 200,
+     "bytes": 285,
+     "sha256_prefix": "848b423d72457bb6",
+     "changed": false
+    },
+    {
+     "name": "lagos-eventos",
+     "url": "https://www.cm-lagos.pt/municipio/eventos",
+     "at": "2026-12-24T18:04:12Z",
+     "status": 200,
+     "bytes": 167464,
+     "sha256_prefix": "e5f688ace4d3a89d",
+     "changed": true
+    },
+    {
+     "name": "tavira-robots",
+     "url": "https://cm-tavira.pt/robots.txt",
+     "at": "2026-12-24T18:04:15Z",
+     "status": 404,
+     "bytes": 236,
+     "sha256_prefix": "9448f8a1159c9b14",
+     "changed": false,
+     "no_rules": true
+    },
+    {
+     "name": "tavira-events-p1",
+     "url": "https://cm-tavira.pt/site/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-24&end_date=2027-02-22",
+     "at": "2026-12-24T18:04:17Z",
+     "status": 200,
+     "bytes": 60957,
+     "sha256_prefix": "2013df6eab885756",
+     "changed": false
+    }
+   ]
+  },
+  {
    "at": "2026-12-24T07:04:14Z",
    "finished": "2026-12-24T07:04:29Z",
    "ok": 4,
