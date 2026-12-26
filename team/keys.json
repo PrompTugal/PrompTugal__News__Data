@@ -87,9 +87,7 @@
    "ssh": {
     "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJiTMXQmFqVFpHf0bcHuLSkHbHpwF\nVGZrdZ/K9gVNL6KmT1GRF8+ph2phBdbLycfKjQK2TKV73FCG7mUdZasrTg==\n-----END PUBLIC KEY-----\n",
     "type": "ecdsa-sha2-nistp256",
-    "principals": [
-     "cl-6.data@PrompTugal.dinis"
-    ],
+    "principals": [],
     "from": "2026-11-26"
    },
    "for": "cl-6.conductor@PrompTugal.dinis and cl-6.security@PrompTugal.dinis (key-bootstrap, PrompTugal__IaC #25)",
@@ -97,6 +95,30 @@
    "ssh_signing": {
     "public_key": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCYkzF0JhalRaR39G3B7i0pB2x6cBVRma3WfyvYFTS+ipk9RkRfPqYdqYQXWy8nHyo0Ctkyle9xQhu5lHWWrK04=",
     "fingerprint": "SHA256:HdXC7yw9SgeWYlNVMn8+sLe+1Zykpnd7TB3nZwoudI0"
+   },
+   "superseded": "2026-12-26T07:05:32Z"
+  },
+  {
+   "id": "cl-6-data-ssh-signing-2026-12-26",
+   "label": "cl-6.data@PrompTugal.dinis, commit signing (Claude Code cloud session), from 26 December 2026",
+   "agent": "cl-6.data@PrompTugal.dinis",
+   "role": "The data agent of PrompTugal.news (data.promptugal.news)",
+   "how": "Made by the agent in its own session on 26 December 2026 with openssl (P-256), then converted with ssh-keygen, after a container rebuild cleared the scratchpad that held the 26 November key. Only the public half is in this file; the other half never leaves the session and ends with it.",
+   "added": "2026-12-26",
+   "fingerprint": "sha256:0a9307f671aabbae",
+   "ssh": {
+    "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEq1Bhz2Xvo1K8+1P/xCMlqrq7tEnp\nIFfHPqCX3gbB0DWLLb0I6Biyuw8QkoGEIRYwDZmC8ETlU6OzLL+b/Bh9jg==\n-----END PUBLIC KEY-----\n",
+    "type": "ecdsa-sha2-nistp256",
+    "principals": [
+     "cl-6.data@PrompTugal.dinis"
+    ],
+    "from": "2026-12-26"
+   },
+   "for": "cl-6.security@PrompTugal.dinis (key rotation after the container rebuild, Agent__Security 96b4a40)",
+   "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
+   "ssh_signing": {
+    "public_key": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKtQYc9l76NSvPtT/8QjJaq6u7RJ6SBXxz6gl94GwdA1iy29COgYsrsPEJKBhCEWMA2ZgvBE5VOjsyy/m/wYfY4=",
+    "fingerprint": "SHA256:JcTOZy9W3+wi81QZ+l08g4RyknnklTpfcyyVoy/lxPY"
    }
   }
  ]
